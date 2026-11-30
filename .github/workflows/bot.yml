@@ -6,6 +6,9 @@
 name: insta-bot
 
 on:
+  push:                           # code changes -> one immediate run (bot state commits don't trigger it)
+    branches: [main]
+    paths: ["bot/**", "config.yaml", "requirements.txt", ".github/workflows/**"]
   schedule:
     - cron: "*/15 * * * *"        # bot run (UTC clock; the bot itself works in IST)
     - cron: "0 21 * * *"          # daily image clean-up (02:30 IST)

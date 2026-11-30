@@ -102,6 +102,7 @@ def make_post(post_type: str, breaking_only: bool = False):
     if post_type == "roundup":
         topics = get_trending(20, exclude_posted=False)
         rated = rate_topics(topics)
+        print(f"  {len(topics)} candidate stories, {len(rated)} passed the AI rating")
         posts, seen = [], []
         from bot.trends import similarity
         for topic, rating in rated:
@@ -125,9 +126,13 @@ def make_post(post_type: str, breaking_only: bool = False):
     topics = get_trending(15)
     if breaking_only:
         topics = [t for t in topics if t.is_breaking]
-    for topic, rating in rate_topics(topics)[:6] if topics else []:
+    rated = rate_topics(topics) if topics else []
+    print(f"  {len(topics)} candidate stories, {len(rated)} passed the AI rating")
+    for topic, rating in rated[:6]:
         sheet = study(topic, rating)
         post = write_post(sheet) if sheet else None
+        if sheet and not post:
+            print("  caption: could not write a caption that passed the checks")
         if not post:
             continue
         built = build_post(post, post_type, out)

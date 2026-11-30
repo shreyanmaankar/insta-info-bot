@@ -194,14 +194,17 @@ def verify_facts(sheet: dict, articles: list[dict]) -> None:
 
 def study(topic: Topic, rating: dict | None = None) -> dict | None:
     """Build a verified fact sheet for one story, or None if it can't be studied reliably."""
+    cands = find_article_urls(topic)
     articles = read_articles(topic)
+    print(f"  study: '{topic.title[:60]}' -> {len(cands)} links, {len(articles)} readable articles")
     if not articles:
         return None
     block = "\n\n".join(f"[{i}] {a['publisher']}\n{a['text']}" for i, a in enumerate(articles, 1))
     try:
         sheet = ask_json(STUDY_PROMPT.format(title=topic.title, angle=(rating or {}).get("angle", ""),
                                              articles=block), system=PAGE_PERSONA, temperature=0.2)
-    except AIError:
+    except AIError as e:
+        print(f"  study: AI failed: {str(e)[:200]}")
         return None
     if not isinstance(sheet, dict):
         return None
@@ -214,6 +217,7 @@ def study(topic: Topic, rating: dict | None = None) -> dict | None:
     if not sheet["headline"] or not sheet["what_happened"]:
         return None
     verify_facts(sheet, articles)
+    print(f"  study: {len(sheet['key_facts'])} verified facts, {len(sheet['dropped_unverified'])} dropped")
     if len(sheet["key_facts"]) < 3:
         return None                         # not enough verified facts to make a trustworthy post
     sheet.update({

@@ -195,5 +195,40 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261130-183657/01.jpg"
     ],
     "posted_at": 1796063830.308651
+  },
+  {
+    "post_id": "20261130-185729",
+    "kind": "single",
+    "title": "Why AI Creators Are Asking Governments to Slow Down Innovation",
+    "keywords": [
+      "amodei",
+      "anthropic",
+      "call",
+      "delay",
+      "development",
+      "focu",
+      "frontier",
+      "laws",
+      "model",
+      "next",
+      "release",
+      "rule",
+      "safer",
+      "slow",
+      "technology",
+      "urge"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "media_id": "18150092353565679",
+    "permalink": "https://www.instagram.com/p/DgYGdrpHIvv/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261130-185729/01.jpg"
+    ],
+    "posted_at": 1796065061.7105262
   }
 ]

@@ -8,3 +8,4 @@
 {"at": "2026-11-30T20:33:03+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-11-30T21:11:32+05:30", "action": "slot", "type": "roundup", "slot": "2026-11-30 21:00", "title": "24-hour roundup", "images": 6, "dry_run": false, "result": "https://www.instagram.com/p/DgXwArNDMnM/"}
 {"at": "2026-12-01T00:07:10+05:30", "action": "slot", "type": "single", "slot": "2026-12-01 00:00", "title": "Tata Sons Board Clears IPO Plan Despite Noel Tata's Objection", "images": 1, "dry_run": false, "result": "https://www.instagram.com/p/DgYEHXLDc36/"}
+{"at": "2026-12-01T00:27:41+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Why AI Creators Are Asking Governments to Slow Down Innovation", "images": 1, "dry_run": false, "result": "https://www.instagram.com/p/DgYGdrpHIvv/"}

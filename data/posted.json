@@ -159,5 +159,41 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261130-154041/06.jpg"
     ],
     "posted_at": 1796053292.0405278
+  },
+  {
+    "post_id": "20261130-183657",
+    "kind": "single",
+    "title": "Tata Sons Board Clears IPO Plan Despite Noel Tata's Objection",
+    "keywords": [
+      "approve",
+      "back",
+      "board",
+      "despite",
+      "dissent",
+      "highlight",
+      "listing",
+      "marathon",
+      "meeting",
+      "noel",
+      "objection",
+      "oppose",
+      "plan",
+      "rbi",
+      "resolution",
+      "sons",
+      "tata"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-01 00:00",
+    "story_keywords": [],
+    "media_id": "18071855945787745",
+    "permalink": "https://www.instagram.com/p/DgYEHXLDc36/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261130-183657/01.jpg"
+    ],
+    "posted_at": 1796063830.308651
   }
 ]

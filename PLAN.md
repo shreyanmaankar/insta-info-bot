@@ -86,9 +86,11 @@ insta-info-bot/
 GitHub Actions runs every 15 min (UTC clock); the bot itself works in IST and treats each slot as
 due for 45 min, because GitHub's timer can start late.
 
-## 6. M10 — Local & sponsored posts
+## 6. M10 — Promotions & sponsored posts  *(built, parked: `sponsored.enabled: false`)*
 
-Goal: earn from shops/brands ("new sweet shop opened in X") while keeping the page trustworthy.
+Goal: earn from promotions of any kind — shops, restaurants, brands, products, events, apps, courses,
+services ("new sweet shop opened in X") — while keeping the page trustworthy.
+Setup steps: [SPONSOR_SETUP.md](SPONSOR_SETUP.md).
 
 | Step | What |
 |---|---|

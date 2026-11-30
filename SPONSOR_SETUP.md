@@ -1,16 +1,20 @@
-# M10 setup — local & sponsored posts (≈10 minutes)
+# M10 setup — promotions & sponsored posts (≈10 minutes)
+
+> **Status: parked for the future.** Built and tested; switched off with `sponsored: enabled: false`
+> in config.yaml. Promotions can be for **anything** — shops, restaurants, brands, products, events,
+> apps/websites, courses, services. To start: follow the steps below, then set `enabled: true`.
 
 ## 1. Create the Google Form
-forms.google.com → **Blank form** → title: **Get your shop featured on @all.info.for.all**
+forms.google.com → **Blank form** → title: **Promote with @all.info.for.all**
 
 Add these questions **in this order** (the bot finds them by their words, so keep the titles):
 
 | # | Question title | Type | Required |
 |---|---|---|---|
-| 1 | Shop / business name | Short answer | ✅ |
-| 2 | What do you sell? | Dropdown: Sweets & snacks · Restaurant & food · Clothes & fashion · Electronics · Salon & beauty · Other | ✅ |
-| 3 | Area / locality | Short answer | ✅ |
-| 4 | City | Short answer | ✅ |
+| 1 | Business / brand / event name | Short answer | ✅ |
+| 2 | What is it? | Dropdown: Shop · Restaurant & food · Sweets & snacks · Clothes & fashion · Brand / product · Event · App / website · Course / education · Service · Other | ✅ |
+| 3 | Area / locality (leave empty if online / all-India) | Short answer | |
+| 4 | City (leave empty if online / all-India) | Short answer | |
 | 5 | Full address | Short answer | |
 | 6 | Google Maps link | Short answer | |
 | 7 | What's special? (2–4 lines: signature items, what makes you different) | Paragraph | ✅ |

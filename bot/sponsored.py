@@ -53,7 +53,8 @@ def save(items: list[dict]) -> None:
 
 # ===================================================================== 1. intake
 FIELDS = {                      # our field -> words to look for in the form's question titles
-    "timestamp": ["timestamp"], "shop": ["shop", "business name"], "category": ["sell", "category"],
+    "timestamp": ["timestamp"], "shop": ["shop", "business", "brand", "event name", "name of"],
+    "category": ["what is it", "sell", "category"],
     "area": ["area", "locality"], "city": ["city"], "address": ["address"], "maps": ["maps"],
     "special": ["special"], "offer": ["price", "offer"], "opening": ["opening date", "opened"],
     "timings": ["timing", "hours"], "instagram": ["instagram"], "photos": ["photo link", "photos"],
@@ -126,9 +127,10 @@ def shop_photos(row: dict) -> list[Photo]:
 
 
 # ===================================================================== 2. draft
-PROMPT = """Write an Instagram post for a LOCAL BUSINESS feature on our news page, using ONLY these details
-from the shop owner (do not add anything that is not here — no "best in city", no health claims,
-no prices or dates that are not given):
+PROMPT = """Write an Instagram post for a PROMOTION on our news page (it may be a shop, restaurant, brand,
+product, event, app/website, course or service), using ONLY these details from the requester
+(do not add anything that is not here — no "best in city", no health/income claims,
+no prices or dates that are not given). If there is no area/city, it is an online or national promotion:
 
 {details}
 
@@ -177,7 +179,8 @@ def draft_post(row: dict) -> dict | None:
     post["highlight_words"] = [w for h in post.get("highlight_words", []) for w in str(h).split()][:5]
     post["pill"] = "PAID PARTNERSHIP" if row["paid"] else "LOCAL FIND"
     post["category"] = f"{row.get('category') or 'local'} · {row.get('area') or row.get('city') or ''}".strip(" ·")
-    post["headline"] = f"{shop} — {row.get('area') or row.get('city')}"
+    place = row.get("area") or row.get("city")
+    post["headline"] = f"{shop} — {place}" if place else shop
     post["keywords"] = [shop.lower()]
     return post
 
@@ -220,7 +223,7 @@ def open_issue(item: dict, image_urls: list[str]) -> int:
         "_Contact details stay in your private Google Sheet — they are never shown here._",
     ])
     r = requests.post(f"{base}/issues", headers=h, timeout=30, json={
-        "title": f"[Sponsored draft] {row['shop']} — {row.get('area') or row.get('city')}",
+        "title": f"[Sponsored draft] {item['post']['headline']}",
         "body": body, "labels": ["sponsored-draft"]})
     r.raise_for_status()
     return r.json()["number"]
@@ -243,6 +246,8 @@ def close_issue(number: int, comment: str) -> None:
 # ===================================================================== called by the scheduler
 def sync(dry_run: bool = False) -> None:
     """Every run: turn new form rows into draft issues; pick up approvals/rejections."""
+    if not SP.get("enabled", False):
+        return
     from bot.publish import host_images
     items = load()
     known = {i["id"] for i in items}
@@ -288,6 +293,8 @@ def posted_today(items: list[dict]) -> int:
 
 
 def next_approved() -> dict | None:
+    if not SP.get("enabled", False):
+        return None
     items = load()
     if posted_today(items) >= MAX_PER_DAY:
         return None

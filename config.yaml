@@ -21,7 +21,8 @@ schedule:
   skip_slot_if_breaking_within_minutes: 60
   watcher_every_minutes: 15
 
-sponsored:                      # M10 local & sponsored posts (every post needs your "approved" label)
+sponsored:                      # M10 promotions: shops, brands, events, apps, services (each needs your "approved" label)
+  enabled: false                # parked for the future — set true once the Google Form link is added
   max_per_day: 1                # takes the place of one single-post slot per day
 
 limits:

@@ -10,7 +10,7 @@ on:
     branches: [main]
     paths: ["bot/**", "config.yaml", "requirements.txt", ".github/workflows/**"]
   schedule:
-    - cron: "*/15 * * * *"        # bot run (UTC clock; the bot itself works in IST)
+    - cron: "4,19,34,49 * * * *"  # bot run every 15 min, off the busy :00/:15 marks GitHub tends to skip
     - cron: "0 21 * * *"          # daily image clean-up (02:30 IST)
   workflow_dispatch:
     inputs:

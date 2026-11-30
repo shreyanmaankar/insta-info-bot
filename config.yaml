@@ -1,6 +1,6 @@
 # ==== Insta Info Bot settings (safe to edit; no secrets here — those live in .env) ====
 
-live: false                     # MASTER SWITCH. false = practice only (nothing is posted). true = post for real.
+live: true                      # MASTER SWITCH. false = practice only (nothing is posted). true = post for real.
 
 brand:
   name: "All Info For All"      # shown small on the post image

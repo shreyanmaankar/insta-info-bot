@@ -1,0 +1,102 @@
+# Runs the Instagram bot in the cloud — your laptop can be off.
+#  - every 15 minutes: decide (slot / breaking / nothing) and post
+#  - once a day: delete hosted images older than 7 days (Instagram keeps its own copy)
+#  - "Run workflow" button: manual run (practice mode by default)
+# A failed run makes GitHub email you automatically.
+name: insta-bot
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"        # bot run (UTC clock; the bot itself works in IST)
+    - cron: "0 21 * * *"          # daily image clean-up (02:30 IST)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "practice = build everything, post nothing"
+        type: choice
+        options: [practice, real]
+        default: practice
+      now:
+        description: "Practice only: pretend IST time, e.g. 2026-12-01 21:05 (optional)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write                   # save state + host images in this repo
+
+jobs:
+  run:
+    if: github.event.schedule != '0 21 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    concurrency:
+      group: insta-bot              # never two bot runs at once
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Run bot
+        env:
+          IG_APP_ID: ${{ secrets.IG_APP_ID }}
+          IG_APP_SECRET: ${{ secrets.IG_APP_SECRET }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_HANDLE: ${{ secrets.IG_HANDLE }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GITHUB_REPO: ${{ github.repository }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONIOENCODING: utf-8
+          EVENT: ${{ github.event_name }}
+          MODE: ${{ inputs.mode }}
+          NOW: ${{ inputs.now }}
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ] && [ "$MODE" != "real" ]; then
+            if [ -n "$NOW" ]; then python -m bot.main --dry-run --now "$NOW"; else python -m bot.main --dry-run; fi
+          else
+            python -m bot.main
+          fi
+
+      - name: Save state (what was posted)
+        if: always()
+        run: |
+          git config user.name "insta-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/posted.json data/run_log.jsonl 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "bot: state update [skip ci]"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          fi
+
+  cleanup:
+    if: github.event.schedule == '0 21 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: media
+          fetch-depth: 1
+
+      - name: Keep only the last 7 days of images and squash the branch (repo stays small)
+        run: |
+          CUTOFF=$(date -u -d '7 days ago' +%Y%m%d)
+          for d in posts/*/; do
+            [ -d "$d" ] || continue
+            name=$(basename "$d"); day=${name:0:8}
+            if ! [[ "$day" =~ ^[0-9]{8}$ ]] || [[ "$day" < "$CUTOFF" ]]; then rm -rf "$d"; fi
+          done
+          git config user.name "insta-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan fresh
+          git add -A
+          git commit -q -m "media: last 7 days only" || exit 0
+          git push -q -f origin fresh:media

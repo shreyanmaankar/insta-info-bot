@@ -1,0 +1,71 @@
+# ==== Insta Info Bot settings (safe to edit; no secrets here — those live in .env) ====
+
+live: false                     # MASTER SWITCH. false = practice only (nothing is posted). true = post for real.
+
+brand:
+  name: "All Info For All"      # shown small on the post image
+  colors:
+    saffron: "#FF9933"          # THE brand colour (India-flag saffron). Fixed — used for every highlight.
+    black: "#0A0A0A"            # neutral: photo shade + text panels
+    white: "#FFFFFF"            # neutral: headline text
+  footer_text: "Explanation below 👇"
+  image_size: [1080, 1350]      # 4:5 portrait
+
+schedule:
+  timezone: "Asia/Kolkata"
+  slots: ["00:00", "03:00", "06:00", "09:00", "12:00", "15:00", "18:00", "21:00"]
+  roundup_slots: ["21:00"]                 # "last 24 hours" roundup carousel
+  deep_dive_slots: ["09:00", "15:00"]      # one-topic explainer carousel
+  # every other slot + all breaking news = single photo post
+  slot_grace_minutes: 45        # a slot still counts if the run starts up to 45 min late
+  skip_slot_if_breaking_within_minutes: 60
+  watcher_every_minutes: 15
+
+limits:
+  max_breaking_posts_per_hour: 2
+  max_posts_per_day: 20
+
+trends:
+  region: "IN"
+  language: "en"
+  sources:
+    google_trends: "https://trends.google.com/trending/rss?geo=IN"
+    google_news_top: "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en"
+    google_news_topics:
+      - "https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=en-IN&gl=IN&ceid=IN:en"
+      - "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-IN&gl=IN&ceid=IN:en"
+      - "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-IN&gl=IN&ceid=IN:en"
+      - "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-IN&gl=IN&ceid=IN:en"
+      - "https://news.google.com/rss/headlines/section/topic/NATION?hl=en-IN&gl=IN&ceid=IN:en"
+    hacker_news: "https://hacker-news.firebaseio.com/v0/topstories.json"
+    # Direct publisher feeds: give real article links (used by M3) and cross-source confirmation.
+    # (Reddit was removed: it now blocks unauthenticated bots.)
+    publishers:
+      BBC World: "https://feeds.bbci.co.uk/news/world/rss.xml"
+      BBC Tech: "https://feeds.bbci.co.uk/news/technology/rss.xml"
+      The Hindu: "https://www.thehindu.com/news/national/feeder/default.rss"
+      NDTV: "https://feeds.feedburner.com/ndtvnews-top-stories"
+      Times of India: "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+      Mint: "https://www.livemint.com/rss/news"
+      Economic Times Tech: "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms"
+      TechCrunch: "https://techcrunch.com/feed/"
+      The Verge: "https://www.theverge.com/rss/index.xml"
+      Al Jazeera: "https://www.aljazeera.com/xml/rss/all.xml"
+
+  max_age_hours: 24             # ignore stories older than this
+  breaking:
+    max_age_minutes: 120        # newest report must be this fresh
+    max_story_age_minutes: 180  # the story itself must have FIRST appeared this recently
+    min_publishers: 5           # confirmed by this many different outlets
+    min_sources: 2              # ...seen in at least this many separate feeds
+    min_score: 60               # ...and strong enough overall
+    min_trend_traffic: 20000    # OR a Google Trends spike this big with >= 2 outlets
+  repeat_window_hours: 72       # don't post the same story again within this window
+
+ai:
+  # Tried in order; if one is busy (503) or out of free quota (429) the next is used.
+  gemini_models: ["gemini-flash-latest", "gemini-3.8-flash", "gemini-3.5-flash", "gemini-2.5-flash", "gemini-flash-lite-latest"]
+  groq_models: ["openai/gpt-oss-120b", "qwen/qwen3.8-27b", "openai/gpt-oss-20b"]
+
+instagram:
+  graph_base: "https://graph.facebook.com"

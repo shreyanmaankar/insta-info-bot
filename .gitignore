@@ -1,0 +1,9 @@
+# secrets — never upload
+.env
+
+# local only
+__pycache__/
+.venv/
+*.pyc
+output/
+data/latest_*.json

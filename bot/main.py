@@ -1,0 +1,205 @@
+"""M7 — Scheduler brain. Run this every ~15 minutes (M8 does it in the cloud).
+
+Each run decides ONE action:
+  1. a time slot is due (00,03,...,21 IST, within the grace window) and not done yet
+       - skip it if a breaking post went out in the last 60 min
+       - 21:00 -> 24-hour roundup carousel, 09:00/15:00 -> deep-dive carousel, others -> single post
+  2. otherwise, breaking news exists and the caps allow it -> single breaking post
+  3. otherwise -> nothing
+
+Run:  .venv\\Scripts\\python -m bot.main                  (real: decides and POSTS)
+      .venv\\Scripts\\python -m bot.main --dry-run        (decides + builds everything, posts nothing)
+      .venv\\Scripts\\python -m bot.main --dry-run --now "2026-11-30 21:05"   (pretend it is that time)
+"""
+from __future__ import annotations
+
+import json
+import sys
+import time
+import traceback
+from dataclasses import dataclass
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
+
+from bot.config import CFG, DATA_DIR, OUTPUT_DIR
+
+S = CFG["schedule"]
+L = CFG["limits"]
+TZ = ZoneInfo(S["timezone"])
+LOG = DATA_DIR / "run_log.jsonl"
+
+
+# ===================================================================== decision (pure, testable)
+@dataclass
+class Decision:
+    action: str                 # "slot" | "skip_slot" | "breaking" | "nothing"
+    post_type: str = ""         # "single" | "deep_dive" | "roundup"
+    slot_key: str = ""          # e.g. "2026-11-30 21:00"
+    reason: str = ""
+
+
+def slot_type(hhmm: str) -> str:
+    if hhmm in S.get("roundup_slots", []):
+        return "roundup"
+    if hhmm in S.get("deep_dive_slots", []):
+        return "deep_dive"
+    return "single"
+
+
+def due_slot(now: datetime, history: list[dict]) -> str | None:
+    """The slot key whose window [slot, slot+grace] contains `now` and was not handled yet."""
+    done = {h.get("slot_key") for h in history if h.get("slot_key")}
+    grace = timedelta(minutes=S["slot_grace_minutes"])
+    for day in (now.date(), now.date() - timedelta(days=1)):          # 21:00 window can't cross midnight,
+        for hhmm in S["slots"]:                                         # but 00:00 checks yesterday safely
+            h, m = map(int, hhmm.split(":"))
+            start = datetime(day.year, day.month, day.day, h, m, tzinfo=TZ)
+            key = start.strftime("%Y-%m-%d %H:%M")
+            if start <= now <= start + grace and key not in done:
+                return key
+    return None
+
+
+def decide(now: datetime, history: list[dict], breaking_available: bool | None) -> Decision:
+    """breaking_available=None means 'not checked yet' (we only fetch trends when it matters)."""
+    real = [h for h in history if not h.get("dry_run") and h.get("media_id")]
+    ts = now.timestamp()
+    key = due_slot(now, history)
+    if key:
+        skip_window = S["skip_slot_if_breaking_within_minutes"] * 60
+        recent_breaking = [h for h in real if h.get("is_breaking") and ts - h["posted_at"] < skip_window
+                           and h.get("post_type") == "single" and not h.get("slot_key")]
+        ptype = slot_type(key[-5:])
+        if recent_breaking and ptype == "single":
+            return Decision("skip_slot", ptype, key, "breaking post went out in the last "
+                                                      f"{S['skip_slot_if_breaking_within_minutes']} min")
+        return Decision("slot", ptype, key, f"slot {key} IST is due")
+
+    last_hour = [h for h in real if h.get("is_breaking") and ts - h["posted_at"] < 3600]
+    last_day = [h for h in real if ts - h["posted_at"] < 86400]
+    if len(last_hour) >= L["max_breaking_posts_per_hour"]:
+        return Decision("nothing", reason=f"breaking cap reached ({len(last_hour)} in the last hour)")
+    if len(last_day) >= L["max_posts_per_day"]:
+        return Decision("nothing", reason=f"daily cap reached ({len(last_day)} in 24 h)")
+    if breaking_available is None:
+        return Decision("check_breaking", reason="no slot due; checking for breaking news")
+    if breaking_available:
+        return Decision("breaking", "single", "", "breaking news found")
+    return Decision("nothing", reason="no slot due and no new breaking news")
+
+
+# ===================================================================== pipeline
+def make_post(post_type: str, breaking_only: bool = False):
+    """Trending -> rate -> study -> caption -> render. Returns (images, caption, meta) or None."""
+    from bot.caption import final_caption, roundup_caption, write_post
+    from bot.render import build_post
+    from bot.research import rate_topics, study
+    from bot.trends import get_trending
+
+    stamp = datetime.now(TZ).strftime("%Y%m%d-%H%M")
+    out = OUTPUT_DIR / "runs" / f"{stamp}-{post_type}"
+
+    if post_type == "roundup":
+        topics = get_trending(20, exclude_posted=False)
+        rated = rate_topics(topics)
+        posts, seen = [], []
+        from bot.trends import similarity
+        for topic, rating in rated:
+            if len(posts) >= 5:
+                break
+            if any(similarity(topic.keywords, s) >= 0.4 for s in seen):
+                continue
+            sheet = study(topic, rating)
+            post = write_post(sheet) if sheet else None
+            if post:
+                posts.append(post)
+                seen.append(topic.keywords)
+        if len(posts) < 3:
+            return None
+        built = build_post(None, "roundup", out, others=posts)
+        caption = roundup_caption(posts, built["credits"])
+        meta = {"headline": "24-hour roundup", "keywords": [], "post_type": "roundup",
+                "story_keywords": [p["keywords"] for p in posts], "is_breaking": False}
+        return built["images"], caption, meta
+
+    topics = get_trending(15)
+    if breaking_only:
+        topics = [t for t in topics if t.is_breaking]
+    for topic, rating in rate_topics(topics)[:6] if topics else []:
+        sheet = study(topic, rating)
+        post = write_post(sheet) if sheet else None
+        if not post:
+            continue
+        built = build_post(post, post_type, out)
+        caption = final_caption(post, built["credits"])
+        meta = {**post, "post_type": post_type}
+        return built["images"], caption, meta
+    return None
+
+
+def log(entry: dict) -> None:
+    entry = {"at": datetime.now(TZ).isoformat(timespec="seconds"), **entry}
+    print(f"[{entry['at']}] {entry.get('action')}: {entry.get('reason') or entry.get('result', '')}")
+    if entry.get("action") == "nothing":
+        return                    # quiet runs only go to the cloud log, not the repo (no commit every 15 min)
+    with open(LOG, "a", encoding="utf-8") as f:
+        f.write(json.dumps(entry, ensure_ascii=False) + "\n")
+    lines = LOG.read_text(encoding="utf-8").splitlines()[-2000:]      # keep the log small
+    LOG.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def run(now: datetime | None = None, dry_run: bool = False) -> int:
+    from bot.publish import publish, remember
+    from bot.trends import get_trending, load_posted
+
+    now = now or datetime.now(TZ)
+    history = load_posted()
+    d = decide(now, history, None)
+
+    if d.action == "check_breaking":
+        breaking = [t for t in get_trending(15) if t.is_breaking]
+        d = decide(now, history, bool(breaking))
+
+    if d.action == "nothing":
+        log({"action": "nothing", "reason": d.reason})
+        return 0
+    if d.action == "skip_slot":
+        if not dry_run:
+            remember({"slot_key": d.slot_key, "kind": "skip", "posted_at": time.time(), "reason": d.reason})
+        log({"action": "skip_slot", "slot": d.slot_key, "reason": d.reason})
+        return 0
+
+    from bot.ai import AIError
+    try:
+        made = make_post(d.post_type, breaking_only=(d.action == "breaking"))
+    except AIError as e:          # every free model busy: try again next run (slot stays open in its window)
+        log({"action": "ai_busy", "type": d.post_type, "slot": d.slot_key, "result": str(e)[:300]})
+        return 0
+    if not made:
+        if d.slot_key and not dry_run:   # don't retry the same slot forever
+            remember({"slot_key": d.slot_key, "kind": "empty", "posted_at": time.time()})
+        log({"action": d.action, "type": d.post_type, "result": "no story passed all checks — nothing posted"})
+        return 0
+    images, caption, meta = made
+    meta["slot_key"] = d.slot_key or None
+    res = publish(images, caption, meta, dry_run=dry_run, alt_text=meta.get("alt_text", ""))
+    log({"action": d.action, "type": d.post_type, "slot": d.slot_key, "title": res["title"],
+         "images": len(images), "dry_run": dry_run,
+         "result": res.get("permalink") or f"practice OK ({len(images)} images in {images[0].parent.name})"})
+    return 0
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    args = sys.argv[1:]
+    dry = "--dry-run" in args or not CFG.get("live", False)
+    if dry and "--dry-run" not in args:
+        print("config.yaml has live: false -> practice mode (nothing will be posted)")
+    now = None
+    if "--now" in args:
+        now = datetime.strptime(args[args.index("--now") + 1], "%Y-%m-%d %H:%M").replace(tzinfo=TZ)
+    try:
+        sys.exit(run(now, dry))
+    except Exception as e:                                            # noqa: BLE001 — log every failure
+        log({"action": "error", "result": f"{type(e).__name__}: {e}", "trace": traceback.format_exc()[-1500:]})
+        sys.exit(1)

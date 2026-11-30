@@ -17,7 +17,7 @@ schedule:
   roundup_slots: ["21:00"]                 # "last 24 hours" roundup carousel
   deep_dive_slots: ["09:00", "15:00"]      # one-topic explainer carousel
   # every other slot + all breaking news = single photo post
-  slot_grace_minutes: 45        # a slot still counts if the run starts up to 45 min late
+  slot_grace_minutes: 150       # GitHub's timer often runs only ~hourly: a slot stays open 2.5 h (< 3 h gap)
   skip_slot_if_breaking_within_minutes: 60
   watcher_every_minutes: 15
 

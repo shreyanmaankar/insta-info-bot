@@ -79,8 +79,26 @@ insta-info-bot/
 | **M5** | **Post image generator** | 1080×1350 saffron image with big hook + "Explanation below 👇"; preview samples you approve |
 | **M6** | **Instagram publisher** | Dry-run mode, then a real test post via Graph API |
 | **M7** | **Scheduler brain** | Breaking-vs-slot logic, caps, de-dupe; full end-to-end run locally |
-| **M8** | **Deploy 24/7** | GitHub Actions: watcher every 15 min + slot job; token auto-refresh; failure alerts |
-| **M9** | **Polish (optional)** | Carousel posts, story reposts, daily stats log |
+| **M8** | **Deploy 24/7** | GitHub Actions runs every 15 min (laptop can be off), keys in encrypted secrets, state saved in repo, images auto-deleted after 7 days, failure emails, `live` master switch |
+| **M9** | **Polish (optional)** | Story reposts, daily stats log (carousels already done in M5) |
+| **M10** | **Local & sponsored posts (earning)** | See below |
 
-GitHub Actions cron (UTC) for IST slots: `30 0,3,6,9,12,15,18,21 * * *`
-(IST = UTC + 5:30, so 00:00 IST = 18:30 UTC). GitHub cron can start a few minutes late.
+GitHub Actions runs every 15 min (UTC clock); the bot itself works in IST and treats each slot as
+due for 45 min, because GitHub's timer can start late.
+
+## 6. M10 — Local & sponsored posts
+
+Goal: earn from shops/brands ("new sweet shop opened in X") while keeping the page trustworthy.
+
+| Step | What |
+|---|---|
+| 1. Intake | A Google Form for shop owners: shop name, area/city, category (sweets, food, clothes, …), what's special, offer/price, Google Maps link, 3–5 photos **they own**, contact, paid or free request, consent to use photos |
+| 2. Queue | The bot reads new form rows (Google Sheet, free) into a review queue |
+| 3. Draft | AI writes hook + caption from the form only (no invented claims); renders the same saffron style using the shop's photos + a **"PAID PARTNERSHIP"** tag (or **"LOCAL FIND"** for free features) |
+| 4. Approve | **You approve every post** (one click) — paid content is never auto-published |
+| 5. Publish | Posts in the next free slot; caption starts with "Paid partnership with …" + `#ad`; you switch on Instagram's *Paid partnership* label |
+| 6. Limits | Max 1 sponsored post/day; never replaces breaking news; separate "Local finds" highlight |
+| 7. Records | Log of every paid post: client, date, amount, link — for invoices and income tax |
+
+Rules: India's influencer-endorsement guidelines + ASCI require clear disclosure of paid posts; never post
+health/finance claims a shop can't prove; free "local finds" build the local audience brands pay for.

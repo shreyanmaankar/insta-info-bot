@@ -19,7 +19,9 @@ RETRY_CODES = {408, 429, 500, 502, 503, 504}
 
 # Remember models that were busy so the next call skips them for a while.
 _cooldown: dict[str, float] = {}
-COOLDOWN_SECONDS = 300
+COOLDOWN_SECONDS = 60          # free tiers limit requests per MINUTE, so a short pause is enough
+WAIT_ROUNDS = 3                # if every model is busy: wait and retry the whole chain this many times
+WAIT_SECONDS = 45
 last_model_used = ""
 
 
@@ -71,10 +73,22 @@ class _HTTP(Exception):
 
 
 def ask(prompt: str, system: str = "", as_json: bool = False, temperature: float = 0.4) -> str:
-    """Return the model's text answer, trying every free model until one works."""
+    """Return the model's text answer, trying every free model; if all are busy, wait and try again."""
+    errors: list[str] = []
+    for round_ in range(WAIT_ROUNDS + 1):
+        text = _ask_once(prompt, system, as_json, temperature, errors)
+        if text is not None:
+            return text
+        if round_ < WAIT_ROUNDS:
+            print(f"  ai: all free models busy, waiting {WAIT_SECONDS}s (try {round_ + 2}/{WAIT_ROUNDS + 1})")
+            time.sleep(WAIT_SECONDS)
+            _cooldown.clear()
+    raise AIError("All free AI models failed:\n  " + "\n  ".join(errors[-6:]))
+
+
+def _ask_once(prompt, system, as_json, temperature, errors):
     global last_model_used
     chain = [("gemini", m) for m in CFG["ai"]["gemini_models"]] + [("groq", m) for m in CFG["ai"]["groq_models"]]
-    errors = []
     for provider, model in chain:
         if _cooling(model):
             continue
@@ -91,7 +105,7 @@ def ask(prompt: str, system: str = "", as_json: bool = False, temperature: float
         except requests.RequestException as e:
             errors.append(f"{model}: {type(e).__name__}")
             _cooldown[model] = time.time() + COOLDOWN_SECONDS
-    raise AIError("All free AI models failed:\n  " + "\n  ".join(errors[-6:]))
+    return None
 
 
 def _extract_json(text: str):

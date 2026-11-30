@@ -30,6 +30,7 @@ BROWSER_UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebK
 MIN_ARTICLE_CHARS = 800
 MAX_ARTICLE_CHARS = 5000
 MAX_ARTICLES = 4
+MIN_ARTICLES = 2                # a story must be confirmed by 2+ readable articles
 MAX_ARTICLE_AGE_HOURS = 72      # never study articles older than 3 days (stops last year's numbers)
 MIN_WORTH = 6
 SKIP_URL_PARTS = ("news.google.com", "/video", "youtube.com", "/live-updates", "/photos/", "/gallery/")
@@ -46,7 +47,10 @@ worth (1-10): how good is it for a beginner-friendly explainer post?
   HIGH (7-10): economy & money, business moves, tech & AI, science & space, big policy/law changes,
                major world events, big sports moments, things that change people's daily lives.
   LOW  (1-4):  exam admit cards / result notices, shopping deals, match previews, celebrity gossip,
-               routine stock-market closes, local crime, vague "live updates" with no clear event.
+               routine stock-market closes, pre-market "futures" updates, local crime,
+               vague "live updates" with no clear event,
+               politicians or parties accusing/attacking/insulting each other (statements, jibes, slogans)
+               — report what a law/policy/decision DOES, never the political blame game.
 sensitive (true/false): true ONLY for communal/religious conflict, hate, graphic violence, sexual crime,
                suicide, or unconfirmed rumours. Disasters and accidents are NOT sensitive (report factually).
 category: one of economy, business, tech, science, world, india, sports, health, environment, other.
@@ -197,7 +201,8 @@ def study(topic: Topic, rating: dict | None = None) -> dict | None:
     cands = find_article_urls(topic)
     articles = read_articles(topic)
     print(f"  study: '{topic.title[:60]}' -> {len(cands)} links, {len(articles)} readable articles")
-    if not articles:
+    if len(articles) < MIN_ARTICLES:
+        print(f"  study: skipped — needs at least {MIN_ARTICLES} readable articles to cross-check facts")
         return None
     block = "\n\n".join(f"[{i}] {a['publisher']}\n{a['text']}" for i, a in enumerate(articles, 1))
     try:

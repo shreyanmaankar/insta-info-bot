@@ -188,11 +188,42 @@ def publish(images: list[Path], caption: str, meta: dict, dry_run: bool = True, 
         creation_id = _call("POST", f"{ig}/media", media_type="CAROUSEL", children=",".join(children),
                             caption=caption)["id"]
     _wait_ready(creation_id)
-    media_id = _call("POST", f"{secret('IG_USER_ID')}/media_publish", creation_id=creation_id)["id"]
-    permalink = _call("GET", media_id, fields="permalink").get("permalink")
+    media_id = _publish_checked(creation_id)
+    try:
+        permalink = _call("GET", media_id, fields="permalink").get("permalink")
+    except PublishError:
+        permalink = None
     record.update({"media_id": media_id, "permalink": permalink, "image_urls": urls, "posted_at": time.time()})
     remember(record)
     return record
+
+
+def _publish_checked(creation_id: str, tries: int = 3) -> str:
+    """media_publish can report an error even though the post went live (seen on 30 Nov 2026).
+    After any error: if the container says PUBLISHED, find the new post instead of posting again."""
+    ig = secret("IG_USER_ID")
+    started = time.time()
+    last = None
+    for attempt in range(tries):
+        try:
+            return _call("POST", f"{ig}/media_publish", creation_id=creation_id)["id"]
+        except PublishError as e:
+            last = e
+            time.sleep(10)
+            try:
+                status = _call("GET", creation_id, fields="status_code").get("status_code")
+            except PublishError:
+                status = None
+            if status == "PUBLISHED" or attempt == tries - 1:
+                recent = _call("GET", f"{ig}/media", fields="id,timestamp", limit=3).get("data", [])
+                for m in recent:
+                    ts = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").timestamp()
+                    if ts >= started - 120:
+                        print(f"  publish: Instagram reported an error but the post is live ({m['id']})")
+                        return m["id"]
+            if status == "PUBLISHED":
+                break
+    raise last or PublishError("media_publish failed")
 
 
 def remember(record: dict) -> None:

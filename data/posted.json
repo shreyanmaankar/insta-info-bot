@@ -230,5 +230,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261130-185729/01.jpg"
     ],
     "posted_at": 1796065061.7105262
+  },
+  {
+    "post_id": "20261130-214616",
+    "kind": "single",
+    "title": "Why China's Leader Was Frustrated by India's Stock Market Performance",
+    "keywords": [
+      "2024",
+      "300",
+      "50",
+      "china",
+      "csi",
+      "failure",
+      "frustrated",
+      "india",
+      "indian",
+      "jinping",
+      "lag",
+      "market",
+      "narrative",
+      "nifty",
+      "outperforming",
+      "outshone",
+      "saw",
+      "stock",
+      "wsj"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-01 03:00",
+    "story_keywords": [],
+    "media_id": "18122944130073361",
+    "permalink": "https://www.instagram.com/p/DgYZxxNDUoX/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261130-214616/01.jpg"
+    ],
+    "posted_at": 1796075193.571249
   }
 ]

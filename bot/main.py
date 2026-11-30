@@ -159,7 +159,29 @@ def run(now: datetime | None = None, dry_run: bool = False) -> int:
 
     now = now or datetime.now(TZ)
     history = load_posted()
+    try:                                   # M10: new shop requests -> draft issues; pick up approvals
+        from bot import sponsored
+        sponsored.sync(dry_run=dry_run)
+    except Exception as e:                 # noqa: BLE001 — sponsored posts must never block the news
+        print(f"  sponsored: sync failed ({type(e).__name__}: {e})")
     d = decide(now, history, None)
+
+    if d.action == "slot" and d.post_type == "single":
+        try:
+            item = sponsored.next_approved()
+        except Exception:                  # noqa: BLE001
+            item = None
+        if item:
+            built = sponsored.build_for_posting(item)
+            if built:
+                images, caption, meta = built
+                meta["slot_key"] = d.slot_key
+                res = publish(images, caption, meta, dry_run=dry_run, alt_text=meta.get("alt_text", ""))
+                if not dry_run:
+                    sponsored.mark_posted(item["id"], res.get("permalink") or "")
+                log({"action": "sponsored", "slot": d.slot_key, "title": meta.get("headline"),
+                     "dry_run": dry_run, "result": res.get("permalink") or "practice OK"})
+                return 0
 
     if d.action == "check_breaking":
         breaking = [t for t in get_trending(15) if t.is_breaking]

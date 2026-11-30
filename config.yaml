@@ -21,6 +21,9 @@ schedule:
   skip_slot_if_breaking_within_minutes: 60
   watcher_every_minutes: 15
 
+sponsored:                      # M10 local & sponsored posts (every post needs your "approved" label)
+  max_per_day: 1                # takes the place of one single-post slot per day
+
 limits:
   max_breaking_posts_per_hour: 2
   max_posts_per_day: 20

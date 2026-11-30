@@ -218,7 +218,9 @@ def render_single(post: dict, photos: dict, out: Path, footer: str | None = None
     if photos.get("insets"):
         draw_inset(img, photos["insets"][0], W - 220, 330, 300)
     draw_watermark(img)
-    if post.get("is_breaking"):
+    if post.get("pill"):                       # e.g. "PAID PARTNERSHIP" / "LOCAL FIND" (M10)
+        draw_pill(img, post["pill"], SIDE, 40)
+    elif post.get("is_breaking"):
         draw_pill(img, "BREAKING", SIDE, 40)
     top = draw_headline(img, post["image_hook"], post.get("highlight_words", []), HEAD_BOTTOM, HEAD_MAX_H)
     draw_label(img, label or (post.get("category") or "news"), top - 34)

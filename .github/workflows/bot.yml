@@ -26,6 +26,7 @@ on:
 
 permissions:
   contents: write                   # save state + host images in this repo
+  issues: write                     # M10: sponsored drafts are opened as issues for your approval
 
 jobs:
   run:
@@ -55,6 +56,7 @@ jobs:
           IG_HANDLE: ${{ secrets.IG_HANDLE }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          SPONSOR_SHEET_CSV: ${{ secrets.SPONSOR_SHEET_CSV }}
           GITHUB_REPO: ${{ github.repository }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PYTHONIOENCODING: utf-8
@@ -73,7 +75,7 @@ jobs:
         run: |
           git config user.name "insta-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/posted.json data/run_log.jsonl 2>/dev/null || true
+          git add data/posted.json data/run_log.jsonl data/sponsored.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -q -m "bot: state update [skip ci]"
             for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

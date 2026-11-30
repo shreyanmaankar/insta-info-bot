@@ -1,2 +1,3 @@
 {"at": "2026-11-30T20:02:28+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-11-30T20:05:08+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
+{"at": "2026-11-30T20:07:21+05:30", "action": "slot", "type": "roundup", "slot": "2026-12-01 21:00", "title": "24-hour roundup", "images": 4, "dry_run": true, "result": "practice OK (4 images in 20261130-2005-roundup)"}

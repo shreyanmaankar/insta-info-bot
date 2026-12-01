@@ -273,5 +273,39 @@
     "slot_key": "2026-12-01 06:00",
     "kind": "empty",
     "posted_at": 1796085088.5821855
+  },
+  {
+    "post_id": "20261201-031610",
+    "kind": "single",
+    "title": "BJP Lok Sabha MP Abhijit Gangopadhyay Passes Away at 64",
+    "keywords": [
+      "64",
+      "abhijit",
+      "away",
+      "bengal",
+      "bjp",
+      "calcutta",
+      "demise",
+      "dies",
+      "former",
+      "gangopadhyay",
+      "judge",
+      "lok",
+      "passe",
+      "sabha",
+      "west"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "media_id": "18133650037845646",
+    "permalink": "https://www.instagram.com/p/DgY_iOnl4PB/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261201-031610/01.jpg"
+    ],
+    "posted_at": 1796094988.427026
   }
 ]

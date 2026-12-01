@@ -473,5 +473,49 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261201-093226/05.jpg"
     ],
     "posted_at": 1796117587.688114
+  },
+  {
+    "post_id": "20261201-123407",
+    "kind": "single",
+    "title": "India's Delimitation Bills: Redrawing Constituencies and Expanding Parliament",
+    "keywords": [
+      "2",
+      "6",
+      "adjourned",
+      "allowed",
+      "bill",
+      "ceremonie",
+      "claim",
+      "congress",
+      "count",
+      "cut",
+      "delhi",
+      "delimitation",
+      "development",
+      "every",
+      "gandhi",
+      "haldi",
+      "hospital",
+      "house",
+      "imprisoned",
+      "lok",
+      "mps",
+      "outside",
+      "p.m",
+      "parliament",
+      "pawar"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-01 18:00",
+    "story_keywords": [],
+    "media_id": "18102569822416265",
+    "permalink": "https://www.instagram.com/p/DgZ_YzPmtjW/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261201-123407/01.jpg"
+    ],
+    "posted_at": 1796128460.8420107
   }
 ]

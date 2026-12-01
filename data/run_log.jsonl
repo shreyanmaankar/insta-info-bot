@@ -34,3 +34,4 @@
 {"at": "2026-12-01T13:46:19+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-01T13:56:00+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-01T15:03:07+05:30", "action": "slot", "type": "deep_dive", "slot": "2026-12-01 15:00", "title": "Kim Jong Un Visits China: Why it Matters for Global Stability", "images": 5, "dry_run": false, "result": "https://www.instagram.com/p/DgZqpfqG--Z/"}
+{"at": "2026-12-01T15:32:09+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}

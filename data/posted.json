@@ -353,5 +353,49 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261201-033152/05.jpg"
     ],
     "posted_at": 1796095955.820805
+  },
+  {
+    "post_id": "20261201-034606",
+    "kind": "single",
+    "title": "Lok Sabha Set to Vote on Constitution Amendment Bill for Seat Expansion",
+    "keywords": [
+      "50",
+      "850",
+      "amit",
+      "asks",
+      "bill",
+      "brace",
+      "counter",
+      "crucial",
+      "delimitation",
+      "increase",
+      "individual",
+      "lok",
+      "mps",
+      "now",
+      "opposition",
+      "parliament",
+      "questioning",
+      "rajya",
+      "reache",
+      "rise",
+      "sabha",
+      "seat",
+      "session",
+      "set",
+      "shah"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "media_id": "18200552041349482",
+    "permalink": "https://www.instagram.com/p/DgZC-Q4DEzn/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261201-034606/01.jpg"
+    ],
+    "posted_at": 1796096791.3760633
   }
 ]

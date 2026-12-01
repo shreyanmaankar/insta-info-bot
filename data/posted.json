@@ -439,5 +439,39 @@
     "kind": "skip",
     "posted_at": 1796106672.0462472,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261201-093226",
+    "kind": "carousel",
+    "title": "Kim Jong Un Visits China: Why it Matters for Global Stability",
+    "keywords": [
+      "china",
+      "jong",
+      "kim",
+      "korea",
+      "leave",
+      "meet",
+      "north",
+      "private",
+      "state",
+      "train",
+      "visit"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-01 15:00",
+    "story_keywords": [],
+    "media_id": "18406027360163762",
+    "permalink": "https://www.instagram.com/p/DgZqpfqG--Z/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261201-093226/01.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261201-093226/02.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261201-093226/03.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261201-093226/04.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261201-093226/05.jpg"
+    ],
+    "posted_at": 1796117587.688114
   }
 ]

@@ -142,6 +142,36 @@ def make_post(post_type: str, breaking_only: bool = False):
     return None
 
 
+class MetaBlocked(Exception):
+    pass
+
+
+def meta_blocked() -> bool:
+    """Cheap pre-check. If Meta blocks the API (e.g. 'API access blocked', expired token), stop early.
+    Fails loudly (GitHub email) at most once per 24 h; other runs exit quietly until access is back."""
+    from bot.publish import PublishError, publishing_quota
+    try:
+        publishing_quota()
+        return False
+    except PublishError as e:
+        msg = str(e)
+        if not any(k in msg for k in ("blocked", "code 190", "code 10,", "code 200", "OAuthException")):
+            return False                    # a normal hiccup: let the run continue and handle it
+        recent = []
+        try:
+            for line in LOG.read_text(encoding="utf-8").splitlines()[-200:]:
+                ent = json.loads(line)
+                if ent.get("action") == "meta_blocked":
+                    recent.append(datetime.fromisoformat(ent["at"]))
+        except (FileNotFoundError, ValueError):
+            pass
+        if recent and datetime.now(TZ) - max(recent) < timedelta(hours=24):
+            print(f"Meta API still blocked (already reported) — skipping run: {msg[:160]}")
+            return True
+        log({"action": "meta_blocked", "result": msg[:300]})
+        raise MetaBlocked("Meta blocked the Instagram API — see CHECKLIST in the bot log / ask Claude") from e
+
+
 def log(entry: dict) -> None:
     entry = {"at": datetime.now(TZ).isoformat(timespec="seconds"), **entry}
     print(f"[{entry['at']}] {entry.get('action')}: {entry.get('reason') or entry.get('result', '')}")
@@ -159,6 +189,8 @@ def run(now: datetime | None = None, dry_run: bool = False) -> int:
 
     now = now or datetime.now(TZ)
     history = load_posted()
+    if not dry_run and meta_blocked():
+        return 0                           # Meta blocked/refused the API: don't burn AI or spam emails
     try:                                   # M10: new shop requests -> draft issues; pick up approvals
         from bot import sponsored
         sponsored.sync(dry_run=dry_run)
@@ -219,14 +251,18 @@ def run(now: datetime | None = None, dry_run: bool = False) -> int:
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     args = sys.argv[1:]
-    dry = "--dry-run" in args or not CFG.get("live", False)
-    if dry and "--dry-run" not in args:
-        print("config.yaml has live: false -> practice mode (nothing will be posted)")
+    dry = "--dry-run" in args
+    if not dry and not CFG.get("live", False):
+        print("config.yaml has live: false -> paused, nothing to do (use practice mode to test)")
+        sys.exit(0)
     now = None
     if "--now" in args:
         now = datetime.strptime(args[args.index("--now") + 1], "%Y-%m-%d %H:%M").replace(tzinfo=TZ)
     try:
         sys.exit(run(now, dry))
+    except MetaBlocked as e:                                          # already logged once; email once a day
+        print(f"ERROR: {e}")
+        sys.exit(1)
     except Exception as e:                                            # noqa: BLE001 — log every failure
         log({"action": "error", "result": f"{type(e).__name__}: {e}", "trace": traceback.format_exc()[-1500:]})
         sys.exit(1)

@@ -1,6 +1,7 @@
 # ==== Insta Info Bot settings (safe to edit; no secrets here — those live in .env) ====
 
-live: true                      # MASTER SWITCH. false = practice only (nothing is posted). true = post for real.
+live: false                     # MASTER SWITCH. false = paused (scheduled runs do nothing). true = post for real.
+                                # Paused 2 Dec 2026: Meta returned "API access blocked" (subcode 5258005).
 
 brand:
   name: "All Info For All"      # shown small on the post image

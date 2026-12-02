@@ -67,7 +67,8 @@ def rate_topics(topics: list[Topic]) -> list[tuple[Topic, dict]]:
     lines = [f"{n}. {'[BREAKING] ' if t.is_breaking else ''}{t.title} "
              f"({len(t.publishers)} outlets, {t.age_minutes} min ago)" for n, t in enumerate(topics, 1)]
     data = ask_json(RATE_PROMPT.format(stories="\n".join(lines)), system=PAGE_PERSONA)
-    ratings = {int(r["i"]): r for r in data.get("ratings", []) if str(r.get("i", "")).isdigit()}
+    rows = data if isinstance(data, list) else data.get("ratings", []) if isinstance(data, dict) else []
+    ratings = {int(r["i"]): r for r in rows if isinstance(r, dict) and str(r.get("i", "")).isdigit()}
     picked = []
     for n, t in enumerate(topics, 1):
         r = ratings.get(n)

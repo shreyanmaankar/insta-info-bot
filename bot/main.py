@@ -173,7 +173,7 @@ def meta_blocked() -> bool:
 
 
 def publish_as_reel(images, caption: str, meta: dict, history: list[dict], dry_run: bool) -> dict:
-    """Every post goes out as a short Reel (the hook image, slow zoom) with mood-matched Instagram music.
+    """Every post goes out as a short Reel (the hook image, still) with mood-matched Instagram music.
     If the Reel can't be built or Instagram refuses it, the normal image/carousel post goes out instead."""
     from bot.publish import PublishError, publish
     reel = None

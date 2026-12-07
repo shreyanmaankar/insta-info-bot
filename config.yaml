@@ -23,7 +23,7 @@ schedule:
   watcher_every_minutes: 15
 
 reels:
-  enabled: true                 # every post goes out as a Reel: hook image + slow zoom + mood-matched music
+  enabled: true                 # every post goes out as a Reel: still hook image + mood-matched music
   seconds: 5                    # (falls back to the normal image/carousel post if the Reel fails)
 
 sponsored:                      # M10 promotions: shops, brands, events, apps, services (each needs your "approved" label)

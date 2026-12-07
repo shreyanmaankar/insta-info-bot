@@ -172,6 +172,37 @@ def meta_blocked() -> bool:
         raise MetaBlocked("Meta blocked the Instagram API — see CHECKLIST in the bot log / ask Claude") from e
 
 
+def publish_as_reel(images, caption: str, meta: dict, history: list[dict], dry_run: bool) -> dict:
+    """Every post goes out as a short Reel (the hook image, slow zoom) with mood-matched Instagram music.
+    If the Reel can't be built or Instagram refuses it, the normal image/carousel post goes out instead."""
+    from bot.publish import PublishError, publish
+    reel = None
+    cfg = CFG.get("reels", {})
+    if cfg.get("enabled", False):
+        try:
+            from bot.music import pick_track
+            from bot.video import make_reel
+            video = make_reel(images[0], images[0].parent / "reel.mp4", seconds=cfg.get("seconds", 5))
+            recent = {str((h.get("audio") or {}).get("audio_id")) for h in history[-20:] if h.get("audio")}
+            audio = pick_track(meta.get("music_mood"), meta.get("category"), recent)
+            reel = {"video": video, "audio": audio}
+        except Exception as e:                                       # noqa: BLE001 — fall back to image
+            print(f"  reel: could not build ({type(e).__name__}: {e}); using the image post")
+    alt = meta.get("alt_text", "")
+    if reel:
+        try:
+            res = publish(images, caption, meta, dry_run=dry_run, alt_text=alt, reel=reel)
+            a = res.get("audio")
+            print(f"  reel: {cfg.get('seconds', 5)} s" + (f", music: {a['title']} – {a['artist']} [{a['mood']}]"
+                                                        if a else ", no music"))
+            return res
+        except Exception as e:                                       # noqa: BLE001
+            if isinstance(e, PublishError) and "blocked" in str(e).lower():
+                raise
+            print(f"  reel failed ({type(e).__name__}: {e}); posting the image instead")
+    return publish(images, caption, meta, dry_run=dry_run, alt_text=alt)
+
+
 def log(entry: dict) -> None:
     entry = {"at": datetime.now(TZ).isoformat(timespec="seconds"), **entry}
     print(f"[{entry['at']}] {entry.get('action')}: {entry.get('reason') or entry.get('result', '')}")
@@ -208,7 +239,7 @@ def run(now: datetime | None = None, dry_run: bool = False) -> int:
             if built:
                 images, caption, meta = built
                 meta["slot_key"] = d.slot_key
-                res = publish(images, caption, meta, dry_run=dry_run, alt_text=meta.get("alt_text", ""))
+                res = publish_as_reel(images, caption, meta, history, dry_run)
                 if not dry_run:
                     sponsored.mark_posted(item["id"], res.get("permalink") or "")
                 log({"action": "sponsored", "slot": d.slot_key, "title": meta.get("headline"),
@@ -241,7 +272,7 @@ def run(now: datetime | None = None, dry_run: bool = False) -> int:
         return 0
     images, caption, meta = made
     meta["slot_key"] = d.slot_key or None
-    res = publish(images, caption, meta, dry_run=dry_run, alt_text=meta.get("alt_text", ""))
+    res = publish_as_reel(images, caption, meta, history, dry_run)
     log({"action": d.action, "type": d.post_type, "slot": d.slot_key, "title": res["title"],
          "images": len(images), "dry_run": dry_run,
          "result": res.get("permalink") or f"practice OK ({len(images)} images in {images[0].parent.name})"})

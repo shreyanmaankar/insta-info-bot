@@ -64,10 +64,15 @@ FACT SHEET:
 
 4) alt_text — one sentence describing the image for blind users (saffron news card with the headline).
 
+5) music_mood — ONE word for the background music that fits the story's feeling:
+   dramatic, suspense, inspiring, upbeat, calm, emotional, energetic, tech or news.
+   (e.g. war/disaster = dramatic, record/achievement = inspiring, gadget launch = tech, loss/tragedy = emotional)
+
 Answer JSON:
 {{"image_hook": "...", "highlight_words": ["...", "..."], "hook_options": ["...", "...", "..."],
   "photo_subjects": ["..."], "scene_query": "...", "slides": [{{"label": "...", "title": "...", "text": "..."}}],
-  "roundup_line": "...", "caption": "...", "hashtags": ["#...", ...], "alt_text": "..."}}"""
+  "roundup_line": "...", "caption": "...", "hashtags": ["#...", ...], "alt_text": "...",
+  "music_mood": "..."}}"""
 
 NUM_RE = re.compile(r"\d[\d,]*(?:\.\d+)?")
 

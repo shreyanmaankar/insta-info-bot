@@ -41,7 +41,7 @@ def host_images(paths: list[Path], post_id: str, dry_run: bool = False) -> list[
     branch = CFG.get("hosting", {}).get("branch", "media")
     urls = []
     for i, p in enumerate(paths, 1):
-        rel = f"posts/{post_id}/{i:02}.jpg"
+        rel = f"posts/{post_id}/{i:02}{p.suffix.lower()}"
         urls.append(f"https://raw.githubusercontent.com/{repo}/{branch}/{rel}")
         if dry_run:
             continue
@@ -87,7 +87,8 @@ def _wait_public(urls: list[str], tries: int = 12) -> None:
     for url in urls:
         for _ in range(tries):
             r = requests.head(url, timeout=30)
-            if r.status_code == 200 and "image" in r.headers.get("content-type", ""):
+            ctype = r.headers.get("content-type", "")
+            if r.status_code == 200 and ("image" in ctype or not url.endswith(".jpg")):
                 break
             time.sleep(5)
         else:
@@ -151,8 +152,10 @@ def _wait_ready(container_id: str, timeout_s: int = 300) -> None:
 
 
 # ======================================================================= main entry
-def publish(images: list[Path], caption: str, meta: dict, dry_run: bool = True, alt_text: str = "") -> dict:
-    """Publish 1 image (single post) or 2-10 images (carousel). Returns a result record."""
+def publish(images: list[Path], caption: str, meta: dict, dry_run: bool = True, alt_text: str = "",
+            reel: dict | None = None) -> dict:
+    """Publish 1 image (single post), 2-10 images (carousel), or - with reel={"video": Path, "audio": {...}} -
+    a Reel whose cover is images[0] and whose music is Instagram's licensed track. Returns a result record."""
     if not images:
         raise PublishError("No images to publish")
     images = images[:MAX_CAROUSEL]
@@ -163,13 +166,15 @@ def publish(images: list[Path], caption: str, meta: dict, dry_run: bool = True, 
         raise PublishError(f"Caption too long ({len(caption)} > 2200)")
 
     post_id = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M%S")
-    kind = "carousel" if len(images) > 1 else "single"
+    kind = "reel" if reel else "carousel" if len(images) > 1 else "single"
+    audio = (reel or {}).get("audio")
     record = {"post_id": post_id, "kind": kind, "title": meta.get("headline") or meta.get("image_hook", ""),
               "keywords": meta.get("keywords", []), "is_breaking": meta.get("is_breaking", False),
               "post_type": meta.get("post_type", kind), "images": len(images), "dry_run": dry_run,
-              "slot_key": meta.get("slot_key"), "story_keywords": meta.get("story_keywords", [])}
+              "slot_key": meta.get("slot_key"), "story_keywords": meta.get("story_keywords", []),
+              "audio": audio}
 
-    urls = host_images(images, post_id, dry_run=dry_run)
+    urls = host_images([reel["video"], images[0]] if reel else images, post_id, dry_run=dry_run)
     if dry_run:
         record.update({"media_id": None, "permalink": None, "image_urls": urls, "posted_at": time.time()})
         return record
@@ -178,7 +183,9 @@ def publish(images: list[Path], caption: str, meta: dict, dry_run: bool = True, 
     if quota["left"] < 1:
         raise PublishError(f"Instagram daily API limit reached ({quota['used']}/{quota['total']})")
 
-    if kind == "single":
+    if kind == "reel":
+        creation_id = _reel_container(urls[0], urls[1], caption, audio)
+    elif kind == "single":
         creation_id = _container(urls[0], caption=caption, alt_text=alt_text)
     else:
         children = [_container(u, carousel_item=True) for u in urls]
@@ -196,6 +203,25 @@ def publish(images: list[Path], caption: str, meta: dict, dry_run: bool = True, 
     record.update({"media_id": media_id, "permalink": permalink, "image_urls": urls, "posted_at": time.time()})
     remember(record)
     return record
+
+
+def _reel_container(video_url: str, cover_url: str, caption: str, audio: dict | None) -> str:
+    """REELS container with Instagram's licensed music (if the track is refused, post without music)."""
+    ig = secret("IG_USER_ID")
+    params = {"media_type": "REELS", "video_url": video_url, "cover_url": cover_url,
+              "caption": caption, "share_to_feed": "true"}
+    if audio:
+        try:
+            cid = _call("POST", f"{ig}/media", **params, audio_configuration=json.dumps(
+                {"audio_id": audio["audio_id"], "audio_volume": 100, "video_volume": 0}))["id"]
+            _wait_ready(cid, timeout_s=600)
+            return cid
+        except PublishError as e:
+            print(f"  publish: music refused ({e}); posting the Reel without music")
+            audio.clear()
+    cid = _call("POST", f"{ig}/media", **params)["id"]
+    _wait_ready(cid, timeout_s=600)
+    return cid
 
 
 def _publish_checked(creation_id: str, tries: int = 3) -> str:

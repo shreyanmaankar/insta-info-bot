@@ -1,6 +1,6 @@
 # ==== Insta Info Bot settings (safe to edit; no secrets here — those live in .env) ====
 
-live: false                     # MASTER SWITCH. false = paused (scheduled runs do nothing). true = post for real.
+live: true                     # MASTER SWITCH. false = paused (scheduled runs do nothing). true = post for real.
                                 # Paused 2 Dec 2026: Meta returned "API access blocked" (subcode 5258005).
 
 brand:
@@ -21,6 +21,10 @@ schedule:
   slot_grace_minutes: 150       # GitHub's timer often runs only ~hourly: a slot stays open 2.5 h (< 3 h gap)
   skip_slot_if_breaking_within_minutes: 60
   watcher_every_minutes: 15
+
+reels:
+  enabled: true                 # every post goes out as a Reel: hook image + slow zoom + mood-matched music
+  seconds: 5                    # (falls back to the normal image/carousel post if the Reel fails)
 
 sponsored:                      # M10 promotions: shops, brands, events, apps, services (each needs your "approved" label)
   enabled: false                # parked for the future — set true once the Google Form link is added

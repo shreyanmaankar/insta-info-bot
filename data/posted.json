@@ -631,5 +631,48 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261201-153429/05.jpg"
     ],
     "posted_at": 1796139328.2973924
+  },
+  {
+    "post_id": "20261207-195017",
+    "kind": "reel",
+    "title": "Bharat Forge-Led Consortium Wins Bid to Build India's First Stealth Fighter",
+    "keywords": [
+      "000",
+      "15",
+      "bharat",
+      "build",
+      "consortium",
+      "contract",
+      "crore",
+      "develop",
+      "fifth-gen",
+      "fighter",
+      "forge-led",
+      "india",
+      "jet",
+      "project",
+      "selected",
+      "stealth",
+      "wins"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-08 00:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "4003093963296771",
+      "title": "Euphoria Rave (Instrumental)",
+      "artist": "bbox",
+      "mood": "inspiring"
+    },
+    "media_id": "18161379598512341",
+    "permalink": "https://www.instagram.com/reel/DgqOFe8nMMF/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261207-195017/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261207-195017/02.jpg"
+    ],
+    "posted_at": 1796673068.4222412
   }
 ]

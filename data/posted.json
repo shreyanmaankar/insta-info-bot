@@ -855,5 +855,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-014659/02.jpg"
     ],
     "posted_at": 1796694525.46817
+  },
+  {
+    "post_id": "20261208-033155",
+    "kind": "reel",
+    "title": "Gukesh Wins Game 11, Narrows World Chess Lead",
+    "keywords": [
+      "11",
+      "alive",
+      "back",
+      "beat",
+      "championship",
+      "game",
+      "gukesh",
+      "hope",
+      "javokhir",
+      "keep",
+      "sindarov",
+      "title",
+      "world"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-08 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1392368834824673",
+      "title": "Slow It Down (Instrumental)",
+      "artist": "Deuxhyun",
+      "mood": "dramatic"
+    },
+    "media_id": "18136928986815467",
+    "permalink": "https://www.instagram.com/reel/DgrDAXJAvn-/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-033155/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-033155/02.jpg"
+    ],
+    "posted_at": 1796700810.278256
   }
 ]

@@ -1189,5 +1189,49 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-153526/02.jpg"
     ],
     "posted_at": 1796744188.8140194
+  },
+  {
+    "post_id": "20261208-172831",
+    "kind": "reel",
+    "title": "Google Releases Nano Banana 3 AI Image Model With Precision Editing",
+    "keywords": [
+      "3",
+      "ads",
+      "banana",
+      "bring",
+      "chop",
+      "custom",
+      "editing",
+      "generator",
+      "getting",
+      "google",
+      "image",
+      "layer",
+      "match",
+      "model",
+      "nano",
+      "non-destructive",
+      "style",
+      "support"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "531446962511377",
+      "title": "Billboard (Instrumental)",
+      "artist": "Afro Sound Machine",
+      "mood": "tech"
+    },
+    "media_id": "17961067725271099",
+    "permalink": "https://www.instagram.com/reel/DgsipmhjANh/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-172831/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-172831/02.jpg"
+    ],
+    "posted_at": 1796750958.19564
   }
 ]

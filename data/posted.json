@@ -945,5 +945,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-063400/02.jpg"
     ],
     "posted_at": 1796711711.7057297
+  },
+  {
+    "post_id": "20261208-093955",
+    "kind": "reel",
+    "title": "US Federal Reserve Expected to Raise Interest Rates by 25 Basis Points",
+    "keywords": [
+      "3",
+      "800",
+      "announcement",
+      "await",
+      "below",
+      "beyond",
+      "chair",
+      "cues",
+      "date",
+      "decision",
+      "fed",
+      "fomc",
+      "gold",
+      "hike",
+      "india",
+      "ist",
+      "kevin",
+      "meeting",
+      "outcome",
+      "preview",
+      "rate",
+      "remain",
+      "schedule",
+      "thing",
+      "trader"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-08 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "523966117385305",
+      "title": "Big Leagues (Instrumental)",
+      "artist": "Mike Floss",
+      "mood": "news"
+    },
+    "media_id": "18126028139058007",
+    "permalink": "https://www.instagram.com/reel/DgrtBa2D5Pz/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-093955/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-093955/02.jpg"
+    ],
+    "posted_at": 1796722833.4537904
   }
 ]

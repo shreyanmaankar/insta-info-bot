@@ -112,3 +112,4 @@
 {"at": "2026-12-08T12:33:12+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-08T13:29:06+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-08T14:01:15+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
+{"at": "2026-12-08T15:10:33+05:30", "action": "slot", "type": "deep_dive", "slot": "2026-12-08 15:00", "title": "US Federal Reserve Expected to Raise Interest Rates by 25 Basis Points", "images": 5, "dry_run": false, "result": "https://www.instagram.com/reel/DgrtBa2D5Pz/"}

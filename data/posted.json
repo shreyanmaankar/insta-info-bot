@@ -1271,5 +1271,47 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-183355/02.jpg"
     ],
     "posted_at": 1796754887.0663197
+  },
+  {
+    "post_id": "20261208-213322",
+    "kind": "reel",
+    "title": "Far-Right Party Wins Power in German State for First Time",
+    "keywords": [
+      "1st",
+      "afd",
+      "elect",
+      "far",
+      "far-right",
+      "german",
+      "germany",
+      "power",
+      "premier",
+      "right",
+      "since",
+      "state",
+      "take",
+      "war",
+      "world",
+      "wwii"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-09 03:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "3180983265388837",
+      "title": "Overdrive (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "dramatic"
+    },
+    "media_id": "18150668707599883",
+    "permalink": "https://www.instagram.com/reel/Dgs-rDEmZBj/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-213322/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-213322/02.jpg"
+    ],
+    "posted_at": 1796765640.690187
   }
 ]

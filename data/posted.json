@@ -769,5 +769,50 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261207-224923/02.jpg"
     ],
     "posted_at": 1796683812.7369044
+  },
+  {
+    "post_id": "20261208-003516",
+    "kind": "reel",
+    "title": "Australia's Teen Social Media Ban Shows Limited Impact One Year On",
+    "keywords": [
+      "1.5",
+      "26",
+      "account",
+      "australia",
+      "australian",
+      "ban",
+      "hit",
+      "key",
+      "media",
+      "meta",
+      "million",
+      "question",
+      "seven",
+      "social",
+      "start",
+      "teen",
+      "teenager",
+      "think",
+      "under-16"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-08 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "753392087040831",
+      "title": "Watch Me (Instrumental)",
+      "artist": "Alex Blue",
+      "mood": "tech"
+    },
+    "media_id": "18054250535819682",
+    "permalink": "https://www.instagram.com/reel/DgquuAXgEjN/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-003516/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-003516/02.jpg"
+    ],
+    "posted_at": 1796690178.2357783
   }
 ]

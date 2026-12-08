@@ -1233,5 +1233,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-172831/02.jpg"
     ],
     "posted_at": 1796750958.19564
+  },
+  {
+    "post_id": "20261208-183355",
+    "kind": "reel",
+    "title": "India-Bangladesh Ganges Water Treaty Nears Expiry Amid Diplomatic Deadlock",
+    "keywords": [
+      "bangladesh",
+      "dilemma",
+      "expiry",
+      "face",
+      "ganga",
+      "gange",
+      "india",
+      "near",
+      "renegotiated",
+      "signal",
+      "treaty",
+      "water"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-09 00:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1540755600953104",
+      "title": "Stardust (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "17905394142655150",
+    "permalink": "https://www.instagram.com/reel/DgsqI_dAvJM/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-183355/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-183355/02.jpg"
+    ],
+    "posted_at": 1796754887.0663197
   }
 ]

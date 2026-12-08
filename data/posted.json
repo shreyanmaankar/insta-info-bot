@@ -996,5 +996,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-093955/02.jpg"
     ],
     "posted_at": 1796722833.4537904
+  },
+  {
+    "post_id": "20261208-104918",
+    "kind": "reel",
+    "title": "Asian Gains and Cheap Oil Lift Sensex, Nifty for Third Day",
+    "keywords": [
+      "145",
+      "25",
+      "950",
+      "asian",
+      "blue-chip",
+      "crude",
+      "cues",
+      "firm",
+      "gain",
+      "hike",
+      "index",
+      "large-cap",
+      "lower",
+      "market",
+      "nifty",
+      "oil",
+      "point",
+      "positive",
+      "price",
+      "rate",
+      "rbi",
+      "rise",
+      "sensex",
+      "stock",
+      "straight"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "983561466214319",
+      "title": "Bloom Again (Instrumental)",
+      "artist": "Alex G",
+      "mood": "upbeat"
+    },
+    "media_id": "17884595283548041",
+    "permalink": "https://www.instagram.com/reel/Dgr09vTiDWn/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-104918/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-104918/02.jpg"
+    ],
+    "posted_at": 1796727007.2040908
   }
 ]

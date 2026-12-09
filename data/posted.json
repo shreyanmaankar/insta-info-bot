@@ -1942,5 +1942,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-183329/02.jpg"
     ],
     "posted_at": 1796841250.3103113
+  },
+  {
+    "post_id": "20261209-194813",
+    "kind": "reel",
+    "title": "US Federal Reserve Raises Interest Rates and Signals More Hikes",
+    "keywords": [
+      "2027",
+      "aide",
+      "board",
+      "chairman",
+      "come",
+      "coming",
+      "cut",
+      "cuts",
+      "demand",
+      "despite",
+      "email",
+      "emailed",
+      "fed",
+      "federal",
+      "final",
+      "harp",
+      "hike",
+      "interest",
+      "key",
+      "lift",
+      "meeting",
+      "member",
+      "natalie",
+      "official",
+      "pressure"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1226928310814160",
+      "title": "Memories Never Die (feat. Barbasauce)",
+      "artist": "Neko Fuzz",
+      "mood": "dramatic"
+    },
+    "media_id": "18134919791474788",
+    "permalink": "https://www.instagram.com/reel/DgvXc1ONJbx/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-194813/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-194813/02.jpg"
+    ],
+    "posted_at": 1796845752.4657776
   }
 ]

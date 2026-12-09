@@ -2032,5 +2032,39 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-201629/02.jpg"
     ],
     "posted_at": 1796847467.2627766
+  },
+  {
+    "post_id": "20261209-213140",
+    "kind": "reel",
+    "title": "What the US Federal Reserve's Economic Projections Mean for Markets",
+    "keywords": [
+      "2026",
+      "december",
+      "dot",
+      "economic",
+      "fomc",
+      "plot",
+      "projection",
+      "summary"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-10 03:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "25620859250857660",
+      "title": "In The Mood (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "18150122617588867",
+    "permalink": "https://www.instagram.com/reel/DgvjRZ6BgRT/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-213140/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-213140/02.jpg"
+    ],
+    "posted_at": 1796851947.0302453
   }
 ]

@@ -1993,5 +1993,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-194813/02.jpg"
     ],
     "posted_at": 1796845752.4657776
+  },
+  {
+    "post_id": "20261209-201629",
+    "kind": "reel",
+    "title": "Fed raises rates to 4‑4.25% in final 2026 meeting",
+    "keywords": [
+      "2026",
+      "decision",
+      "despite",
+      "federal",
+      "final",
+      "give",
+      "interest",
+      "meeting",
+      "pressure",
+      "raise",
+      "rate",
+      "reserve",
+      "trump"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "523966117385305",
+      "title": "Big Leagues (Instrumental)",
+      "artist": "Mike Floss",
+      "mood": "news"
+    },
+    "media_id": "17897535978617912",
+    "permalink": "https://www.instagram.com/reel/DgvaujBhx9q/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-201629/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-201629/02.jpg"
+    ],
+    "posted_at": 1796847467.2627766
   }
 ]

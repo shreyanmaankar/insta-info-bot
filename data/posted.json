@@ -1725,5 +1725,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-123139/02.jpg"
     ],
     "posted_at": 1796819536.2066548
+  },
+  {
+    "post_id": "20261209-134653",
+    "kind": "reel",
+    "title": "US Fed Expected to Raise Interest Rates Amid Pressure from Trump",
+    "keywords": [
+      "2027",
+      "await",
+      "decision",
+      "fed",
+      "focu",
+      "future",
+      "interest",
+      "outlook",
+      "rate",
+      "slip",
+      "stock",
+      "trader"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "158209132866603",
+      "title": "Are You Ready",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "18083494919733693",
+    "permalink": "https://www.instagram.com/reel/DguuMWLCfxQ/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-134653/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-134653/02.jpg"
+    ],
+    "posted_at": 1796824115.6255133
   }
 ]

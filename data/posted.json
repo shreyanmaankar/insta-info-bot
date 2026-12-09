@@ -1763,5 +1763,101 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-134653/02.jpg"
     ],
     "posted_at": 1796824115.6255133
+  },
+  {
+    "post_id": "20261209-153531",
+    "kind": "reel",
+    "title": "24-hour roundup",
+    "keywords": [],
+    "is_breaking": false,
+    "post_type": "roundup",
+    "images": 6,
+    "dry_run": false,
+    "slot_key": "2026-12-09 21:00",
+    "story_keywords": [
+      [
+        "2027",
+        "500",
+        "ahead",
+        "bounce",
+        "chip",
+        "decision",
+        "dow",
+        "fed",
+        "focu",
+        "gain",
+        "global",
+        "hold",
+        "interest",
+        "jitter",
+        "market",
+        "nasdaq",
+        "outlook",
+        "persist",
+        "rate",
+        "steady",
+        "stock"
+      ],
+      [
+        "aid",
+        "blunt",
+        "doesn't",
+        "halt",
+        "message",
+        "threaten",
+        "trump",
+        "ukraine",
+        "want",
+        "win",
+        "zelenskyy"
+      ],
+      [
+        "120",
+        "hour",
+        "meteor",
+        "peak",
+        "see",
+        "shooting",
+        "shower",
+        "spectacular",
+        "star",
+        "weekend"
+      ],
+      [
+        "approval",
+        "month",
+        "rbi",
+        "shareholder",
+        "six",
+        "sons",
+        "tata",
+        "tell",
+        "within"
+      ],
+      [
+        "bangladesh",
+        "dilemma",
+        "expiry",
+        "face",
+        "gange",
+        "india",
+        "near",
+        "treaty",
+        "water"
+      ]
+    ],
+    "audio": {
+      "audio_id": "617195401283615",
+      "title": "Catch The Spirit (Instrumental)",
+      "artist": "Global Genius",
+      "mood": "news"
+    },
+    "media_id": "18156689752553124",
+    "permalink": "https://www.instagram.com/reel/Dgu6h0bDUHK/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-153531/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-153531/02.jpg"
+    ],
+    "posted_at": 1796830582.6661594
   }
 ]

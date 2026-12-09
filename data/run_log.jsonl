@@ -150,3 +150,4 @@
 {"at": "2026-12-09T13:50:39+05:30", "action": "breaking", "type": "single", "slot": "", "title": "AI Assistant Helps Astronomer Discover New Dwarf Planet Candidate", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DguIqAWAgdw/"}
 {"at": "2026-12-09T14:17:56+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-09T14:41:54+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Air India Takes Delivery of India's First Airbus A350-1000 Aircraft", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DguOh9jlSTB/"}
+{"at": "2026-12-09T15:07:19+05:30", "action": "slot", "type": "deep_dive", "slot": "2026-12-09 15:00", "title": "Samsung to Buy Modexus in Record $14.5 Billion AI Cooling Deal", "images": 5, "dry_run": false, "result": "https://www.instagram.com/reel/DguRbV0GdHk/"}

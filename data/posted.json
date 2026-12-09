@@ -1598,5 +1598,42 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-091112/02.jpg"
     ],
     "posted_at": 1796807514.616362
+  },
+  {
+    "post_id": "20261209-093552",
+    "kind": "reel",
+    "title": "Samsung to Buy Modexus in Record $14.5 Billion AI Cooling Deal",
+    "keywords": [
+      "14.5",
+      "bet",
+      "billion",
+      "buy",
+      "centre",
+      "cooling",
+      "data",
+      "deal",
+      "modexu",
+      "record",
+      "samsung"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-09 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "4003093963296771",
+      "title": "Euphoria Rave (Instrumental)",
+      "artist": "bbox",
+      "mood": "tech"
+    },
+    "media_id": "18085951805445339",
+    "permalink": "https://www.instagram.com/reel/DguRbV0GdHk/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-093552/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-093552/02.jpg"
+    ],
+    "posted_at": 1796809039.9665244
   }
 ]

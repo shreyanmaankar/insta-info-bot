@@ -1313,5 +1313,46 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261208-213322/02.jpg"
     ],
     "posted_at": 1796765640.690187
+  },
+  {
+    "post_id": "20261209-003400",
+    "kind": "reel",
+    "title": "Anthropic Bans Claude AI From Researching Ways to Break Encryption",
+    "keywords": [
+      "anthropic",
+      "attempt",
+      "bans",
+      "block",
+      "break",
+      "claude",
+      "crack",
+      "cryptography",
+      "cybersecurity",
+      "encryption",
+      "research",
+      "use",
+      "used",
+      "vulnerabilitie",
+      "widely"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-09 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1041859307965419",
+      "title": "Steady (Instrumental)",
+      "artist": "Jazmine",
+      "mood": "tech"
+    },
+    "media_id": "18134831197806560",
+    "permalink": "https://www.instagram.com/reel/DgtTWXSGShm/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-003400/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-003400/02.jpg"
+    ],
+    "posted_at": 1796776485.6472633
   }
 ]

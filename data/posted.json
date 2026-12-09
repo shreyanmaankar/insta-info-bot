@@ -1905,5 +1905,42 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-162438/02.jpg"
     ],
     "posted_at": 1796833541.6202407
+  },
+  {
+    "post_id": "20261209-183329",
+    "kind": "reel",
+    "title": "Australia Fines TikTok A$364,000 in First Teen Social Media Ban Penalty",
+    "keywords": [
+      "australia",
+      "ban",
+      "company",
+      "fined",
+      "media",
+      "online",
+      "social",
+      "still",
+      "teen",
+      "tiktok",
+      "turn"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-10 00:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1326560949104401",
+      "title": "Check This Out",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "18117954365033107",
+    "permalink": "https://www.instagram.com/reel/DgvO4OGEw5f/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-183329/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-183329/02.jpg"
+    ],
+    "posted_at": 1796841250.3103113
   }
 ]

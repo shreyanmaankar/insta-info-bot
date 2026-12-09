@@ -1548,5 +1548,55 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-081946/02.jpg"
     ],
     "posted_at": 1796804439.159328
+  },
+  {
+    "post_id": "20261209-091112",
+    "kind": "reel",
+    "title": "Air India Takes Delivery of India's First Airbus A350-1000 Aircraft",
+    "keywords": [
+      "a350-1000",
+      "air",
+      "airbu",
+      "aircraft",
+      "arrive",
+      "back",
+      "become",
+      "bird",
+      "carrier",
+      "debut",
+      "delhi",
+      "flagship",
+      "globe-trotter",
+      "india",
+      "indian",
+      "induct",
+      "land",
+      "mark",
+      "milestone",
+      "receive",
+      "reveal",
+      "significant",
+      "touche",
+      "win"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "976299230340697",
+      "title": "Someday (Instrumental)",
+      "artist": "Cy Curnin",
+      "mood": "inspiring"
+    },
+    "media_id": "18110684165564579",
+    "permalink": "https://www.instagram.com/reel/DguOh9jlSTB/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-091112/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-091112/02.jpg"
+    ],
+    "posted_at": 1796807514.616362
   }
 ]

@@ -1635,5 +1635,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-093552/02.jpg"
     ],
     "posted_at": 1796809039.9665244
+  },
+  {
+    "post_id": "20261209-104829",
+    "kind": "reel",
+    "title": "US Fed Meets to Decide Final Interest Rate Hike of 2026",
+    "keywords": [
+      "000",
+      "26",
+      "422",
+      "ahead",
+      "banking",
+      "buying",
+      "close",
+      "decision",
+      "expect",
+      "fed",
+      "flat",
+      "focu",
+      "fomc",
+      "gold",
+      "highlight",
+      "index",
+      "india",
+      "indian",
+      "investor",
+      "jump",
+      "mark",
+      "market",
+      "meeting",
+      "nifty",
+      "point"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1852688158814799",
+      "title": "Hypnotized (Instrumental)",
+      "artist": "Company Money",
+      "mood": "news"
+    },
+    "media_id": "18104253794207406",
+    "permalink": "https://www.instagram.com/reel/DguZqqxlGnG/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-104829/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-104829/02.jpg"
+    ],
+    "posted_at": 1796813349.245477
   }
 ]

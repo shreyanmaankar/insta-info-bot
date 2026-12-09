@@ -1686,5 +1686,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-104829/02.jpg"
     ],
     "posted_at": 1796813349.245477
+  },
+  {
+    "post_id": "20261209-123139",
+    "kind": "reel",
+    "title": "Saudi Arabia's Kingdom Tower Damaged in Houthi Strike",
+    "keywords": [
+      "13",
+      "arabia",
+      "attack",
+      "damage",
+      "damaged",
+      "houthi",
+      "iconic",
+      "injured",
+      "kingdom",
+      "saudi",
+      "seen",
+      "strike",
+      "tower"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-09 18:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1866485437031985",
+      "title": "Understory",
+      "artist": "Ross Lara",
+      "mood": "dramatic"
+    },
+    "media_id": "18130204903920869",
+    "permalink": "https://www.instagram.com/reel/DguleHEDhoA/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-123139/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-123139/02.jpg"
+    ],
+    "posted_at": 1796819536.2066548
   }
 ]

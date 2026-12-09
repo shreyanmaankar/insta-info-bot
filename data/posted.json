@@ -1513,5 +1513,40 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-064748/02.jpg"
     ],
     "posted_at": 1796798915.3308496
+  },
+  {
+    "post_id": "20261209-081946",
+    "kind": "reel",
+    "title": "AI Assistant Helps Astronomer Discover New Dwarf Planet Candidate",
+    "keywords": [
+      "anthropic",
+      "candidate",
+      "claude",
+      "discover",
+      "dwarf",
+      "find",
+      "help",
+      "helped",
+      "planet"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "9513789255356881",
+      "title": "Power On (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "inspiring"
+    },
+    "media_id": "18364160182221378",
+    "permalink": "https://www.instagram.com/reel/DguIqAWAgdw/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-081946/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-081946/02.jpg"
+    ],
+    "posted_at": 1796804439.159328
   }
 ]

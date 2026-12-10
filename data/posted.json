@@ -2235,5 +2235,48 @@
     "kind": "skip",
     "posted_at": 1796884276.611045,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261210-080234",
+    "kind": "reel",
+    "title": "November Warming Exceeds 2 Degrees As 2026 Could Be Hottest Year",
+    "keywords": [
+      "10",
+      "2",
+      "2026",
+      "degree",
+      "exceed",
+      "global",
+      "google",
+      "haaland",
+      "hottest",
+      "imdb",
+      "join",
+      "make",
+      "messi",
+      "november",
+      "record",
+      "sooryavanshi",
+      "warming"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "723877549765908",
+      "title": "Take A Walk (Instrumental)",
+      "artist": "Sleeping Lion",
+      "mood": "dramatic"
+    },
+    "media_id": "17986515876130484",
+    "permalink": "https://www.instagram.com/reel/DgwreZJgaCS/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-080234/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-080234/02.jpg"
+    ],
+    "posted_at": 1796889803.3489354
   }
 ]

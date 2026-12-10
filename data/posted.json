@@ -2066,5 +2066,47 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261209-213140/02.jpg"
     ],
     "posted_at": 1796851947.0302453
+  },
+  {
+    "post_id": "20261210-003140",
+    "kind": "reel",
+    "title": "US Federal Reserve Raises Interest Rates as Bitcoin Reacts",
+    "keywords": [
+      "25",
+      "50k",
+      "above",
+      "again",
+      "basi",
+      "bitcoin",
+      "elevated",
+      "fed",
+      "hike",
+      "inflation",
+      "interest",
+      "point",
+      "raise",
+      "rate",
+      "second",
+      "trade"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-10 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "9656635367728942",
+      "title": "By Myself (Instrumental)",
+      "artist": "Ben & Dev",
+      "mood": "news"
+    },
+    "media_id": "18108373847369036",
+    "permalink": "https://www.instagram.com/reel/Dgv354nIgFZ/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-003140/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-003140/02.jpg"
+    ],
+    "posted_at": 1796862767.3272474
   }
 ]

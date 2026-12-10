@@ -2108,5 +2108,47 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-003140/02.jpg"
     ],
     "posted_at": 1796862767.3272474
+  },
+  {
+    "post_id": "20261210-031614",
+    "kind": "reel",
+    "title": "India-US Trade Deal Close But Not Likely at G20 Summit",
+    "keywords": [
+      "announced",
+      "announcement",
+      "close",
+      "deal",
+      "denie",
+      "g20",
+      "india-u",
+      "likely",
+      "marco",
+      "miami",
+      "rubio",
+      "sure",
+      "think",
+      "trade",
+      "very",
+      "week"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1704551184273568",
+      "title": "Waves (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "17920063053556928",
+    "permalink": "https://www.instagram.com/reel/DgwKszwBqMs/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-031614/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-031614/02.jpg"
+    ],
+    "posted_at": 1796872611.879498
   }
 ]

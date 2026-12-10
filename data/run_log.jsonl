@@ -206,3 +206,4 @@
 {"at": "2026-12-10T17:01:52+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-10T17:47:38+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Data of 1.7 Million Passengers Stolen in Changi Airport Hack", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DgxIkiWydwR/"}
 {"at": "2026-12-10T18:01:18+05:30", "action": "skip_slot", "slot": "2026-12-10 18:00", "reason": "breaking post went out in the last 60 min"}
+{"at": "2026-12-10T18:31:50+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}

@@ -2507,5 +2507,96 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-134921/02.jpg"
     ],
     "posted_at": 1796910610.1388385
+  },
+  {
+    "post_id": "20261210-153619",
+    "kind": "reel",
+    "title": "24-hour roundup",
+    "keywords": [],
+    "is_breaking": false,
+    "post_type": "roundup",
+    "images": 6,
+    "dry_run": false,
+    "slot_key": "2026-12-10 21:00",
+    "story_keywords": [
+      [
+        "guarantee",
+        "invite",
+        "moscow",
+        "peace",
+        "putin",
+        "safety",
+        "talk",
+        "zelensky",
+        "zelenskyy"
+      ],
+      [
+        "afd",
+        "east",
+        "far-right",
+        "germany",
+        "government",
+        "next",
+        "now",
+        "power",
+        "state"
+      ],
+      [
+        "000",
+        "350",
+        "6",
+        "ampere",
+        "analysi",
+        "following",
+        "gta",
+        "launch",
+        "owner",
+        "ps4",
+        "ps5",
+        "upgraded",
+        "week"
+      ],
+      [
+        "25",
+        "ends",
+        "mars",
+        "mission",
+        "nasa",
+        "odyssey",
+        "orbiting",
+        "planet",
+        "red"
+      ],
+      [
+        "asset",
+        "control",
+        "dispute",
+        "family",
+        "feud",
+        "lakshmi",
+        "mediation",
+        "reject",
+        "scrutiny",
+        "son",
+        "srinivasan",
+        "sudarshan",
+        "trust",
+        "tvs",
+        "venu"
+      ]
+    ],
+    "audio": {
+      "audio_id": "1198038750753302",
+      "title": "Run It Up",
+      "artist": "SugarBeats",
+      "mood": "news"
+    },
+    "media_id": "18116101028627946",
+    "permalink": "https://www.instagram.com/reel/DgxfaprOvGh/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-153619/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-153619/02.jpg"
+    ],
+    "posted_at": 1796917039.2878237
   }
 ]

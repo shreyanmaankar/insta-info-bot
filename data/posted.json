@@ -2191,5 +2191,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-033158/02.jpg"
     ],
     "posted_at": 1796873574.9274201
+  },
+  {
+    "post_id": "20261210-060157",
+    "kind": "reel",
+    "title": "SpiceJet Shares Suspended From Trading on BSE Over Penal Reasons",
+    "keywords": [
+      "airline",
+      "bse",
+      "cash-strapped",
+      "flight",
+      "ground",
+      "penal",
+      "reason",
+      "share",
+      "spicejet",
+      "suspend",
+      "suspended",
+      "trading"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1700926814543903",
+      "title": "Breaking News",
+      "artist": "Afterlight",
+      "mood": "news"
+    },
+    "media_id": "18029638280946278",
+    "permalink": "https://www.instagram.com/reel/DgwdqtBu5RO/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-060157/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-060157/02.jpg"
+    ],
+    "posted_at": 1796882559.7266595
   }
 ]

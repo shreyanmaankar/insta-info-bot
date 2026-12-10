@@ -2317,5 +2317,40 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-083345/02.jpg"
     ],
     "posted_at": 1796891686.3203979
+  },
+  {
+    "post_id": "20261210-093211",
+    "kind": "reel",
+    "title": "Telangana Races to Contain Outbreak of Deadly Nipah Virus",
+    "keywords": [
+      "deadly",
+      "fight",
+      "indian",
+      "nipah",
+      "race",
+      "spread",
+      "state",
+      "telangana",
+      "viru"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-10 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1510322433562000",
+      "title": "New Day (Instrumental)",
+      "artist": "Tony Dark Eyes",
+      "mood": "suspense"
+    },
+    "media_id": "17999224149112437",
+    "permalink": "https://www.instagram.com/reel/Dgw1u6OOdXd/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-093211/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-093211/02.jpg"
+    ],
+    "posted_at": 1796895172.5623481
   }
 ]

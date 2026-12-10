@@ -2456,5 +2456,56 @@
     "kind": "skip",
     "posted_at": 1796905878.160898,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261210-134921",
+    "kind": "reel",
+    "title": "US Fed Raises Interest Rates as Inflation Pressures Signal More Hikes",
+    "keywords": [
+      "2027",
+      "advisory",
+      "availability",
+      "china",
+      "climb",
+      "consumer",
+      "copper",
+      "cpi",
+      "data",
+      "decline",
+      "demand",
+      "expectation",
+      "fed",
+      "gain",
+      "give",
+      "hike",
+      "import",
+      "index",
+      "kedia",
+      "outlook",
+      "pressure",
+      "price",
+      "rate",
+      "reinforce",
+      "rising"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2098310263661733",
+      "title": "Angelina (feat. Duane)",
+      "artist": "Afro Sound Machine",
+      "mood": "news"
+    },
+    "media_id": "17996000717864761",
+    "permalink": "https://www.instagram.com/reel/DgxTKKJJM1q/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-134921/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-134921/02.jpg"
+    ],
+    "posted_at": 1796910610.1388385
   }
 ]

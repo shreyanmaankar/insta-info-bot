@@ -2598,5 +2598,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-153619/02.jpg"
     ],
     "posted_at": 1796917039.2878237
+  },
+  {
+    "post_id": "20261210-174642",
+    "kind": "reel",
+    "title": "New Maps Reveal Milky Way’s Hidden Bubbles and Star Fields",
+    "keywords": [
+      "000-light-year-long",
+      "9",
+      "bubble-filled",
+      "chinese",
+      "exploring",
+      "landscape",
+      "milky",
+      "mystery",
+      "reveal",
+      "scientist",
+      "structure",
+      "unravel",
+      "way"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "9513789255356881",
+      "title": "Power On (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "inspiring"
+    },
+    "media_id": "17970540738253776",
+    "permalink": "https://www.instagram.com/reel/DgxuUsBBWVo/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-174642/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-174642/02.jpg"
+    ],
+    "posted_at": 1796924849.1808424
   }
 ]

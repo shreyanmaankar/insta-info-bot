@@ -2637,5 +2637,55 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-174642/02.jpg"
     ],
     "posted_at": 1796924849.1808424
+  },
+  {
+    "post_id": "20261210-181657",
+    "kind": "reel",
+    "title": "Israel's Parliament Meets for Vote to Form New Government",
+    "keywords": [
+      "25",
+      "addresse",
+      "ahead",
+      "brink",
+      "confidence",
+      "eisenkot",
+      "election",
+      "emerging",
+      "face",
+      "gadi",
+      "government",
+      "hope",
+      "imminent",
+      "israel",
+      "israeli",
+      "knesset",
+      "meet",
+      "minister",
+      "netanyahu",
+      "ouster",
+      "parliament",
+      "replace",
+      "unseat",
+      "vote"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1398708005534148",
+      "title": "Walk",
+      "artist": "LAVLO",
+      "mood": "news"
+    },
+    "media_id": "18080893001487149",
+    "permalink": "https://www.instagram.com/reel/DgxxyEcRCHs/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-181657/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-181657/02.jpg"
+    ],
+    "posted_at": 1796926663.916104
   }
 ]

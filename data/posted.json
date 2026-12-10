@@ -2352,5 +2352,53 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-093211/02.jpg"
     ],
     "posted_at": 1796895172.5623481
+  },
+  {
+    "post_id": "20261210-101757",
+    "kind": "reel",
+    "title": "Gold Prices Fall After US Federal Reserve Signals Future Rate Hikes",
+    "keywords": [
+      "assess",
+      "bnp",
+      "fall",
+      "fed",
+      "forti",
+      "gain",
+      "gijsel",
+      "gold",
+      "hike",
+      "hold",
+      "next",
+      "once",
+      "pariba",
+      "price",
+      "quickly",
+      "quite",
+      "rally",
+      "rate",
+      "signal",
+      "silver",
+      "trader",
+      "turn"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1744948239772680",
+      "title": "Greatness",
+      "artist": "Jordan Olmos",
+      "mood": "news"
+    },
+    "media_id": "18117918911177752",
+    "permalink": "https://www.instagram.com/reel/Dgw7DYETXyp/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-101757/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-101757/02.jpg"
+    ],
+    "posted_at": 1796897970.6200674
   }
 ]

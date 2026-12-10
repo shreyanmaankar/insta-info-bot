@@ -2693,5 +2693,36 @@
     "kind": "skip",
     "posted_at": 1796927476.1644766,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261210-213146",
+    "kind": "reel",
+    "title": "Google Announces Two New AI Audio Transcription Models",
+    "keywords": [
+      "1",
+      "announce",
+      "gemini",
+      "google",
+      "transcribe"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-11 03:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "753392087040831",
+      "title": "Watch Me (Instrumental)",
+      "artist": "Alex Blue",
+      "mood": "tech"
+    },
+    "media_id": "17922356373538207",
+    "permalink": "https://www.instagram.com/reel/DgyIFUxqSh9/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-213146/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-213146/02.jpg"
+    ],
+    "posted_at": 1796938355.5540192
   }
 ]

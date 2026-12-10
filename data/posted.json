@@ -2278,5 +2278,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-080234/02.jpg"
     ],
     "posted_at": 1796889803.3489354
+  },
+  {
+    "post_id": "20261210-083345",
+    "kind": "reel",
+    "title": "BSE Suspends SpiceJet Shares Over Delayed Financial Results",
+    "keywords": [
+      "appeal",
+      "bse",
+      "challenge",
+      "hearing",
+      "move",
+      "order",
+      "sat",
+      "spicejet",
+      "stock",
+      "suspended",
+      "suspension",
+      "tomorrow",
+      "trading"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1579921342191993",
+      "title": "Motive (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "18121259144611127",
+    "permalink": "https://www.instagram.com/reel/DgwvD-wTcrk/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-083345/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-083345/02.jpg"
+    ],
+    "posted_at": 1796891686.3203979
   }
 ]

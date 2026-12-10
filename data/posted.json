@@ -2150,5 +2150,46 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-031614/02.jpg"
     ],
     "posted_at": 1796872611.879498
+  },
+  {
+    "post_id": "20261210-033158",
+    "kind": "reel",
+    "title": "US House Passes Bill to Ban Government Officials From Buying Stocks",
+    "keywords": [
+      "allegation",
+      "ban",
+      "banning",
+      "bill",
+      "buying",
+      "government",
+      "govt",
+      "house",
+      "insider",
+      "lawmaker",
+      "official",
+      "passe",
+      "president",
+      "stock",
+      "trading"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-10 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1540755600953104",
+      "title": "Stardust (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "18234387871326998",
+    "permalink": "https://www.instagram.com/reel/DgwMh5YCI-9/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-033158/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-033158/02.jpg"
+    ],
+    "posted_at": 1796873574.9274201
   }
 ]

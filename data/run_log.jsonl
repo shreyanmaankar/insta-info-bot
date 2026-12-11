@@ -271,3 +271,4 @@
 {"at": "2026-12-11T22:16:33+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-11T23:16:06+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-11T23:33:16+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Trump Announces Holiday Ceasefires and Prisoner Exchange With Russia", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/Dg0U65qPHK-/"}
+{"at": "2026-12-12T00:01:13+05:30", "action": "skip_slot", "slot": "2026-12-12 00:00", "reason": "breaking post went out in the last 60 min"}

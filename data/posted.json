@@ -3242,5 +3242,55 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-190203/02.jpg"
     ],
     "posted_at": 1797015772.4559617
+  },
+  {
+    "post_id": "20261211-204627",
+    "kind": "reel",
+    "title": "OpenAI Launches New GPT-6.3 Astra Model With Video and Audio",
+    "keywords": [
+      "6.3",
+      "adding",
+      "announce",
+      "astra",
+      "audio",
+      "call",
+      "card",
+      "chatgpt",
+      "effort",
+      "gpt",
+      "gpt-6.3",
+      "launche",
+      "lukewarm",
+      "model",
+      "natively",
+      "now",
+      "openai",
+      "persistent",
+      "previou",
+      "reasoning",
+      "reception",
+      "slowdown",
+      "system",
+      "understand"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "531446962511377",
+      "title": "Billboard (Instrumental)",
+      "artist": "Afro Sound Machine",
+      "mood": "tech"
+    },
+    "media_id": "18125622301947896",
+    "permalink": "https://www.instagram.com/reel/Dg0nza5oKxW/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-204627/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-204627/02.jpg"
+    ],
+    "posted_at": 1797022094.3752723
   }
 ]

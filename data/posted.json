@@ -3114,5 +3114,39 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-153436/02.jpg"
     ],
     "posted_at": 1797003336.7754877
+  },
+  {
+    "post_id": "20261211-161644",
+    "kind": "reel",
+    "title": "GTA VI Wins Eight Trophies Including Game of the Year at 2026 Awards",
+    "keywords": [
+      "2026",
+      "award",
+      "board",
+      "eight",
+      "game",
+      "gta",
+      "sweep",
+      "wins"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "300232222883384",
+      "title": "Tell Me How It Goes (Instrumental)",
+      "artist": "Adam Griffith",
+      "mood": "energetic"
+    },
+    "media_id": "18348435613248503",
+    "permalink": "https://www.instagram.com/reel/Dg0I0g8QUYu/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-161644/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-161644/02.jpg"
+    ],
+    "posted_at": 1797005848.2130907
   }
 ]

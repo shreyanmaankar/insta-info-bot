@@ -2814,5 +2814,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-033247/02.jpg"
     ],
     "posted_at": 1796960016.8288233
+  },
+  {
+    "post_id": "20261211-063146",
+    "kind": "reel",
+    "title": "Gadi Eisenkot ousts Benjamin Netanyahu to become Israel's new Prime Minister",
+    "keywords": [
+      "cabinet",
+      "chair",
+      "eisenkot",
+      "gadi",
+      "hold",
+      "israel",
+      "israeli",
+      "meeting",
+      "netanyahu",
+      "oust",
+      "ousting",
+      "react",
+      "world"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-11 12:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "523966117385305",
+      "title": "Big Leagues (Instrumental)",
+      "artist": "Mike Floss",
+      "mood": "news"
+    },
+    "media_id": "18295327579291201",
+    "permalink": "https://www.instagram.com/reel/DgzF7KeqZDz/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-063146/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-063146/02.jpg"
+    ],
+    "posted_at": 1796970780.7646391
   }
 ]

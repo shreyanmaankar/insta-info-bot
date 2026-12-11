@@ -2775,5 +2775,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-003209/02.jpg"
     ],
     "posted_at": 1796949201.1039658
+  },
+  {
+    "post_id": "20261211-033247",
+    "kind": "reel",
+    "title": "Uzbekistan's Javokhir Sindarov Wins World Chess Championship At Age 21",
+    "keywords": [
+      "21",
+      "championship",
+      "chess",
+      "crown",
+      "dethroned",
+      "draw",
+      "gukesh",
+      "javokhir",
+      "seal",
+      "sindarov",
+      "uzbekistan",
+      "wins",
+      "world"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-11 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "617195401283615",
+      "title": "Catch The Spirit (Instrumental)",
+      "artist": "Global Genius",
+      "mood": "inspiring"
+    },
+    "media_id": "18457388119122351",
+    "permalink": "https://www.instagram.com/reel/DgyxZe_BAWQ/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-033247/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-033247/02.jpg"
+    ],
+    "posted_at": 1796960016.8288233
   }
 ]

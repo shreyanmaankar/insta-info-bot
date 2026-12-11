@@ -3196,5 +3196,51 @@
     "kind": "skip",
     "posted_at": 1797013873.030254,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261211-190203",
+    "kind": "reel",
+    "title": "How and Where to Watch the Geminid Meteor Shower Online for Free",
+    "keywords": [
+      "2026",
+      "astronomy",
+      "best",
+      "dark",
+      "dazzling",
+      "display",
+      "event",
+      "free",
+      "geminid",
+      "guide",
+      "livestream",
+      "meteor",
+      "online",
+      "peak",
+      "richest",
+      "shower",
+      "skie",
+      "streak",
+      "terrific",
+      "timing"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "302055452405923",
+      "title": "Me Gusta (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "calm"
+    },
+    "media_id": "17929501185442553",
+    "permalink": "https://www.instagram.com/reel/Dg0bvkzhm6S/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-190203/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-190203/02.jpg"
+    ],
+    "posted_at": 1797015772.4559617
   }
 ]

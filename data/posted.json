@@ -2724,5 +2724,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261210-213146/02.jpg"
     ],
     "posted_at": 1796938355.5540192
+  },
+  {
+    "post_id": "20261211-003209",
+    "kind": "reel",
+    "title": "Gadi Eisenkot Becomes Israel's Prime Minister After Knesset Confidence Vote",
+    "keywords": [
+      "become",
+      "benjamin",
+      "call",
+      "chief",
+      "closer",
+      "confidence",
+      "east",
+      "eisenkot",
+      "ex-army",
+      "gadi",
+      "gaza",
+      "great",
+      "he'll",
+      "israel",
+      "job",
+      "lost",
+      "mean",
+      "middle",
+      "minister",
+      "netanyahu",
+      "now",
+      "oust",
+      "ousted",
+      "prime",
+      "son"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-11 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2923567651413572",
+      "title": "Feelings Matter (Instrumental)",
+      "artist": "Kiri T",
+      "mood": "dramatic"
+    },
+    "media_id": "18143036602724400",
+    "permalink": "https://www.instagram.com/reel/DgycxQUuZna/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-003209/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-003209/02.jpg"
+    ],
+    "posted_at": 1796949201.1039658
   }
 ]

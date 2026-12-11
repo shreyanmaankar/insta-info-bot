@@ -3023,5 +3023,96 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-123459/02.jpg"
     ],
     "posted_at": 1796992544.4618764
+  },
+  {
+    "post_id": "20261211-153436",
+    "kind": "reel",
+    "title": "24-hour roundup",
+    "keywords": [],
+    "is_breaking": false,
+    "post_type": "roundup",
+    "images": 6,
+    "dry_run": false,
+    "slot_key": "2026-12-11 21:00",
+    "story_keywords": [
+      [
+        "act",
+        "amodei",
+        "anthropic",
+        "ceo",
+        "dario",
+        "destroy",
+        "llms",
+        "open",
+        "person",
+        "through",
+        "trace",
+        "want"
+      ],
+      [
+        "congratulate",
+        "eisenkot",
+        "fight",
+        "israeli",
+        "netanyahu",
+        "oust",
+        "ouster",
+        "react",
+        "think",
+        "trump",
+        "vows",
+        "world"
+      ],
+      [
+        "agency",
+        "building",
+        "canada",
+        "carney",
+        "ever",
+        "foreign",
+        "launching",
+        "quietly",
+        "service",
+        "set",
+        "spy"
+      ],
+      [
+        "among",
+        "breached",
+        "data",
+        "harry",
+        "meghan",
+        "million",
+        "passport",
+        "whose"
+      ],
+      [
+        "chaotic",
+        "deploy",
+        "drone",
+        "elephant",
+        "escaped",
+        "force",
+        "hunt",
+        "india",
+        "join",
+        "special",
+        "tiger",
+        "wild"
+      ]
+    ],
+    "audio": {
+      "audio_id": "1704551184273568",
+      "title": "Waves (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "18135410398818265",
+    "permalink": "https://www.instagram.com/reel/Dg0EB-1NBLa/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-153436/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-153436/02.jpg"
+    ],
+    "posted_at": 1797003336.7754877
   }
 ]

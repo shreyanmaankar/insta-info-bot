@@ -3148,5 +3148,47 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-161644/02.jpg"
     ],
     "posted_at": 1797005848.2130907
+  },
+  {
+    "post_id": "20261211-180229",
+    "kind": "reel",
+    "title": "Trump Announces Holiday Ceasefires and Prisoner Exchange With Russia",
+    "keywords": [
+      "2",
+      "3",
+      "404",
+      "agree",
+      "agreed",
+      "ceasefire",
+      "exchange",
+      "holiday",
+      "prisoner",
+      "putin",
+      "russia",
+      "separate",
+      "speak",
+      "truce",
+      "trump",
+      "ukraine"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1540755600953104",
+      "title": "Stardust (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "dramatic"
+    },
+    "media_id": "17927804592223967",
+    "permalink": "https://www.instagram.com/reel/Dg0U65qPHK-/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-180229/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261211-180229/02.jpg"
+    ],
+    "posted_at": 1797012196.7857199
   }
 ]

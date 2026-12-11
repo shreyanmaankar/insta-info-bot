@@ -52,14 +52,25 @@ worth (1-10): how good is it for a beginner-friendly explainer post?
                politicians or parties accusing/attacking/insulting each other (statements, jibes, slogans)
                — report what a law/policy/decision DOES, never the political blame game.
 sensitive (true/false): true ONLY for communal/religious conflict, hate, graphic violence, sexual crime,
-               suicide, or unconfirmed rumours. Disasters and accidents are NOT sensitive (report factually).
+               suicide, or unconfirmed rumours. Also true when the debate is mainly about religion, caste, a religious
+               animal/practice/place (e.g. cow laws, conversion, temple/mosque disputes) - these inflame, not inform.
+               Debate must be about policy, money, technology, lifestyle or rules - not faith or identity. Disasters and accidents are NOT sensitive (report factually).
 category: one of economy, business, tech, science, world, india, sports, health, environment, other.
-angle: one short line — the most interesting thing to explain to a beginner.
+debate (1-10): how much do ordinary people DISAGREE or argue about this in daily life? We want stories that
+               spark comments because reasonable people see them differently.
+  HIGH (7-10): new laws/rules people split on (social-media age limits, work hours, reservations/quotas, taxes,
+               subsidies, bans), AI replacing jobs, EV vs petrol, big tech vs regulators, privacy vs security,
+               education/exam policy, city/lifestyle trade-offs, "is X worth it" money questions,
+               sports/cricket selection or rule controversies, celebrity-brand or company backlash debates.
+  LOW  (1-4):  plain facts nobody argues about (a launch date, a data release, a weather report).
+  A debate story still needs a clear real event behind it. Political blame games stay LOW worth (see above).
+angle: one short line — the most interesting thing to explain to a beginner. For high-debate stories, state
+       the question people are split on, neutrally (e.g. "Should kids under 16 be banned from social media?").
 
 Stories:
 {stories}
 
-Answer JSON: {{"ratings": [{{"i": <number>, "worth": <1-10>, "sensitive": <bool>, "category": "...", "angle": "..."}}]}}"""
+Answer JSON: {{"ratings": [{{"i": <number>, "worth": <1-10>, "debate": <1-10>, "sensitive": <bool>, "category": "...", "angle": "..."}}]}}"""
 
 
 def rate_topics(topics: list[Topic]) -> list[tuple[Topic, dict]]:
@@ -74,7 +85,10 @@ def rate_topics(topics: list[Topic]) -> list[tuple[Topic, dict]]:
         r = ratings.get(n)
         if r and int(r.get("worth", 0)) >= MIN_WORTH and not r.get("sensitive"):
             picked.append((t, r))
-    picked.sort(key=lambda p: (p[0].is_breaking, int(p[1]["worth"]), p[0].score), reverse=True)
+    for _, r in picked:
+        r["debate"] = max(1, min(10, int(r.get("debate") or 1)))
+    # debate-worthy stories get far more comments/shares/reach, so they rank first (breaking still wins)
+    picked.sort(key=lambda p: (p[0].is_breaking, int(p[1]["worth"]) + 2 * p[1]["debate"], p[0].score), reverse=True)
     return picked
 
 
@@ -154,6 +168,11 @@ RULES
 - If articles disagree (different numbers, claims), list it in "conflicts" and use the most-cited version in facts.
 - "background" and "jargon" may use general knowledge, but only well-established, non-time-sensitive facts.
 - Plain, simple English. No opinions.
+- "perspectives": if the story is something people disagree about, list the 2-3 main viewpoints AS STATED in the
+  articles, each attributed ("held_by": who says it, e.g. "supporters", "industry groups", "the government",
+  "critics", "parents' groups") with its source numbers. Describe each side's argument in its strongest, fairest form.
+  Describe viewpoints by their ARGUMENT, not by party. Avoid party names, insults and loaded slogans - rephrase an
+  insult as the underlying concern ("critics worry it will be misused"). Never invent a viewpoint. If the articles show no real disagreement, leave it empty.
 
 Answer JSON:
 {{
@@ -167,6 +186,7 @@ Answer JSON:
   "jargon": [{{"term": "word a beginner may not know", "simple": "plain meaning"}}],
   "whats_next": "1-2 sentences, only if the articles say so, else empty",
   "conflicts": ["..."],
+  "perspectives": [{{"view": "the argument in one plain sentence", "held_by": "who says it", "sources": [1]}}],
   "confidence": "high|medium|low"
 }}
 Give 4-8 key_facts."""
@@ -216,7 +236,7 @@ def study(topic: Topic, rating: dict | None = None) -> dict | None:
         return None
     for key in ("headline", "what_happened", "background", "why_it_matters", "who_is_affected", "whats_next"):
         sheet[key] = str(sheet.get(key) or "")
-    for key in ("key_facts", "jargon", "conflicts"):
+    for key in ("key_facts", "jargon", "conflicts", "perspectives"):
         sheet[key] = sheet.get(key) if isinstance(sheet.get(key), list) else []
     sheet["category"] = sheet.get("category") or (rating or {}).get("category", "other")
     sheet["confidence"] = sheet.get("confidence") or "medium"
@@ -231,6 +251,7 @@ def study(topic: Topic, rating: dict | None = None) -> dict | None:
         "is_breaking": topic.is_breaking,
         "keywords": topic.fingerprint,
         "worth": (rating or {}).get("worth"),
+        "debate": (rating or {}).get("debate"),
         "sources": [{"n": i, "publisher": a["publisher"], "url": a["url"]} for i, a in enumerate(articles, 1)],
         "studied_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "model": ai.last_model_used,

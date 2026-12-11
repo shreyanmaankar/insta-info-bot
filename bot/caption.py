@@ -27,12 +27,23 @@ CAPTION_PROMPT = """Write an Instagram post from this VERIFIED fact sheet.
 FACT SHEET:
 {sheet}
 
+NEUTRALITY (very important — many stories here are debated, we show every side and pick none):
+- Never say or hint which side is right. No loaded words ("shocking", "slams", "disaster", "genius", "finally").
+- Attribute every claim ("supporters say…", "critics argue…", "the government says…"), never state a side's claim as fact.
+- Give each side its strongest, fairest argument in similar length and tone. Do not end on one side's point.
+- Never quote slogans, insults or emotional labels from either side - state the underlying argument calmly.
+- Facts stay facts; opinions stay attributed. No parties, politicians or religions praised or insulted.
+
 1) image_hook — the big ALL-CAPS headline printed over the photo. This decides if people stop scrolling.
    - 8-{max_words} words, written like a punchy news headline that tells the story AND creates curiosity, e.g.
        "<COUNTRY> PROPOSES <AMOUNT> PAYOUT TO FAMILIES FOR THIRD CHILD AND BEYOND"
        "<CEO> SAYS <PRODUCT> WAS MADE WITH ZERO <THING>"
        "EVERYONE EXPECTED <A>. <SUBJECT> JUST DID <B>"
    - must be true to the facts. NO fake urgency, NO "you won't believe", NO political side-taking, NO emojis
+   - if the fact sheet has "perspectives" (a debated story), make the headline the TENSION or the open QUESTION,
+     neutral and two-sided, e.g. "SHOULD UNDER-16s BE BANNED FROM SOCIAL MEDIA? <COUNTRY> SAYS YES. CRITICS SAY NO"
+     or "<LAW> PASSES. SUPPORTERS SAY IT <CALM BENEFIT>, CRITICS WORRY <CALM CONCERN>" - never a verdict,
+     never a quoted insult or slogan, never party names
    - highlight_words: 2-4 single words copied exactly from image_hook (names, numbers, key nouns) to colour saffron
 
 1b) photo_subjects — 1-3 real, photographable things with a Wikipedia page, most important first:
@@ -52,10 +63,13 @@ FACT SHEET:
    Blank line.
    "📌 What happened" — 2-3 short sentences, explain like to a 15-year-old.
    "🔍 Key points" — 3-5 bullet lines starting with "•", short, with the important numbers.
+   "⚖️ Both sides" — ONLY if the fact sheet has "perspectives": 2-3 bullets, one per viewpoint, each starting with
+       who says it ("• Supporters say …", "• Critics say …"), equally fair. Then say clearly: we don't take a side.
    "💡 Why it matters to you" — 2-3 sentences, practical impact on ordinary people.
    "📖 Simple meanings" — 1-3 jargon words as "Word = plain meaning" (skip section if no jargon).
    "🔮 What's next" — 1 sentence (skip if the fact sheet has nothing).
-   Then one engaging question to the audience (to get comments).
+   Then one engaging question to the audience (to get comments) — for debated stories ask something like
+   "Where do you stand? Tell us in the comments (and be kind to people who disagree)" - without hinting an answer.
    Then: "Follow {handle} for daily news, explained simply 🧡"
    Then: "Sources: <publishers>"
    Use ONLY facts from the fact sheet. Copy numbers exactly. Short paragraphs, plenty of line breaks.
@@ -83,7 +97,7 @@ def _nums(text: str) -> set[str]:
 
 def _sheet_for_prompt(sheet: dict) -> dict:
     keep = ("headline", "category", "what_happened", "key_facts", "background", "why_it_matters",
-            "who_is_affected", "jargon", "whats_next")
+            "who_is_affected", "jargon", "whats_next", "perspectives", "debate")
     s = {k: sheet.get(k) for k in keep}
     s["key_facts"] = [f["fact"] for f in sheet.get("key_facts", [])]
     s["publishers"] = sorted({src["publisher"] for src in sheet.get("sources", [])})

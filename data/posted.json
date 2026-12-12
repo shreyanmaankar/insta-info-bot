@@ -3298,5 +3298,56 @@
     "kind": "skip",
     "posted_at": 1797024689.9534075,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261212-003136",
+    "kind": "reel",
+    "title": "OpenAI Launches GPT-6.3 Astra With New Persistent Mode",
+    "keywords": [
+      "1",
+      "5.2",
+      "agent",
+      "astra",
+      "behind",
+      "call",
+      "china",
+      "claude",
+      "codex",
+      "consumer",
+      "cost",
+      "device",
+      "done",
+      "fable",
+      "gpt-6.3",
+      "job",
+      "keep",
+      "land",
+      "launche",
+      "lower",
+      "mode",
+      "openai",
+      "persistent",
+      "point",
+      "slowdown"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-12 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "341425191797100",
+      "title": "You Never Know (Instrumental)",
+      "artist": "Bryan Todd",
+      "mood": "tech"
+    },
+    "media_id": "18109576907634292",
+    "permalink": "https://www.instagram.com/reel/Dg1Bc_PsBcT/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261212-003136/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261212-003136/02.jpg"
+    ],
+    "posted_at": 1797035540.7658246
   }
 ]

@@ -3671,5 +3671,41 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261212-153312/02.jpg"
     ],
     "posted_at": 1797089636.5006318
+  },
+  {
+    "post_id": "20261212-183356",
+    "kind": "reel",
+    "title": "Trump to Host Xi for Dinner at G20 to Discuss Trade",
+    "keywords": [
+      "dinner",
+      "end",
+      "fair",
+      "g20",
+      "host",
+      "jinping",
+      "miami",
+      "reciprocal",
+      "summit",
+      "trump"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-13 00:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1700926814543903",
+      "title": "Breaking News",
+      "artist": "Afterlight",
+      "mood": "news"
+    },
+    "media_id": "18178771606454094",
+    "permalink": "https://www.instagram.com/reel/Dg29UdDttLJ/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261212-183356/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261212-183356/02.jpg"
+    ],
+    "posted_at": 1797100484.4493313
   }
 ]

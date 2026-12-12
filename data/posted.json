@@ -3560,5 +3560,116 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261212-131802/02.jpg"
     ],
     "posted_at": 1797081528.6634123
+  },
+  {
+    "post_id": "20261212-153312",
+    "kind": "reel",
+    "title": "24-hour roundup",
+    "keywords": [],
+    "is_breaking": false,
+    "post_type": "roundup",
+    "images": 6,
+    "dry_run": false,
+    "slot_key": "2026-12-12 21:00",
+    "story_keywords": [
+      [
+        "assent",
+        "become",
+        "bill",
+        "delimitation",
+        "droupadi",
+        "fresh",
+        "give",
+        "implement",
+        "law",
+        "linked",
+        "move",
+        "murmu",
+        "president",
+        "quota",
+        "quota-linked",
+        "reservation",
+        "women"
+      ],
+      [
+        "benjamin",
+        "bio",
+        "change",
+        "eisenkot",
+        "explainer",
+        "face",
+        "icc",
+        "inquiry",
+        "israel",
+        "losing",
+        "netanyahu",
+        "next",
+        "power",
+        "trial",
+        "warrant"
+      ],
+      [
+        "360",
+        "cable",
+        "cars",
+        "funicular",
+        "gadkari",
+        "germany-style",
+        "india",
+        "location",
+        "nitin",
+        "plan",
+        "railway",
+        "switzerland",
+        "train"
+      ],
+      [
+        "among",
+        "attack",
+        "gaza",
+        "husband",
+        "israeli",
+        "killed",
+        "pregnant",
+        "six",
+        "woman"
+      ],
+      [
+        "000",
+        "1",
+        "11",
+        "600",
+        "7",
+        "700",
+        "blast",
+        "explosion",
+        "explosive",
+        "factory",
+        "huge",
+        "injured",
+        "killed",
+        "least",
+        "like",
+        "nuclear",
+        "serbia",
+        "serbian",
+        "serie",
+        "tremor",
+        "trigger"
+      ]
+    ],
+    "audio": {
+      "audio_id": "1744948239772680",
+      "title": "Greatness",
+      "artist": "Jordan Olmos",
+      "mood": "news"
+    },
+    "media_id": "18135000826835802",
+    "permalink": "https://www.instagram.com/reel/Dg2ooYbhviZ/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261212-153312/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261212-153312/02.jpg"
+    ],
+    "posted_at": 1797089636.5006318
   }
 ]

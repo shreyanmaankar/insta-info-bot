@@ -3429,5 +3429,48 @@
     "kind": "skip",
     "posted_at": 1797057072.9513993,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261212-093520",
+    "kind": "reel",
+    "title": "India and EU to Sign Landmark Free Trade Agreement Next Week",
+    "keywords": [
+      "ahead",
+      "brussel",
+      "confirm",
+      "deal",
+      "der",
+      "fta",
+      "india",
+      "india-eu",
+      "leyen",
+      "modi",
+      "mother",
+      "next",
+      "signed",
+      "signing",
+      "ursula",
+      "visit",
+      "von"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-12 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "735839672867594",
+      "title": "Astral Plane (Instrumental)",
+      "artist": "bbox",
+      "mood": "news"
+    },
+    "media_id": "18004307169001794",
+    "permalink": "https://www.instagram.com/reel/Dg1_rPhBnAQ/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261212-093520/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261212-093520/02.jpg"
+    ],
+    "posted_at": 1797068156.0592575
   }
 ]

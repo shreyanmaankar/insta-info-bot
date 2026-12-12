@@ -3349,5 +3349,45 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261212-003136/02.jpg"
     ],
     "posted_at": 1797035540.7658246
+  },
+  {
+    "post_id": "20261212-033144",
+    "kind": "reel",
+    "title": "US Senate passes stopgap funding to avoid shutdown",
+    "keywords": [
+      "avert",
+      "bill",
+      "deadline",
+      "funding",
+      "government",
+      "hour",
+      "looming",
+      "passe",
+      "potential",
+      "senate",
+      "sending",
+      "shutdown",
+      "trump",
+      "vote"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-12 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1211414204067053",
+      "title": "Drift Away (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "calm"
+    },
+    "media_id": "18438543901145387",
+    "permalink": "https://www.instagram.com/reel/Dg1WIIYB_BD/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261212-033144/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261212-033144/02.jpg"
+    ],
+    "posted_at": 1797046381.8389618
   }
 ]

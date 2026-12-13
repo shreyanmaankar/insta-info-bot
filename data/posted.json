@@ -3712,5 +3712,53 @@
     "slot_key": "2026-12-13 03:00",
     "kind": "empty",
     "posted_at": 1797111091.6126163
+  },
+  {
+    "post_id": "20261213-003418",
+    "kind": "reel",
+    "title": "Trump Confirms Meeting With Modi as US-India Trade Deal Nears Completion",
+    "keywords": [
+      "bilateral",
+      "breakthrough",
+      "confirm",
+      "deal",
+      "fine",
+      "g20",
+      "going",
+      "he'll",
+      "hold",
+      "india",
+      "india-u",
+      "likely",
+      "meeting",
+      "miami",
+      "modi",
+      "official",
+      "optimistic",
+      "progress",
+      "talk",
+      "trade",
+      "trump",
+      "visit"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-13 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "523966117385305",
+      "title": "Big Leagues (Instrumental)",
+      "artist": "Mike Floss",
+      "mood": "news"
+    },
+    "media_id": "18122067299080376",
+    "permalink": "https://www.instagram.com/reel/Dg3mjm-BIWp/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-003418/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-003418/02.jpg"
+    ],
+    "posted_at": 1797122102.140912
   }
 ]

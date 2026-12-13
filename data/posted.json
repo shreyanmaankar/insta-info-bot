@@ -4027,5 +4027,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-093307/02.jpg"
     ],
     "posted_at": 1797154451.076306
+  },
+  {
+    "post_id": "20261213-123351",
+    "kind": "reel",
+    "title": "Deadly Explosions at Serbian Explosives Factory Leave 13 Dead and Hundreds Injured",
+    "keywords": [
+      "1",
+      "11",
+      "13",
+      "700",
+      "blast",
+      "bodie",
+      "deadly",
+      "describe",
+      "evacuated",
+      "explosion",
+      "factory",
+      "home",
+      "injured",
+      "killed",
+      "need",
+      "recover",
+      "rescuer",
+      "rise",
+      "rocking",
+      "ruin",
+      "ruled",
+      "sabotage",
+      "scream",
+      "serbia",
+      "survivor"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-13 18:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "723877549765908",
+      "title": "Take A Walk (Instrumental)",
+      "artist": "Sleeping Lion",
+      "mood": "dramatic"
+    },
+    "media_id": "18121212944030869",
+    "permalink": "https://www.instagram.com/reel/Dg44_-cvCNe/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-123351/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-123351/02.jpg"
+    ],
+    "posted_at": 1797165318.7066762
   }
 ]

@@ -3810,5 +3810,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-033147/02.jpg"
     ],
     "posted_at": 1797132746.2617936
+  },
+  {
+    "post_id": "20261213-040529",
+    "kind": "reel",
+    "title": "US Vice President JD Vance Declares Era of Globalism is Over",
+    "keywords": [
+      "ahead",
+      "bring",
+      "business",
+      "ceos",
+      "era",
+      "g20",
+      "globalism",
+      "home",
+      "jobs",
+      "meet",
+      "tell",
+      "vance"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "798563528031524",
+      "title": "Backcountry (feat. Jacquire King, Spencer Thomson)",
+      "artist": "The K Club",
+      "mood": "news"
+    },
+    "media_id": "18407012380163879",
+    "permalink": "https://www.instagram.com/reel/Dg3-uvsTH0D/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-040529/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-040529/02.jpg"
+    ],
+    "posted_at": 1797134779.0895724
   }
 ]

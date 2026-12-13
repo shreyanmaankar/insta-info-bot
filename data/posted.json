@@ -3894,5 +3894,54 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-063421/02.jpg"
     ],
     "posted_at": 1797143706.1761804
+  },
+  {
+    "post_id": "20261213-083322",
+    "kind": "reel",
+    "title": "Blockbuster Movie ‘Ramayana’ to Launch JioHotstar’s Paid Rental Service",
+    "keywords": [
+      "205",
+      "blockbuster",
+      "bring",
+      "cut",
+      "debut",
+      "edition",
+      "extended",
+      "hotstar",
+      "india",
+      "jiohotstar",
+      "launch",
+      "make",
+      "million",
+      "month",
+      "nitesh",
+      "ott",
+      "part",
+      "ramayana",
+      "release",
+      "rental",
+      "service",
+      "streaming",
+      "tiwari"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1143868916400625",
+      "title": "Spector",
+      "artist": "Sam Marshall",
+      "mood": "news"
+    },
+    "media_id": "18348887848259014",
+    "permalink": "https://www.instagram.com/reel/Dg4dYnnJ9MI/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-083322/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-083322/02.jpg"
+    ],
+    "posted_at": 1797150840.6460779
   }
 ]

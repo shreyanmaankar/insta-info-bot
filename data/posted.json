@@ -3943,5 +3943,38 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-083322/02.jpg"
     ],
     "posted_at": 1797150840.6460779
+  },
+  {
+    "post_id": "20261213-090353",
+    "kind": "reel",
+    "title": "Maruti Suzuki Warns of Production Hit After Supplier Fire in Haryana",
+    "keywords": [
+      "disruption",
+      "fire",
+      "flag",
+      "maruti",
+      "production",
+      "supplier",
+      "suzuki"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2098310263661733",
+      "title": "Angelina (feat. Duane)",
+      "artist": "Afro Sound Machine",
+      "mood": "news"
+    },
+    "media_id": "17917084863570797",
+    "permalink": "https://www.instagram.com/reel/Dg4g3-DT7Bz/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-090353/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-090353/02.jpg"
+    ],
+    "posted_at": 1797152682.2662492
   }
 ]

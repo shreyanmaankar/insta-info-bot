@@ -4114,5 +4114,108 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-140728/02.jpg"
     ],
     "posted_at": 1797170944.301767
+  },
+  {
+    "post_id": "20261213-153334",
+    "kind": "reel",
+    "title": "24-hour roundup",
+    "keywords": [],
+    "is_breaking": false,
+    "post_type": "roundup",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-13 21:00",
+    "story_keywords": [
+      [
+        "7",
+        "announce",
+        "eisenkot",
+        "failure",
+        "inquiry",
+        "israeli",
+        "mideast",
+        "oct",
+        "other",
+        "security"
+      ],
+      [
+        "ahead",
+        "approach",
+        "back",
+        "basic",
+        "deal",
+        "deck",
+        "dinner",
+        "downplay",
+        "era",
+        "expect",
+        "expectation",
+        "explainer",
+        "figure",
+        "g20",
+        "globalism",
+        "india-eu",
+        "inflation",
+        "message",
+        "sets",
+        "summit",
+        "trade",
+        "trump",
+        "trump-xi",
+        "vance"
+      ],
+      [
+        "1",
+        "13",
+        "800",
+        "alive",
+        "begin",
+        "blast",
+        "bodie",
+        "count",
+        "deadly",
+        "death",
+        "describe",
+        "explosion",
+        "factory",
+        "home",
+        "horror",
+        "injured",
+        "luck",
+        "mourn",
+        "mourning",
+        "national",
+        "recall",
+        "recover",
+        "rescuer",
+        "rise",
+        "rocking"
+      ],
+      [
+        "alive",
+        "captured",
+        "eight-day",
+        "escaped",
+        "india",
+        "loose",
+        "recaptured",
+        "search",
+        "tiger",
+        "vandalur"
+      ]
+    ],
+    "audio": {
+      "audio_id": "1511880570018285",
+      "title": "You Got This",
+      "artist": "Ecklectic Music",
+      "mood": "news"
+    },
+    "media_id": "18182216080445868",
+    "permalink": "https://www.instagram.com/reel/Dg5NeE8zpNF/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-153334/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-153334/02.jpg"
+    ],
+    "posted_at": 1797176063.215124
   }
 ]

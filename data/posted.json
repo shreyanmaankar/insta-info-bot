@@ -4217,5 +4217,48 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-153334/02.jpg"
     ],
     "posted_at": 1797176063.215124
+  },
+  {
+    "post_id": "20261213-183417",
+    "kind": "reel",
+    "title": "Explosion at West Bengal Underground Coal Mine Leaves Workers Trapped",
+    "keywords": [
+      "60",
+      "bengal",
+      "blast",
+      "coal",
+      "dozen",
+      "explosion",
+      "feared",
+      "injured",
+      "killed",
+      "leave",
+      "massive",
+      "mine",
+      "other",
+      "several",
+      "trapped",
+      "west",
+      "worker"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-14 00:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2923567651413572",
+      "title": "Feelings Matter (Instrumental)",
+      "artist": "Kiri T",
+      "mood": "dramatic"
+    },
+    "media_id": "18103443023433477",
+    "permalink": "https://www.instagram.com/reel/Dg5iOzBTOR8/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-183417/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-183417/02.jpg"
+    ],
+    "posted_at": 1797186943.1867747
   }
 ]

@@ -3760,5 +3760,55 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-003418/02.jpg"
     ],
     "posted_at": 1797122102.140912
+  },
+  {
+    "post_id": "20261213-033147",
+    "kind": "reel",
+    "title": "India and Canada Announce Landmark Free Trade Agreement",
+    "keywords": [
+      "announce",
+      "canada",
+      "carney",
+      "conclude",
+      "deal",
+      "declaration",
+      "economic",
+      "era",
+      "eyes",
+      "four-nation",
+      "high-stake",
+      "highlight",
+      "historic",
+      "hold",
+      "india",
+      "india-canada",
+      "milestone",
+      "modi",
+      "pact",
+      "talk",
+      "ties",
+      "tour",
+      "trade",
+      "witness"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-13 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "9513789255356881",
+      "title": "Power On (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "inspiring"
+    },
+    "media_id": "18099116087667152",
+    "permalink": "https://www.instagram.com/reel/Dg363r0zEZW/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-033147/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-033147/02.jpg"
+    ],
+    "posted_at": 1797132746.2617936
   }
 ]

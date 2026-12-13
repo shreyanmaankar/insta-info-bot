@@ -4260,5 +4260,48 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-183417/02.jpg"
     ],
     "posted_at": 1797186943.1867747
+  },
+  {
+    "post_id": "20261213-214631",
+    "kind": "reel",
+    "title": "India and Canada Finalize Comprehensive Free Trade Agreement",
+    "keywords": [
+      "ambition",
+      "canada",
+      "clinche",
+      "concession",
+      "deal",
+      "export",
+      "farm",
+      "india",
+      "investment",
+      "landmark",
+      "mark",
+      "milestone",
+      "pledge",
+      "strike",
+      "tariff",
+      "tension",
+      "trade"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-14 03:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "976299230340697",
+      "title": "Someday (Instrumental)",
+      "artist": "Cy Curnin",
+      "mood": "inspiring"
+    },
+    "media_id": "17918846460561283",
+    "permalink": "https://www.instagram.com/reel/Dg54JhSJAAP/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-214631/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-214631/02.jpg"
+    ],
+    "posted_at": 1797198435.8986325
   }
 ]

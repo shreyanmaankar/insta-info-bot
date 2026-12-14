@@ -4440,5 +4440,37 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-033219/02.jpg"
     ],
     "posted_at": 1797219189.8697047
+  },
+  {
+    "post_id": "20261214-061642",
+    "kind": "single",
+    "title": "Meta Platforms Facebook, Instagram and WhatsApp Face Massive Global Outage",
+    "keywords": [
+      "access",
+      "facebook",
+      "instagram",
+      "issue",
+      "many",
+      "mega",
+      "meta",
+      "outage",
+      "platform",
+      "thousand",
+      "user",
+      "whatsapp"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": null,
+    "media_id": "18109791761237386",
+    "permalink": "https://www.instagram.com/p/Dg6yhqGEhja/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-061642/01.jpg"
+    ],
+    "posted_at": 1797229029.6302278
   }
 ]

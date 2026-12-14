@@ -4354,5 +4354,40 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-003155/02.jpg"
     ],
     "posted_at": 1797208355.868979
+  },
+  {
+    "post_id": "20261214-020259",
+    "kind": "reel",
+    "title": "5.8-Magnitude Earthquake Hits Northwest China, Killing At Least 16",
+    "keywords": [
+      "14",
+      "5.8",
+      "5.8-magnitude",
+      "china",
+      "earthquake",
+      "hits",
+      "killed",
+      "magnitude",
+      "northwest"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1276293710124582",
+      "title": "Landscapes (Instrumental)",
+      "artist": "Alex Blue",
+      "mood": "dramatic"
+    },
+    "media_id": "18006827810801704",
+    "permalink": "https://www.instagram.com/reel/Dg6Vm8FTpZr/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-020259/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-020259/02.jpg"
+    ],
+    "posted_at": 1797213882.206378
   }
 ]

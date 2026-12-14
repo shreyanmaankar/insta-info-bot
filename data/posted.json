@@ -4528,5 +4528,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-080913/02.jpg"
     ],
     "posted_at": 1797235795.6605976
+  },
+  {
+    "post_id": "20261214-094024",
+    "kind": "reel",
+    "title": "Microsoft Cloud Outage Disrupts IndiGo, Cancelling Hundreds of Flights Across India",
+    "keywords": [
+      "000",
+      "200",
+      "287",
+      "38",
+      "51",
+      "airline",
+      "airport",
+      "aviation",
+      "azure",
+      "biggest",
+      "cancel",
+      "cancellation",
+      "cancelled",
+      "check-in",
+      "chennai",
+      "civil",
+      "disruption",
+      "due",
+      "flight",
+      "global",
+      "impacted",
+      "india",
+      "indigo",
+      "microsoft",
+      "ministry"
+    ],
+    "is_breaking": true,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-14 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1219110289684060",
+      "title": "Catch 22 (Instrumental)",
+      "artist": "Danie",
+      "mood": "tech"
+    },
+    "media_id": "17981195070159467",
+    "permalink": "https://www.instagram.com/reel/Dg7J4YUu-IB/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-094024/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-094024/02.jpg"
+    ],
+    "posted_at": 1797241282.6639569
   }
 ]

@@ -4906,5 +4906,54 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-183205/02.jpg"
     ],
     "posted_at": 1797273185.016842
+  },
+  {
+    "post_id": "20261214-211745",
+    "kind": "reel",
+    "title": "OpenAI Releases Skydive AI Agent to Control Computers by Voice",
+    "keywords": [
+      "chatgpt",
+      "claim",
+      "computer",
+      "control",
+      "faster",
+      "high-speed",
+      "human",
+      "launche",
+      "let",
+      "lets",
+      "mac",
+      "much",
+      "offer",
+      "openai",
+      "roll",
+      "skydive",
+      "speed",
+      "talking",
+      "use",
+      "user",
+      "voice",
+      "voice-controlled",
+      "way"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1702668799803810",
+      "title": "Glitch",
+      "artist": "Stelio Marshall",
+      "mood": "tech"
+    },
+    "media_id": "18135527761763364",
+    "permalink": "https://www.instagram.com/reel/Dg8ZtV4hnRj/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-211745/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-211745/02.jpg"
+    ],
+    "posted_at": 1797283143.2370656
   }
 ]

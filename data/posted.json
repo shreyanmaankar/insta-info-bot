@@ -4662,5 +4662,46 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-105138/02.jpg"
     ],
     "posted_at": 1797245551.3554013
+  },
+  {
+    "post_id": "20261214-111800",
+    "kind": "reel",
+    "title": "India Retail Inflation Rises to 6.17% in November Driven by Food Prices",
+    "keywords": [
+      "2nd",
+      "6.17",
+      "breache",
+      "forecast",
+      "hits",
+      "india",
+      "inflation",
+      "jump",
+      "limit",
+      "month",
+      "november",
+      "rbi",
+      "retail",
+      "rise",
+      "undershooting"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "735839672867594",
+      "title": "Astral Plane (Instrumental)",
+      "artist": "bbox",
+      "mood": "news"
+    },
+    "media_id": "18115878428223407",
+    "permalink": "https://www.instagram.com/reel/Dg7VIPvskEG/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-111800/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-111800/02.jpg"
+    ],
+    "posted_at": 1797247182.1467617
   }
 ]

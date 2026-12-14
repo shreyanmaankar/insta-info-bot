@@ -4618,5 +4618,49 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-101106/02.jpg"
     ],
     "posted_at": 1797243118.595157
+  },
+  {
+    "post_id": "20261214-105138",
+    "kind": "reel",
+    "title": "Deadly 5.8-Magnitude Earthquake Hits Northwest China, Killing At Least 61",
+    "keywords": [
+      "61",
+      "china",
+      "damage",
+      "earthquake",
+      "freezing",
+      "gansu",
+      "house",
+      "kill",
+      "least",
+      "northwest",
+      "people",
+      "region",
+      "rescuer",
+      "search",
+      "survivor",
+      "thousand",
+      "vulnerable",
+      "weather"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "4099052337027078",
+      "title": "Nordic Saga (feat Cullen Luper) (Instrumental)",
+      "artist": "Daria Novo",
+      "mood": "dramatic"
+    },
+    "media_id": "18134292199871380",
+    "permalink": "https://www.instagram.com/reel/Dg7SAfcqJrv/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-105138/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-105138/02.jpg"
+    ],
+    "posted_at": 1797245551.3554013
   }
 ]

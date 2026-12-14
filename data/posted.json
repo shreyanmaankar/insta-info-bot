@@ -4303,5 +4303,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261213-214631/02.jpg"
     ],
     "posted_at": 1797198435.8986325
+  },
+  {
+    "post_id": "20261214-003155",
+    "kind": "reel",
+    "title": "IndiGo Flight Operations Disrupted After Global Microsoft Service Outage",
+    "keywords": [
+      "access",
+      "again",
+      "airline",
+      "azure",
+      "broken",
+      "cloud",
+      "company",
+      "disrupted",
+      "downstream",
+      "dozen",
+      "flight",
+      "global",
+      "hit",
+      "indigo",
+      "investigate",
+      "issue",
+      "microsoft",
+      "offered",
+      "ops",
+      "outage",
+      "own",
+      "refund",
+      "rescheduling",
+      "restore",
+      "service"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-14 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "753392087040831",
+      "title": "Watch Me (Instrumental)",
+      "artist": "Alex Blue",
+      "mood": "tech"
+    },
+    "media_id": "18049873997646916",
+    "permalink": "https://www.instagram.com/reel/Dg6LE9sPloD/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-003155/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-003155/02.jpg"
+    ],
+    "posted_at": 1797208355.868979
   }
 ]

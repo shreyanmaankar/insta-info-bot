@@ -4703,5 +4703,38 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-111800/02.jpg"
     ],
     "posted_at": 1797247182.1467617
+  },
+  {
+    "post_id": "20261214-123313",
+    "kind": "reel",
+    "title": "Kuwait Responds to Drone Attacks as US-Iran Tensions Escalate",
+    "keywords": [
+      "army",
+      "drone",
+      "kuwaiti",
+      "responding",
+      "threat",
+      "us-iran",
+      "war"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-14 18:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1197857668796525",
+      "title": "Carry On (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "dramatic"
+    },
+    "media_id": "17969424927253617",
+    "permalink": "https://www.instagram.com/reel/Dg7dshQMSzQ/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-123313/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-123313/02.jpg"
+    ],
+    "posted_at": 1797251674.6017678
   }
 ]

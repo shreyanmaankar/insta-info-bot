@@ -374,3 +374,4 @@
 {"at": "2026-12-14T08:15:57+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-14T08:46:00+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-14T09:03:09+05:30", "action": "slot", "type": "deep_dive", "slot": "2026-12-14 09:00", "title": "Microsoft Azure Cloud Outage Disrupts IndiGo Flights Across India", "images": 5, "dry_run": false, "result": "https://www.instagram.com/reel/Dg6fu7rA23h/"}
+{"at": "2026-12-14T09:28:01+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}

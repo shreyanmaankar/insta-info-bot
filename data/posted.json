@@ -4579,5 +4579,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-094024/02.jpg"
     ],
     "posted_at": 1797241282.6639569
+  },
+  {
+    "post_id": "20261214-101106",
+    "kind": "reel",
+    "title": "Israel Approves Inquiry Into October 7 Security Failures",
+    "keywords": [
+      "2023",
+      "7",
+      "approve",
+      "attack",
+      "cabinet",
+      "establishe",
+      "failure",
+      "government",
+      "inquiry",
+      "israel",
+      "netanyahu",
+      "october",
+      "refusal"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2009242373807814",
+      "title": "Guided Meditation (Instrumental)",
+      "artist": "Ella Joy Meir",
+      "mood": "calm"
+    },
+    "media_id": "18125005526284567",
+    "permalink": "https://www.instagram.com/reel/Dg7NXbfqSV0/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-101106/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-101106/02.jpg"
+    ],
+    "posted_at": 1797243118.595157
   }
 ]

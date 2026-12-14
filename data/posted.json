@@ -4389,5 +4389,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-020259/02.jpg"
     ],
     "posted_at": 1797213882.206378
+  },
+  {
+    "post_id": "20261214-033219",
+    "kind": "reel",
+    "title": "Microsoft Azure Cloud Outage Disrupts IndiGo Flights Across India",
+    "keywords": [
+      "250",
+      "269",
+      "30-plu",
+      "80",
+      "across",
+      "affected",
+      "air",
+      "azure",
+      "businesse",
+      "cancelled",
+      "cloud",
+      "disrupt",
+      "disruption",
+      "due",
+      "flight",
+      "global",
+      "hit",
+      "impact",
+      "impacted",
+      "indigo",
+      "microsoft",
+      "multiple",
+      "need",
+      "outage",
+      "region"
+    ],
+    "is_breaking": true,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-14 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2141116976274369",
+      "title": "Cosmic Disco Fever (Instrumental)",
+      "artist": "Adam Griffith",
+      "mood": "tech"
+    },
+    "media_id": "17988332378902283",
+    "permalink": "https://www.instagram.com/reel/Dg6fu7rA23h/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-033219/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261214-033219/02.jpg"
+    ],
+    "posted_at": 1797219189.8697047
   }
 ]

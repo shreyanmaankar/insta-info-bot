@@ -5344,5 +5344,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-143859/02.jpg"
     ],
     "posted_at": 1797345638.1348548
+  },
+  {
+    "post_id": "20261215-145938",
+    "kind": "reel",
+    "title": "India-US interim trade deal aims for $500 bn trade boost",
+    "keywords": [
+      "10",
+      "500bn",
+      "agree",
+      "ahead",
+      "announce",
+      "canada",
+      "carney",
+      "cereal",
+      "dairy",
+      "deal",
+      "decoding",
+      "explained",
+      "fail",
+      "g20",
+      "highlight",
+      "india",
+      "investment",
+      "line",
+      "modi",
+      "pact",
+      "point",
+      "protection",
+      "red",
+      "sign",
+      "signing"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-16 00:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1379743266787702",
+      "title": "Imagination",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "18109110032018698",
+    "permalink": "https://www.instagram.com/reel/Dg-TP6DJR0s/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-145938/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-145938/02.jpg"
+    ],
+    "posted_at": 1797346866.8329833
   }
 ]

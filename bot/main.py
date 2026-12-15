@@ -193,6 +193,7 @@ def publish_as_reel(images, caption: str, meta: dict, history: list[dict], dry_r
     if reel:
         try:
             res = publish(images, caption, meta, dry_run=dry_run, alt_text=alt, reel=reel)
+            _story(meta, dry_run)
             a = res.get("audio")
             print(f"  reel: {cfg.get('seconds', 5)} s" + (f", music: {a['title']} – {a['artist']} [{a['mood']}]"
                                                         if a else ", no music"))
@@ -201,7 +202,14 @@ def publish_as_reel(images, caption: str, meta: dict, history: list[dict], dry_r
             if isinstance(e, PublishError) and "blocked" in str(e).lower():
                 raise
             print(f"  reel failed ({type(e).__name__}: {e}); posting the image instead")
-    return publish(images, caption, meta, dry_run=dry_run, alt_text=alt)
+    res = publish(images, caption, meta, dry_run=dry_run, alt_text=alt)
+    _story(meta, dry_run)
+    return res
+
+
+def _story(meta: dict, dry_run: bool) -> None:
+    from bot.stories import maybe_post_story
+    maybe_post_story(meta, dry_run)
 
 
 def log(entry: dict) -> None:

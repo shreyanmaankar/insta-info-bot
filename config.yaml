@@ -24,6 +24,10 @@ schedule:
   skip_slot_if_breaking_within_minutes: 60
   watcher_every_minutes: 15
 
+stories:
+  enabled: true               # a Story only for important posts (breaking, or worth 9+); list in data/STORIES.md
+  max_per_day: 3
+
 reels:
   enabled: true                 # every post except the 24 h recap goes out as a 9:16 (1080x1920) Reel: still hook image + music
   seconds: 5                    # (falls back to the normal image/carousel post if the Reel fails)

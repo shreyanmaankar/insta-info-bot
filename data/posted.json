@@ -5186,5 +5186,42 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-093541/02.jpg"
     ],
     "posted_at": 1797327411.0674458
+  },
+  {
+    "post_id": "20261215-110708",
+    "kind": "reel",
+    "title": "SpiceJet Extends Flight Cancellations Until December 31 Amid Financial Crisis",
+    "keywords": [
+      "31",
+      "cancellation",
+      "crisi",
+      "dec",
+      "december",
+      "extend",
+      "financial",
+      "flight",
+      "scheduled",
+      "spicejet",
+      "till"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "798563528031524",
+      "title": "Backcountry (feat. Jacquire King, Spencer Thomson)",
+      "artist": "The K Club",
+      "mood": "news"
+    },
+    "media_id": "18019681049996340",
+    "permalink": "https://www.instagram.com/reel/Dg94mPEudYf/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-110708/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-110708/02.jpg"
+    ],
+    "posted_at": 1797332887.5292187
   }
 ]

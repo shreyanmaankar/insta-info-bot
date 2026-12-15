@@ -5012,5 +5012,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-003248/02.jpg"
     ],
     "posted_at": 1797294806.6623812
+  },
+  {
+    "post_id": "20261215-033218",
+    "kind": "reel",
+    "title": "US and Vietnam Sign New Trade Agreement",
+    "keywords": [
+      "2030",
+      "500",
+      "agreement",
+      "biggest",
+      "billion",
+      "call",
+      "canada",
+      "carney",
+      "carpet",
+      "deal",
+      "ever",
+      "g20",
+      "highlight",
+      "historic",
+      "india",
+      "interim",
+      "light-hearted",
+      "meet",
+      "modi",
+      "moment",
+      "pact",
+      "ruined",
+      "share",
+      "sideline",
+      "sign"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-15 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1606763111170419",
+      "title": "Clear Signal",
+      "artist": "Neon Avenue",
+      "mood": "news"
+    },
+    "media_id": "17963612364295533",
+    "permalink": "https://www.instagram.com/reel/Dg9EhM3h0-L/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-033218/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-033218/02.jpg"
+    ],
+    "posted_at": 1797305611.5365858
   }
 ]

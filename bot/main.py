@@ -178,7 +178,7 @@ def publish_as_reel(images, caption: str, meta: dict, history: list[dict], dry_r
     from bot.publish import PublishError, publish
     reel = None
     cfg = CFG.get("reels", {})
-    if cfg.get("enabled", False):
+    if cfg.get("enabled", False) and meta.get("post_type") != "roundup":    # the 24 h recap stays a normal swipeable post
         try:
             from bot.music import pick_track
             from bot.video import make_reel

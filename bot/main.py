@@ -14,6 +14,7 @@ Run:  .venv\\Scripts\\python -m bot.main                  (real: decides and POS
 from __future__ import annotations
 
 import json
+from pathlib import Path
 import sys
 import time
 import traceback
@@ -137,7 +138,7 @@ def make_post(post_type: str, breaking_only: bool = False):
             continue
         built = build_post(post, post_type, out)
         caption = final_caption(post, built["credits"])
-        meta = {**post, "post_type": post_type}
+        meta = {**post, "post_type": post_type, "reel_image": built.get("reel_image")}
         return built["images"], caption, meta
     return None
 
@@ -182,7 +183,7 @@ def publish_as_reel(images, caption: str, meta: dict, history: list[dict], dry_r
         try:
             from bot.music import pick_track
             from bot.video import make_reel
-            video = make_reel(images[0], images[0].parent / "reel.mp4", seconds=cfg.get("seconds", 5))
+            video = make_reel(Path(meta["reel_image"]) if meta.get("reel_image") else images[0], images[0].parent / "reel.mp4", seconds=cfg.get("seconds", 5))
             recent = {str((h.get("audio") or {}).get("audio_id")) for h in history[-20:] if h.get("audio")}
             audio = pick_track(meta.get("music_mood"), meta.get("category"), recent)
             reel = {"video": video, "audio": audio}

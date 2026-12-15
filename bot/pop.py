@@ -247,7 +247,7 @@ def _place_picture(img: Image.Image, photo: Image.Image | None, th: dict, side: 
         y = H - st.height - 40
         img.paste(st, (x, y), st)
         return (x, y, x + st.width, y + st.height), "circle"
-    w, h = 880, min(500, H - top_limit - 130)
+    w, h = 880, min(500 if H <= 1400 else 760, H - top_limit - 130)
     st = _rounded(photo, w, h).rotate(rng.choice([-2.5, 2]), expand=True, resample=Image.BICUBIC)
     x, y = (W - st.width) // 2, H - st.height - 95
     img.paste(st, (x, y), st)
@@ -620,6 +620,23 @@ def render_pop_roundup_cover(items: list, out: Path) -> Path:
     return _finish(img, out)
 
 
+def render_reel_cover(post: dict, photo, out: Path, theme: str | None = None) -> Path:
+    """The same hook image drawn natively at 9:16 (1080x1920) for the Reel. Instagram covers the bottom of a Reel
+    with its caption/buttons, so the design is laid out in the top 1690 px and the last 230 px just continue the background."""
+    global H
+    old, H = H, 1690
+    try:
+        tmp = render_pop_single(post, photo, out, theme)
+    finally:
+        H = old
+    img = Image.open(tmp).convert("RGB")
+    full = Image.new("RGB", (W, 1920))
+    full.paste(img, (0, 0))
+    full.paste(img.crop((0, img.height - 1, W, img.height)).resize((W, 1920 - img.height)), (0, img.height))
+    full.save(out, quality=95)
+    return out
+
+
 def build_post_pop(post: dict | None, kind: str, out_dir: Path, others: list[dict] | None = None) -> dict:
     """Same contract as render.build_post: returns {"images": [...], "credits": [...]}."""
     from bot.photos import photos_for_post
@@ -644,11 +661,13 @@ def build_post_pop(post: dict | None, kind: str, out_dir: Path, others: list[dic
 
     ph = photos_for_post(post)
     used(ph)
+    reel_image = str(render_reel_cover(post, pic(ph), out_dir / "reel_cover.jpg"))
     if kind == "single":
-        return {"images": [render_pop_single(post, pic(ph), out_dir / "01_post.jpg")], "credits": credits}
+        return {"images": [render_pop_single(post, pic(ph), out_dir / "01_post.jpg")], "credits": credits,
+                "reel_image": reel_image}
     theme = pick_theme(post)                                             # deep dive: every slide shares the cover's theme
     images = [render_pop_single(post, pic(ph), out_dir / "01_cover.jpg", theme)]
     slides = post.get("slides", [])[:4]
     for i, sl in enumerate(slides, 2):
         images.append(render_pop_slide(post, sl, i, len(slides) + 1, out_dir / f"{i:02}_slide.jpg", theme))
-    return {"images": images, "credits": list(dict.fromkeys(credits))}
+    return {"images": images, "credits": list(dict.fromkeys(credits)), "reel_image": reel_image}

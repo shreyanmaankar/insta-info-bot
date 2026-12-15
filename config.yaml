@@ -25,7 +25,7 @@ schedule:
   watcher_every_minutes: 15
 
 reels:
-  enabled: true                 # every post except the 24 h recap goes out as a 16:9 HD Reel: still hook image + music
+  enabled: true                 # every post except the 24 h recap goes out as a 9:16 (1080x1920) Reel: still hook image + music
   seconds: 5                    # (falls back to the normal image/carousel post if the Reel fails)
 
 sponsored:                      # M10 promotions: shops, brands, events, apps, services (each needs your "approved" label)

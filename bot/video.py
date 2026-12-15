@@ -1,4 +1,4 @@
-"""Turn a 1080x1350 post image into a short vertical Reel (1080x1920): a still image, no motion.
+"""Turn a 9:16 post image (1080x1920) into a short vertical Reel: a still image, no motion.
 
 Layout: blurred, darkened copy of the post fills the 9:16 frame; the sharp post sits in the middle
 stays perfectly still. The audio track is silent - Instagram adds the licensed music on top
@@ -12,18 +12,17 @@ from pathlib import Path
 import imageio_ffmpeg
 from PIL import Image, ImageFilter
 
-RW, RH = 1920, 1080
+RW, RH = 1080, 1920
 FPS = 30
 
 
 def make_reel(image: Path, out: Path, seconds: float = 5.0) -> Path:
+    """`image` should already be 9:16 (1080x1920); anything else is cover-fitted to that size."""
     card = Image.open(image).convert("RGB")
-    wide_h = round(card.height * RW / card.width)                 # cover-fit the card into 16:9
-    top = (wide_h - RH) // 2
-    bg = card.resize((RW, wide_h)).crop((0, top, RW, top + RH))
-    bg = bg.filter(ImageFilter.GaussianBlur(40))
-    bg = Image.blend(bg, Image.new("RGB", bg.size, (0, 0, 0)), 0.55)
-
+    if card.size != (RW, RH):
+        k = max(RW / card.width, RH / card.height)
+        c = card.resize((round(card.width * k), round(card.height * k)), Image.LANCZOS)
+        card = c.crop(((c.width - RW) // 2, (c.height - RH) // 2, (c.width - RW) // 2 + RW, (c.height - RH) // 2 + RH))
     frames = int(seconds * FPS)
     out.parent.mkdir(parents=True, exist_ok=True)
     cmd = [imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error",
@@ -32,10 +31,7 @@ def make_reel(image: Path, out: Path, seconds: float = 5.0) -> Path:
            "-shortest", "-c:v", "libx264", "-preset", "medium", "-tune", "stillimage", "-crf", "17", "-pix_fmt", "yuv420p",
            "-profile:v", "high", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    w = round(card.width * RH / card.height)                      # post fills the full frame height
-    frame = bg.copy()
-    frame.paste(card.resize((w, RH), Image.LANCZOS), ((RW - w) // 2, 0))
-    data = frame.tobytes()
+    data = card.tobytes()
     for _ in range(frames):                                       # same still frame for the whole Reel
         proc.stdin.write(data)
     proc.stdin.close()

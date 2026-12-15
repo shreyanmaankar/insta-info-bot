@@ -4961,5 +4961,56 @@
     "kind": "skip",
     "posted_at": 1797283878.866372,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261215-003248",
+    "kind": "reel",
+    "title": "US and India Sign Bilateral Trade Deal on G20 Sidelines",
+    "keywords": [
+      "africa",
+      "another",
+      "bilateral",
+      "challenge",
+      "china",
+      "continue",
+      "deal",
+      "during",
+      "europe",
+      "face",
+      "finish",
+      "india",
+      "india-canada",
+      "india-u",
+      "legal",
+      "likely",
+      "line",
+      "look",
+      "modi-trump",
+      "near",
+      "negotiation",
+      "now",
+      "offer",
+      "scant",
+      "sign"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-15 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1036422432422410",
+      "title": "Believe",
+      "artist": "LAVLO",
+      "mood": "news"
+    },
+    "media_id": "18235542895331360",
+    "permalink": "https://www.instagram.com/reel/Dg8v-X-PUdC/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-003248/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-003248/02.jpg"
+    ],
+    "posted_at": 1797294806.6623812
   }
 ]

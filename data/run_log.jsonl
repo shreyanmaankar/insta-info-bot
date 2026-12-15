@@ -439,3 +439,4 @@
 {"at": "2026-12-15T19:32:05+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-15T20:00:29+05:30", "action": "slot", "type": "deep_dive", "slot": "2026-12-16 09:00", "title": "US‑India Trade Deal Aims to Boost Exports, Keep Food Prices Stable", "images": 5, "dry_run": true, "result": "practice OK (5 images in 20261215-1955-deep_dive)"}
 {"at": "2026-12-15T20:10:38+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Russia and Ukraine Begin Largest Prisoner Exchange of the War", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/Dg-Q6gTT-dN/"}
+{"at": "2026-12-15T20:46:23+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}

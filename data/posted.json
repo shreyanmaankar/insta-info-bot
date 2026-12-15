@@ -5063,5 +5063,54 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-033218/02.jpg"
     ],
     "posted_at": 1797305611.5365858
+  },
+  {
+    "post_id": "20261215-063525",
+    "kind": "reel",
+    "title": "Epic Games Executives Claim AI Could Build GTA 6 Scale Games in Months",
+    "keywords": [
+      "6",
+      "6-scale",
+      "back",
+      "claim",
+      "coo",
+      "epic",
+      "fun",
+      "game",
+      "generative",
+      "gta",
+      "human",
+      "made",
+      "make",
+      "map",
+      "month",
+      "mostly",
+      "need",
+      "people",
+      "reckon",
+      "sweeney",
+      "tim",
+      "true",
+      "validation"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-15 12:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1452787821915786",
+      "title": "Touch The Sky",
+      "artist": "Giulio Cercato",
+      "mood": "tech"
+    },
+    "media_id": "18019294691984993",
+    "permalink": "https://www.instagram.com/reel/Dg9ZklxT6EY/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-063525/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-063525/02.jpg"
+    ],
+    "posted_at": 1797316620.579389
   }
 ]

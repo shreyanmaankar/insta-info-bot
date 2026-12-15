@@ -3,6 +3,8 @@
 live: true                     # MASTER SWITCH. false = paused (scheduled runs do nothing). true = post for real.
                                 # Paused 2 Dec 2026: Meta returned "API access blocked" (subcode 5258005).
 
+design: pop                    # pop = new bold style (bot/pop.py); classic = the earlier photo style
+
 brand:
   name: "All Info For All"      # shown small on the post image
   colors:

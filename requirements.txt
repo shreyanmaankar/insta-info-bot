@@ -6,3 +6,7 @@ pillow>=10.3
 tzdata>=2024.1
 trafilatura>=2.0
 imageio-ffmpeg
+numpy
+scipy
+onnxruntime
+rembg

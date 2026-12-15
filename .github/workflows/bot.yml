@@ -47,6 +47,12 @@ jobs:
       - name: Install
         run: pip install -r requirements.txt
 
+      - name: Cache the cut-out model (176 MB, downloaded once)
+        uses: actions/cache@v4
+        with:
+          path: .u2net
+          key: rembg-u2net-human-seg-v1
+
       - name: Run bot
         env:
           IG_APP_ID: ${{ secrets.IG_APP_ID }}
@@ -60,6 +66,7 @@ jobs:
           GITHUB_REPO: ${{ github.repository }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PYTHONIOENCODING: utf-8
+          U2NET_HOME: ${{ github.workspace }}/.u2net
           EVENT: ${{ github.event_name }}
           MODE: ${{ inputs.mode }}
           NOW: ${{ inputs.now }}

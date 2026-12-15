@@ -294,6 +294,9 @@ def render_explain_slide(post: dict, slide: dict, n: int, total: int, bg: Photo 
 def build_post(post: dict, kind: str, out_dir: Path, others: list[dict] | None = None) -> dict:
     """Render all images for a post. kind = single | deep_dive | roundup.
     Returns {"images": [paths], "credits": [photo credits]}."""
+    if CFG.get("design") == "pop":                      # new bold look (bot/pop.py); old look kept as fallback
+        from bot.pop import build_post_pop
+        return build_post_pop(post, kind, out_dir, others)
     out_dir.mkdir(parents=True, exist_ok=True)
     credits: list[str] = []
 

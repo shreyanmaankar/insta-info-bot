@@ -78,6 +78,11 @@ NEUTRALITY (very important — many stories here are debated, we show every side
 
 4) alt_text — one sentence describing the image for blind users (saffron news card with the headline).
 
+5b) tone — "somber" ONLY if the news itself is a tragedy that just happened: deaths, injuries, disasters, accidents,
+    attacks, war casualties, serious crime. Court cases, trials, elections, policy, business, sport and other
+    developments are "normal" even when their topic is dark (e.g. a trial ABOUT past killings is "normal").
+    Somber posts get a quiet dark design, never a cheerful one.
+
 5) music_mood — ONE word for the background music that fits the story's feeling:
    dramatic, suspense, inspiring, upbeat, calm, emotional, energetic, tech or news.
    (e.g. war/disaster = dramatic, record/achievement = inspiring, gadget launch = tech, loss/tragedy = emotional)
@@ -86,7 +91,7 @@ Answer JSON:
 {{"image_hook": "...", "highlight_words": ["...", "..."], "hook_options": ["...", "...", "..."],
   "photo_subjects": ["..."], "scene_query": "...", "slides": [{{"label": "...", "title": "...", "text": "..."}}],
   "roundup_line": "...", "caption": "...", "hashtags": ["#...", ...], "alt_text": "...",
-  "music_mood": "..."}}"""
+  "music_mood": "...", "tone": "normal|somber"}}"""
 
 NUM_RE = re.compile(r"\d[\d,]*(?:\.\d+)?")
 

@@ -5153,5 +5153,38 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-071642/02.jpg"
     ],
     "posted_at": 1797319075.3882344
+  },
+  {
+    "post_id": "20261215-093541",
+    "kind": "reel",
+    "title": "G20 Summit Focuses on AI Regulation, Energy, and Trade Talks",
+    "keywords": [
+      "final",
+      "focu",
+      "g20",
+      "meeting",
+      "regulation",
+      "summit",
+      "trump-xi"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-15 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "24357110390657450",
+      "title": "Elevate",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "18140068645678549",
+    "permalink": "https://www.instagram.com/reel/Dg9uJTXglOB/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-093541/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-093541/02.jpg"
+    ],
+    "posted_at": 1797327411.0674458
   }
 ]

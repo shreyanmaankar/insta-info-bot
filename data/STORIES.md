@@ -5,4 +5,5 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 16 Dec 13:53 | **INDIA** | India Coal Mine Explosion Kills 18 Workers in West Bengal |
 | 16 Dec 09:03 | **EXPLAINED** | Ukraine President Zelenskyy Says He Is Ready to Step Down to End War |

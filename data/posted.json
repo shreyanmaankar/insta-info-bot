@@ -5560,5 +5560,46 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-063429/02.jpg"
     ],
     "posted_at": 1797402921.3428757
+  },
+  {
+    "post_id": "20261216-082135",
+    "kind": "reel",
+    "title": "India Coal Mine Explosion Kills 18 Workers in West Bengal",
+    "keywords": [
+      "18",
+      "asansol",
+      "blast",
+      "coal",
+      "day-by-day",
+      "death",
+      "decade",
+      "india",
+      "least",
+      "mine",
+      "possible",
+      "rescue",
+      "rise",
+      "toll",
+      "worst"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "780685057622055",
+      "title": "Constantly (Instrumental)",
+      "artist": "Kolektivo",
+      "mood": "emotional"
+    },
+    "media_id": "18151504573570873",
+    "permalink": "https://www.instagram.com/reel/DhAKfYXhkpO/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-082135/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-082135/02.jpg"
+    ],
+    "posted_at": 1797409382.333932
   }
 ]

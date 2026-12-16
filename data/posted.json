@@ -5518,5 +5518,47 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-033222/02.jpg"
     ],
     "posted_at": 1797392027.4544322
+  },
+  {
+    "post_id": "20261216-063429",
+    "kind": "reel",
+    "title": "Reliance Jio Launches Smart School Platform for Affordable Digital Learning",
+    "keywords": [
+      "affordable",
+      "cost",
+      "cut",
+      "digital",
+      "indian",
+      "introduce",
+      "jio",
+      "launche",
+      "launched",
+      "platform",
+      "programme",
+      "school",
+      "smart",
+      "tech",
+      "telangana",
+      "transformation"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-16 12:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1219110289684060",
+      "title": "Catch 22 (Instrumental)",
+      "artist": "Danie",
+      "mood": "tech"
+    },
+    "media_id": "18224311663346913",
+    "permalink": "https://www.instagram.com/reel/Dg_-KWDMkCP/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-063429/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-063429/02.jpg"
+    ],
+    "posted_at": 1797402921.3428757
   }
 ]

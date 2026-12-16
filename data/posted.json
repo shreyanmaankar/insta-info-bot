@@ -5977,5 +5977,46 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-160523/02.jpg"
     ],
     "posted_at": 1797437172.6609175
+  },
+  {
+    "post_id": "20261216-161722",
+    "kind": "reel",
+    "title": "Two Arrested in California Over $200 Million Stolen Nvidia Chips",
+    "keywords": [
+      "2",
+      "200",
+      "arrested",
+      "california",
+      "cargo",
+      "chip",
+      "heist",
+      "indian",
+      "indian-origin",
+      "men",
+      "million",
+      "nvidia",
+      "recovered",
+      "stolen",
+      "worth"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1395132935890734",
+      "title": "Robot Strut",
+      "artist": "cloud cover",
+      "mood": "tech"
+    },
+    "media_id": "18000022163843556",
+    "permalink": "https://www.instagram.com/reel/DhBA494KtUY/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-161722/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-161722/02.jpg"
+    ],
+    "posted_at": 1797437904.416818
   }
 ]

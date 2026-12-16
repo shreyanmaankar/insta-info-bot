@@ -6018,5 +6018,54 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-161722/02.jpg"
     ],
     "posted_at": 1797437904.416818
+  },
+  {
+    "post_id": "20261216-173044",
+    "kind": "reel",
+    "title": "Google Unveils Gemini Titanium Cybersecurity AI Model",
+    "keywords": [
+      "100",
+      "48",
+      "advancing",
+      "critical",
+      "cyber",
+      "cybersecurity",
+      "defense",
+      "found",
+      "frontier",
+      "gemini",
+      "google",
+      "hacking",
+      "hour",
+      "labs",
+      "launche",
+      "model",
+      "powerful",
+      "risk",
+      "rival",
+      "titanium",
+      "unveil",
+      "vulnerabilitie",
+      "weigh"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1702668799803810",
+      "title": "Glitch",
+      "artist": "Stelio Marshall",
+      "mood": "tech"
+    },
+    "media_id": "18102694085398970",
+    "permalink": "https://www.instagram.com/reel/DhBJXQfMeQ5/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-173044/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-173044/02.jpg"
+    ],
+    "posted_at": 1797442339.9085839
   }
 ]

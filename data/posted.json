@@ -5861,5 +5861,89 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-144834/02.jpg"
     ],
     "posted_at": 1797432561.1070735
+  },
+  {
+    "post_id": "20261216-153540",
+    "kind": "carousel",
+    "title": "24-hour roundup",
+    "keywords": [],
+    "is_breaking": false,
+    "post_type": "roundup",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-16 21:00",
+    "story_keywords": [
+      [
+        "000",
+        "1",
+        "attend",
+        "envoy",
+        "gaze",
+        "kushner",
+        "largest",
+        "prisoner",
+        "russia",
+        "swap",
+        "ukraine",
+        "ukraine-russia",
+        "witkoff"
+      ],
+      [
+        "84",
+        "chairman",
+        "dies",
+        "emeritu",
+        "larsen",
+        "mumbai",
+        "naik",
+        "toubro"
+      ],
+      [
+        "belgium",
+        "brussel",
+        "cheaper",
+        "deal",
+        "europe",
+        "gain",
+        "get",
+        "india",
+        "india-eu",
+        "land",
+        "modi",
+        "mother",
+        "set",
+        "sign",
+        "stand",
+        "trade"
+      ],
+      [
+        "20",
+        "anchor",
+        "becky",
+        "buffett",
+        "cnbc",
+        "decline",
+        "declined",
+        "medical",
+        "million",
+        "money",
+        "named",
+        "quick",
+        "share",
+        "trust",
+        "warren"
+      ]
+    ],
+    "audio": null,
+    "media_id": "18142301341731903",
+    "permalink": "https://www.instagram.com/p/DhA8KPToxav/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-153540/01.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-153540/02.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-153540/03.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-153540/04.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-153540/05.jpg"
+    ],
+    "posted_at": 1797435431.9443016
   }
 ]

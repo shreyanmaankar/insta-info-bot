@@ -5447,5 +5447,39 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261215-220248/02.jpg"
     ],
     "posted_at": 1797372222.3224037
+  },
+  {
+    "post_id": "20261216-003243",
+    "kind": "reel",
+    "title": "PM Modi Pushes for Energy Security and AI at G20",
+    "keywords": [
+      "energy",
+      "fossil",
+      "fuel",
+      "g20",
+      "miami",
+      "modi",
+      "security",
+      "summit"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-16 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2141116976274369",
+      "title": "Cosmic Disco Fever (Instrumental)",
+      "artist": "Adam Griffith",
+      "mood": "tech"
+    },
+    "media_id": "18008017821034030",
+    "permalink": "https://www.instagram.com/reel/Dg_Uwr3TMSk/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-003243/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-003243/02.jpg"
+    ],
+    "posted_at": 1797381211.3634248
   }
 ]

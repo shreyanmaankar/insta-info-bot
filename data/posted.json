@@ -6073,5 +6073,56 @@
     "kind": "skip",
     "posted_at": 1797445894.9814694,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261216-213205",
+    "kind": "reel",
+    "title": "EU-India Free Trade Deal Aims to Cut Prices, Boost Manufacturing",
+    "keywords": [
+      "agreement",
+      "car",
+      "come",
+      "council",
+      "deal",
+      "developed",
+      "dutie",
+      "eu-india",
+      "european",
+      "free",
+      "fta",
+      "greenlight",
+      "historic",
+      "import",
+      "india",
+      "india-eu",
+      "meet",
+      "minister",
+      "open",
+      "parliament",
+      "pivot",
+      "policy",
+      "president",
+      "prime",
+      "sign"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-17 03:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1579921342191993",
+      "title": "Motive (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "18086277587546188",
+    "permalink": "https://www.instagram.com/reel/DhBk4jQB8Vl/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-213205/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-213205/02.jpg"
+    ],
+    "posted_at": 1797456774.8028643
   }
 ]

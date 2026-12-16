@@ -5737,5 +5737,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-102245/02.jpg"
     ],
     "posted_at": 1797416617.1617432
+  },
+  {
+    "post_id": "20261216-123515",
+    "kind": "reel",
+    "title": "India and EU Set to Sign Major Free Trade Agreement in Brussels",
+    "keywords": [
+      "agenda",
+      "arrive",
+      "brussel",
+      "deal",
+      "expected",
+      "four-nation",
+      "india",
+      "modi",
+      "set",
+      "sign",
+      "tour",
+      "trade"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-16 18:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "617195401283615",
+      "title": "Catch The Spirit (Instrumental)",
+      "artist": "Global Genius",
+      "mood": "inspiring"
+    },
+    "media_id": "18102198617394638",
+    "permalink": "https://www.instagram.com/reel/DhAnj9XwglP/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-123515/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-123515/02.jpg"
+    ],
+    "posted_at": 1797424620.989241
   }
 ]

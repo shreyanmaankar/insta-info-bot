@@ -5601,5 +5601,40 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-082135/02.jpg"
     ],
     "posted_at": 1797409382.333932
+  },
+  {
+    "post_id": "20261216-093902",
+    "kind": "reel",
+    "title": "Turkey May Ditch Russian S-400s to Buy US F-35 Jets",
+    "keywords": [
+      "deal",
+      "ditch",
+      "drop",
+      "f-35",
+      "hint",
+      "russia",
+      "s-400",
+      "trump",
+      "turkey"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-16 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1688814251982399",
+      "title": "Jamu Jamu (Instrumental)",
+      "artist": "VOLO",
+      "mood": "news"
+    },
+    "media_id": "18671812000021521",
+    "permalink": "https://www.instagram.com/reel/DhATSPnJFRY/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-093902/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-093902/02.jpg"
+    ],
+    "posted_at": 1797413982.5632133
   }
 ]

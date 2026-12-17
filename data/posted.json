@@ -6295,5 +6295,45 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261217-093959/02.jpg"
     ],
     "posted_at": 1797500471.0024576
+  },
+  {
+    "post_id": "20261217-125312",
+    "kind": "reel",
+    "title": "Deadly Israeli strike on UN peacekeepers in Syria sparks calls for probe",
+    "keywords": [
+      "attack",
+      "call",
+      "deadly",
+      "demand",
+      "israeli",
+      "kill",
+      "mounting",
+      "nepal",
+      "peacekeeper",
+      "probe",
+      "prompt",
+      "strike",
+      "syria",
+      "troop"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-17 18:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1276293710124582",
+      "title": "Landscapes (Instrumental)",
+      "artist": "Alex Blue",
+      "mood": "emotional"
+    },
+    "media_id": "18114466103573308",
+    "permalink": "https://www.instagram.com/reel/DhDOTbfhQN-/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261217-125312/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261217-125312/02.jpg"
+    ],
+    "posted_at": 1797512041.4792159
   }
 ]

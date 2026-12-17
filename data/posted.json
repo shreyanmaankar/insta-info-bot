@@ -6569,5 +6569,45 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261217-162308/02.jpg"
     ],
     "posted_at": 1797524641.9094834
+  },
+  {
+    "post_id": "20261217-182552",
+    "kind": "reel",
+    "title": "Death Toll Rises to 36 After West Bengal Coal Mine Explosion",
+    "keywords": [
+      "3",
+      "36",
+      "bengal",
+      "blast",
+      "bodie",
+      "chinakuri",
+      "death",
+      "explosion",
+      "located",
+      "mine",
+      "official",
+      "recovered",
+      "rise",
+      "toll"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "780685057622055",
+      "title": "Constantly (Instrumental)",
+      "artist": "Kolektivo",
+      "mood": "emotional"
+    },
+    "media_id": "18097493000201006",
+    "permalink": "https://www.instagram.com/reel/DhD0ZV8TP_0/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261217-182552/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261217-182552/02.jpg"
+    ],
+    "posted_at": 1797532015.0910206
   }
 ]

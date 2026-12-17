@@ -6483,5 +6483,49 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261217-154626/06.jpg"
     ],
     "posted_at": 1797522471.066019
+  },
+  {
+    "post_id": "20261217-161906",
+    "kind": "reel",
+    "title": "US eyes indictment in Nvidia chip smuggling case",
+    "keywords": [
+      "alice",
+      "alleged",
+      "centre",
+      "chinese",
+      "chip",
+      "expect",
+      "huang",
+      "indicted",
+      "indictment",
+      "lutnick",
+      "nvidia",
+      "official",
+      "row",
+      "scandal",
+      "smuggling",
+      "soon",
+      "spy",
+      "very"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2141116976274369",
+      "title": "Cosmic Disco Fever (Instrumental)",
+      "artist": "Adam Griffith",
+      "mood": "tech"
+    },
+    "media_id": "18134867089872137",
+    "permalink": "https://www.instagram.com/reel/DhDl3FGBfbV/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261217-161906/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261217-161906/02.jpg"
+    ],
+    "posted_at": 1797524386.2047348
   }
 ]

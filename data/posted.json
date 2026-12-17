@@ -6527,5 +6527,47 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261217-161906/02.jpg"
     ],
     "posted_at": 1797524386.2047348
+  },
+  {
+    "post_id": "20261217-162308",
+    "kind": "reel",
+    "title": "Adani Explores Partnership With IndiGo Co-Founder for New Airline Venture",
+    "keywords": [
+      "adani",
+      "airline",
+      "business",
+      "co-founder",
+      "entry",
+      "exclusive",
+      "explore",
+      "eyes",
+      "gangwal",
+      "india",
+      "indigo",
+      "partnership",
+      "rakesh",
+      "source",
+      "talk",
+      "venture"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1219110289684060",
+      "title": "Catch 22 (Instrumental)",
+      "artist": "Danie",
+      "mood": "tech"
+    },
+    "media_id": "18123502813779067",
+    "permalink": "https://www.instagram.com/reel/DhDmVCqqNsE/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261217-162308/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261217-162308/02.jpg"
+    ],
+    "posted_at": 1797524641.9094834
   }
 ]

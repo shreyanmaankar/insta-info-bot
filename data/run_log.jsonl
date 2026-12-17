@@ -541,3 +541,4 @@
 {"at": "2026-12-17T21:49:46+05:30", "action": "breaking", "type": "single", "slot": "", "title": "US eyes indictment in Nvidia chip smuggling case", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhDl3FGBfbV/"}
 {"at": "2026-12-17T21:54:01+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Adani Explores Partnership With IndiGo Co-Founder for New Airline Venture", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhDmVCqqNsE/"}
 {"at": "2026-12-17T23:56:55+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Death Toll Rises to 36 After West Bengal Coal Mine Explosion", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhD0ZV8TP_0/"}
+{"at": "2026-12-18T00:01:37+05:30", "action": "skip_slot", "slot": "2026-12-18 00:00", "reason": "breaking post went out in the last 60 min"}

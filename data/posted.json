@@ -6124,5 +6124,38 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261216-213205/02.jpg"
     ],
     "posted_at": 1797456774.8028643
+  },
+  {
+    "post_id": "20261217-003215",
+    "kind": "reel",
+    "title": "Google Introduces Gemini Live 1 and Gemini Live Duplex 1",
+    "keywords": [
+      "1",
+      "duplex",
+      "gemini",
+      "google",
+      "listen",
+      "same",
+      "talk"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-17 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "3953116884963967",
+      "title": "Electric Dawn",
+      "artist": "Global Genius",
+      "mood": "tech"
+    },
+    "media_id": "18119180513332229",
+    "permalink": "https://www.instagram.com/reel/DhB5kbcPyyp/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261217-003215/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261217-003215/02.jpg"
+    ],
+    "posted_at": 1797467618.4339843
   }
 ]

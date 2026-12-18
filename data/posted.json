@@ -7274,5 +7274,51 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-200259/02.jpg"
     ],
     "posted_at": 1797624226.9855015
+  },
+  {
+    "post_id": "20261218-213405",
+    "kind": "reel",
+    "title": "India Proposes New Rules to Protect Children on Social Media",
+    "keywords": [
+      "account",
+      "algorithmic",
+      "autoplay",
+      "call",
+      "chatbot",
+      "children",
+      "curb",
+      "feed",
+      "india",
+      "infinite",
+      "media",
+      "meity",
+      "ncpcr",
+      "propose",
+      "proposed",
+      "scroll",
+      "social",
+      "sweeping",
+      "take",
+      "use"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-19 03:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1504661446894951",
+      "title": "Secrets (Instrumental)",
+      "artist": "GEEZ",
+      "mood": "tech"
+    },
+    "media_id": "18139056421871029",
+    "permalink": "https://www.instagram.com/reel/DhGutFzSy8x/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-213405/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-213405/02.jpg"
+    ],
+    "posted_at": 1797629688.0643313
   }
 ]

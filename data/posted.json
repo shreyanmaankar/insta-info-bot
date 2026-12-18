@@ -7223,5 +7223,56 @@
     "kind": "skip",
     "posted_at": 1797618696.1106932,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261218-200259",
+    "kind": "reel",
+    "title": "US Military Planning and Rising Tensions Involving Cuba",
+    "keywords": [
+      "accept",
+      "against",
+      "aguillera",
+      "blockade",
+      "cannot",
+      "cuba",
+      "cuban",
+      "envoy",
+      "escalate",
+      "exile",
+      "held",
+      "high-level",
+      "india",
+      "invasion",
+      "leadership",
+      "meeting",
+      "military",
+      "operation",
+      "pentagon",
+      "planning",
+      "potential",
+      "pressure",
+      "risk",
+      "secret",
+      "silently"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1510322433562000",
+      "title": "New Day (Instrumental)",
+      "artist": "Tony Dark Eyes",
+      "mood": "suspense"
+    },
+    "media_id": "18025081247952508",
+    "permalink": "https://www.instagram.com/reel/DhGkR4uzbef/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-200259/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-200259/02.jpg"
+    ],
+    "posted_at": 1797624226.9855015
   }
 ]

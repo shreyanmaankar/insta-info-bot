@@ -6953,5 +6953,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-091539/02.jpg"
     ],
     "posted_at": 1797585385.093549
+  },
+  {
+    "post_id": "20261218-093615",
+    "kind": "reel",
+    "title": "Netflix Wins Exclusive US Rights for 2030 and 2034 FIFA World Cups",
+    "keywords": [
+      "2030",
+      "2034",
+      "broadcasting",
+      "confirm",
+      "cup",
+      "cups",
+      "fifa",
+      "netflix",
+      "right",
+      "stream",
+      "wins",
+      "world"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-18 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1031013848669101",
+      "title": "Heart Attack (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "energetic"
+    },
+    "media_id": "18015723416942776",
+    "permalink": "https://www.instagram.com/reel/DhFcjgCBkIa/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-093615/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-093615/02.jpg"
+    ],
+    "posted_at": 1797586624.652077
   }
 ]

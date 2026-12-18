@@ -6702,5 +6702,40 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-003203/02.jpg"
     ],
     "posted_at": 1797553965.6672227
+  },
+  {
+    "post_id": "20261218-033250",
+    "kind": "reel",
+    "title": "US Population Growth Slows as More People Leave Than Enter",
+    "keywords": [
+      "crackdown",
+      "growth",
+      "hits",
+      "immigration",
+      "low",
+      "population",
+      "record",
+      "slow",
+      "trump"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-18 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "735839672867594",
+      "title": "Astral Plane (Instrumental)",
+      "artist": "bbox",
+      "mood": "news"
+    },
+    "media_id": "17984395391919020",
+    "permalink": "https://www.instagram.com/reel/DhEy9woPGE7/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-033250/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-033250/02.jpg"
+    ],
+    "posted_at": 1797564820.3115046
   }
 ]

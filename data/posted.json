@@ -6991,5 +6991,40 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-093615/02.jpg"
     ],
     "posted_at": 1797586624.652077
+  },
+  {
+    "post_id": "20261218-123714",
+    "kind": "reel",
+    "title": "Luigi Mangione Faces Federal Sentencing for Killing Healthcare CEO",
+    "keywords": [
+      "ceo",
+      "chief",
+      "expect",
+      "health",
+      "killing",
+      "luigi",
+      "mangione",
+      "sentenced",
+      "unitedhealthcare"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-18 18:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "263212660001549",
+      "title": "It's All Good (Instrumental)",
+      "artist": "Global Genius",
+      "mood": "suspense"
+    },
+    "media_id": "17959927311294823",
+    "permalink": "https://www.instagram.com/reel/DhFxRDetysW/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-123714/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-123714/02.jpg"
+    ],
+    "posted_at": 1797597477.2611868
   }
 ]

@@ -6773,5 +6773,53 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-043210/02.jpg"
     ],
     "posted_at": 1797568392.2637074
+  },
+  {
+    "post_id": "20261218-051643",
+    "kind": "reel",
+    "title": "Bank of Japan Raises Interest Rates to 1.50%",
+    "keywords": [
+      "1.50",
+      "25",
+      "31-year",
+      "asian",
+      "bank",
+      "boj",
+      "bps",
+      "expected",
+      "gain",
+      "high",
+      "hike",
+      "hold",
+      "interest",
+      "japan",
+      "market",
+      "raise",
+      "rate",
+      "rise",
+      "signal",
+      "stock",
+      "wrap",
+      "yen"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1852688158814799",
+      "title": "Hypnotized (Instrumental)",
+      "artist": "Company Money",
+      "mood": "news"
+    },
+    "media_id": "18023309150953949",
+    "permalink": "https://www.instagram.com/reel/DhE-2m2R6U1/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-051643/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-051643/02.jpg"
+    ],
+    "posted_at": 1797571049.646425
   }
 ]

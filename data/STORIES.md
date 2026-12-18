@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 18 Dec 10:47 | **MONEY** | Bank of Japan Raises Interest Rates to 1.50% |
 | 18 Dec 10:03 | **WORLD** | Kieron Pollard Ends Playing Career With Mumbai Indians-Owned Franchises |
 | 18 Dec 09:03 | **EXPLAINED** | US Population Growth Slows as More People Leave Than Enter |
 | 17 Dec 09:04 | **EXPLAINED** | How Unofficial Intermediaries Shape Backchannel Diplomacy Between Nations |

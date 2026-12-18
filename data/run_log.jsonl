@@ -563,3 +563,4 @@
 {"at": "2026-12-18T11:19:33+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Avengers: Doomsday Sets Record Opening in India", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhFChfdzKNY/"}
 {"at": "2026-12-18T12:01:37+05:30", "action": "skip_slot", "slot": "2026-12-18 12:00", "reason": "breaking post went out in the last 60 min"}
 {"at": "2026-12-18T12:33:50+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Supreme Court Collegium Recommends ASG KM Nataraj as Judge", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhFLCN1TJQg/"}
+{"at": "2026-12-18T12:46:15+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}

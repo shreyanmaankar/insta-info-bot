@@ -7026,5 +7026,40 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-123714/02.jpg"
     ],
     "posted_at": 1797597477.2611868
+  },
+  {
+    "post_id": "20261218-140424",
+    "kind": "reel",
+    "title": "Powerful 7.2-Magnitude Earthquake Strikes Off Japan's Coast",
+    "keywords": [
+      "7.2",
+      "earthquake",
+      "issued",
+      "japan",
+      "magnitude",
+      "powerful",
+      "strike",
+      "tsunami",
+      "warning"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2923567651413572",
+      "title": "Feelings Matter (Instrumental)",
+      "artist": "Kiri T",
+      "mood": "dramatic"
+    },
+    "media_id": "18085029971399088",
+    "permalink": "https://www.instagram.com/reel/DhF7PeqP05X/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-140424/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-140424/02.jpg"
+    ],
+    "posted_at": 1797602715.1247463
   }
 ]

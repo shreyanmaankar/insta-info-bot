@@ -6910,5 +6910,48 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-070220/02.jpg"
     ],
     "posted_at": 1797577430.3827434
+  },
+  {
+    "post_id": "20261218-091539",
+    "kind": "reel",
+    "title": "Mercedes-Benz Cuts Imported Car Prices by Up to ₹65 Lakh Following India-EU FTA",
+    "keywords": [
+      "65",
+      "car",
+      "cars",
+      "cuts",
+      "following",
+      "fta",
+      "imported",
+      "india",
+      "india-eu",
+      "lakh",
+      "luxury",
+      "mercedes-benz",
+      "model",
+      "nine",
+      "post-india-eu",
+      "price",
+      "reveal"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1579921342191993",
+      "title": "Motive (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "17919202608280730",
+    "permalink": "https://www.instagram.com/reel/DhFaMy-TptV/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-091539/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-091539/02.jpg"
+    ],
+    "posted_at": 1797585385.093549
   }
 ]

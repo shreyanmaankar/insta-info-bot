@@ -7365,5 +7365,50 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-004937/02.jpg"
     ],
     "posted_at": 1797641477.3623552
+  },
+  {
+    "post_id": "20261219-033209",
+    "kind": "reel",
+    "title": "Trump Threatens South Korea Troop Pullout Over Costs and Trade",
+    "keywords": [
+      "2027",
+      "he'll",
+      "jong",
+      "kim",
+      "korea",
+      "korean",
+      "leader",
+      "meet",
+      "meeting",
+      "military",
+      "next",
+      "own",
+      "pay",
+      "pull",
+      "pullout",
+      "south",
+      "threaten",
+      "troop",
+      "trump"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-19 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1866485437031985",
+      "title": "Understory",
+      "artist": "Ross Lara",
+      "mood": "news"
+    },
+    "media_id": "18503381278100977",
+    "permalink": "https://www.instagram.com/reel/DhHXrbzhDdE/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-033209/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-033209/02.jpg"
+    ],
+    "posted_at": 1797651173.5064602
   }
 ]

@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 19 Dec 09:03 | **EXPLAINED** | Trump Threatens South Korea Troop Pullout Over Costs and Trade |
 | 19 Dec 03:05 | **TECH** | India Proposes New Rules to Protect Children on Social Media |
 | 19 Dec 01:33 | **WORLD** | US Military Planning and Rising Tensions Involving Cuba |
 | 18 Dec 10:47 | **MONEY** | Bank of Japan Raises Interest Rates to 1.50% |

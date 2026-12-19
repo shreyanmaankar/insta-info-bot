@@ -7530,5 +7530,49 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-093550/02.jpg"
     ],
     "posted_at": 1797672999.764045
+  },
+  {
+    "post_id": "20261219-123350",
+    "kind": "reel",
+    "title": "Japan Approves Major Defense Spending Boost Amid Rising Regional Tensions",
+    "keywords": [
+      "approve",
+      "boost",
+      "change",
+      "crisi",
+      "defence",
+      "diet",
+      "five",
+      "future",
+      "japan",
+      "major",
+      "military",
+      "plan",
+      "response",
+      "rethinking",
+      "sense",
+      "spending",
+      "strategy",
+      "strong"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-19 18:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "801712745786459",
+      "title": "Best Life (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "suspense"
+    },
+    "media_id": "17955584319056545",
+    "permalink": "https://www.instagram.com/reel/DhIVtOphhcn/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-123350/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-123350/02.jpg"
+    ],
+    "posted_at": 1797683694.623125
   }
 ]

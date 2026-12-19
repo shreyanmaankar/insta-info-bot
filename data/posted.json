@@ -7780,5 +7780,47 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-183323/02.jpg"
     ],
     "posted_at": 1797705266.46979
+  },
+  {
+    "post_id": "20261219-213156",
+    "kind": "reel",
+    "title": "China Cancels Dune 3 Advance Screenings Over Costume Controversy",
+    "keywords": [
+      "3",
+      "advance",
+      "cancel",
+      "china",
+      "controversy",
+      "costume",
+      "dalai",
+      "designer",
+      "dune",
+      "lama",
+      "lama-inspired",
+      "premiere",
+      "remark",
+      "scrap",
+      "screening",
+      "spark"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-20 03:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "301217220399014",
+      "title": "Scary Horror",
+      "artist": "Scott Dugdale",
+      "mood": "suspense"
+    },
+    "media_id": "17957884521303080",
+    "permalink": "https://www.instagram.com/reel/DhJTP6rhE_1/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-213156/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-213156/02.jpg"
+    ],
+    "posted_at": 1797715959.1668139
   }
 ]

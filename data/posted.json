@@ -7483,5 +7483,52 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-064807/02.jpg"
     ],
     "posted_at": 1797662937.9140582
+  },
+  {
+    "post_id": "20261219-093550",
+    "kind": "reel",
+    "title": "US Moves to Deport Over 4,400 Somali Refugees Without Green Cards",
+    "keywords": [
+      "4",
+      "400",
+      "cite",
+      "clear",
+      "deport",
+      "deportation",
+      "deported",
+      "face",
+      "failure",
+      "fraud",
+      "integrate",
+      "permanent",
+      "plan",
+      "refugee",
+      "residence",
+      "rubio",
+      "somali",
+      "terror",
+      "thousand",
+      "way",
+      "without"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-19 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "811408122543043",
+      "title": "Sunny Day",
+      "artist": "Jonny Houlihan",
+      "mood": "news"
+    },
+    "media_id": "18041118332846643",
+    "permalink": "https://www.instagram.com/reel/DhIBTOChash/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-093550/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-093550/02.jpg"
+    ],
+    "posted_at": 1797672999.764045
   }
 ]

@@ -7734,5 +7734,51 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-153504/06.jpg"
     ],
     "posted_at": 1797694597.1078706
+  },
+  {
+    "post_id": "20261219-183323",
+    "kind": "reel",
+    "title": "US Soldier Convicted of Wire Fraud Over Polymarket Bets on Maduro",
+    "keywords": [
+      "400k",
+      "acquitted",
+      "bets",
+      "betting",
+      "capture",
+      "case",
+      "convicted",
+      "dyke",
+      "fraud",
+      "maduro",
+      "nicola",
+      "other",
+      "polymarket",
+      "raid",
+      "soldier",
+      "van",
+      "wager",
+      "war",
+      "winning",
+      "wire"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-20 00:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "735839672867594",
+      "title": "Astral Plane (Instrumental)",
+      "artist": "bbox",
+      "mood": "news"
+    },
+    "media_id": "18116153162189124",
+    "permalink": "https://www.instagram.com/reel/DhI-1Y9TjKA/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-183323/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-183323/02.jpg"
+    ],
+    "posted_at": 1797705266.46979
   }
 ]

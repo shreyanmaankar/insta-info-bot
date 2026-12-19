@@ -606,3 +606,4 @@
 {"at": "2026-12-19T10:04:00+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-19T10:33:49+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-19T12:04:11+05:30", "action": "slot", "type": "single", "slot": "2026-12-19 12:00", "title": "Google DeepMind Researcher Resigns Over Rapid AI Development Safety Risks", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhHsbVghcBu/"}
+{"at": "2026-12-19T12:18:57+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Hopes fade for survivors as India coal mine blast death toll rises", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhHuHFViulf/"}

@@ -7448,5 +7448,40 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-063228/02.jpg"
     ],
     "posted_at": 1797662051.155044
+  },
+  {
+    "post_id": "20261219-064807",
+    "kind": "reel",
+    "title": "Hopes fade for survivors as India coal mine blast death toll rises",
+    "keywords": [
+      "42",
+      "blast",
+      "coal",
+      "dead",
+      "fade",
+      "hope",
+      "india",
+      "mine",
+      "survivor"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1276293710124582",
+      "title": "Landscapes (Instrumental)",
+      "artist": "Alex Blue",
+      "mood": "emotional"
+    },
+    "media_id": "18064403852590373",
+    "permalink": "https://www.instagram.com/reel/DhHuHFViulf/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-064807/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-064807/02.jpg"
+    ],
+    "posted_at": 1797662937.9140582
   }
 ]

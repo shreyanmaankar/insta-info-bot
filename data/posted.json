@@ -7320,5 +7320,50 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261218-213405/02.jpg"
     ],
     "posted_at": 1797629688.0643313
+  },
+  {
+    "post_id": "20261219-004937",
+    "kind": "reel",
+    "title": "USCIS Updates U.S. Citizenship Form to Require Social Media Handles",
+    "keywords": [
+      "5",
+      "additional",
+      "adds",
+      "applicant",
+      "card",
+      "citizenship",
+      "collect",
+      "form",
+      "green",
+      "handle",
+      "including",
+      "information",
+      "media",
+      "phone",
+      "record",
+      "relative",
+      "seek",
+      "social",
+      "usci"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-19 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "634316708789696",
+      "title": "Remembering When (Instrumental)",
+      "artist": "Global Genius",
+      "mood": "news"
+    },
+    "media_id": "18046318247845279",
+    "permalink": "https://www.instagram.com/reel/DhHFLpxhiZK/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-004937/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-004937/02.jpg"
+    ],
+    "posted_at": 1797641477.3623552
   }
 ]

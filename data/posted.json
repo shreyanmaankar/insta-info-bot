@@ -7410,5 +7410,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-033209/02.jpg"
     ],
     "posted_at": 1797651173.5064602
+  },
+  {
+    "post_id": "20261219-063228",
+    "kind": "reel",
+    "title": "Google DeepMind Researcher Resigns Over Rapid AI Development Safety Risks",
+    "keywords": [
+      "behind",
+      "chernobyl",
+      "deepmind",
+      "falling",
+      "google",
+      "interpretability",
+      "lead",
+      "researcher",
+      "resign",
+      "safety",
+      "warn",
+      "work"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-19 12:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2141116976274369",
+      "title": "Cosmic Disco Fever (Instrumental)",
+      "artist": "Adam Griffith",
+      "mood": "tech"
+    },
+    "media_id": "17923088394539250",
+    "permalink": "https://www.instagram.com/reel/DhHsbVghcBu/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-063228/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-063228/02.jpg"
+    ],
+    "posted_at": 1797662051.155044
   }
 ]

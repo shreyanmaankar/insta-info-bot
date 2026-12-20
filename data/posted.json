@@ -8320,5 +8320,45 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-200413/02.jpg"
     ],
     "posted_at": 1797797090.7869248
+  },
+  {
+    "post_id": "20261220-213203",
+    "kind": "reel",
+    "title": "Violent Protests Erupt in Israel After New Government Takes Power",
+    "keywords": [
+      "against",
+      "daily",
+      "eisenkot",
+      "government",
+      "injured",
+      "intensify",
+      "israeli",
+      "jerusalem",
+      "police",
+      "protest",
+      "surrender",
+      "turn",
+      "twenty-nine",
+      "violent"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-21 03:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2923567651413572",
+      "title": "Feelings Matter (Instrumental)",
+      "artist": "Kiri T",
+      "mood": "dramatic"
+    },
+    "media_id": "18000464259026355",
+    "permalink": "https://www.instagram.com/reel/DhL4IN3CZWq/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-213203/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-213203/02.jpg"
+    ],
+    "posted_at": 1797802411.9337873
   }
 ]

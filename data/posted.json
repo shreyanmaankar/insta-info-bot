@@ -7961,5 +7961,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-085048/02.jpg"
     ],
     "posted_at": 1797756696.9331129
+  },
+  {
+    "post_id": "20261220-093805",
+    "kind": "reel",
+    "title": "California Bans Engineered Quartz Countertops to Protect Workers From Deadly Silicosis",
+    "keywords": [
+      "accessory",
+      "announce",
+      "ban",
+      "bans",
+      "become",
+      "california",
+      "engineered",
+      "kitchen",
+      "made",
+      "popular",
+      "state",
+      "sto",
+      "stone"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-20 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1540755600953104",
+      "title": "Stardust (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "18111543380331194",
+    "permalink": "https://www.instagram.com/reel/DhKmXreT_1Z/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-093805/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-093805/02.jpg"
+    ],
+    "posted_at": 1797759537.307006
   }
 ]

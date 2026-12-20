@@ -7822,5 +7822,35 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261219-213156/02.jpg"
     ],
     "posted_at": 1797715959.1668139
+  },
+  {
+    "post_id": "20261220-003339",
+    "kind": "reel",
+    "title": "New MITNC License Bars Anthropic from Open‑Source AI Work",
+    "keywords": [
+      "claude",
+      "license",
+      "mit",
+      "mitnc-1.0"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-20 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1117685540117809",
+      "title": "Shoreline (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "tech"
+    },
+    "media_id": "17924456061495359",
+    "permalink": "https://www.instagram.com/reel/DhJoC8losIA/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-003339/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-003339/02.jpg"
+    ],
+    "posted_at": 1797726867.4949987
   }
 ]

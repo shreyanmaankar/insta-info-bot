@@ -7852,5 +7852,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-003339/02.jpg"
     ],
     "posted_at": 1797726867.4949987
+  },
+  {
+    "post_id": "20261220-023325",
+    "kind": "reel",
+    "title": "Thousands Protest Against New Israeli Government Led by Gadi Eisenkot",
+    "keywords": [
+      "against",
+      "anti-govt",
+      "biggest",
+      "demonstrate",
+      "eisenkot",
+      "erupt",
+      "government",
+      "israel",
+      "join",
+      "protest",
+      "thousand",
+      "yet"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "523966117385305",
+      "title": "Big Leagues (Instrumental)",
+      "artist": "Mike Floss",
+      "mood": "dramatic"
+    },
+    "media_id": "18119277704328512",
+    "permalink": "https://www.instagram.com/reel/DhJ1wRlBCg8/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-023325/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-023325/02.jpg"
+    ],
+    "posted_at": 1797734045.934491
   }
 ]

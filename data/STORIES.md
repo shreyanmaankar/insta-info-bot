@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 20 Dec 08:04 | **WORLD** | Thousands Protest Against New Israeli Government Led by Gadi Eisenkot |
 | 19 Dec 09:03 | **EXPLAINED** | Trump Threatens South Korea Troop Pullout Over Costs and Trade |
 | 19 Dec 03:05 | **TECH** | India Proposes New Rules to Protect Children on Social Media |
 | 19 Dec 01:33 | **WORLD** | US Military Planning and Rising Tensions Involving Cuba |

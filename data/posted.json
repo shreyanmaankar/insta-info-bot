@@ -8140,5 +8140,86 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-130403/02.jpg"
     ],
     "posted_at": 1797771924.7835069
+  },
+  {
+    "post_id": "20261220-153842",
+    "kind": "carousel",
+    "title": "24-hour roundup",
+    "keywords": [],
+    "is_breaking": false,
+    "post_type": "roundup",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-20 21:00",
+    "story_keywords": [
+      [
+        "2",
+        "beirut",
+        "central",
+        "disarm",
+        "government",
+        "group",
+        "hezbollah",
+        "lakh",
+        "lebanese",
+        "lebanon",
+        "mass",
+        "protest",
+        "rally",
+        "stage",
+        "supporter",
+        "tens",
+        "thousand",
+        "want"
+      ],
+      [
+        "along",
+        "border",
+        "diplomat",
+        "frontier",
+        "incident",
+        "india",
+        "infiltration",
+        "mea",
+        "pakistan",
+        "punjab",
+        "sector",
+        "summon"
+      ],
+      [
+        "attack",
+        "church",
+        "deadly",
+        "execute",
+        "jordan",
+        "men",
+        "shooting"
+      ],
+      [
+        "9",
+        "break",
+        "factory",
+        "fire",
+        "furniture",
+        "gujarat",
+        "india",
+        "kill",
+        "killed",
+        "surat",
+        "warehouse",
+        "worker"
+      ]
+    ],
+    "audio": null,
+    "media_id": "18138165940753953",
+    "permalink": "https://www.instagram.com/p/DhLPqgknkEm/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-153842/01.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-153842/02.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-153842/03.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-153842/04.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-153842/05.jpg"
+    ],
+    "posted_at": 1797781195.4397974
   }
 ]

@@ -8051,5 +8051,53 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-103255/02.jpg"
     ],
     "posted_at": 1797762816.7807627
+  },
+  {
+    "post_id": "20261220-112831",
+    "kind": "reel",
+    "title": "India and Pakistan summon diplomats following a fatal border shooting incident",
+    "keywords": [
+      "along",
+      "armed",
+      "attempt",
+      "body",
+      "border",
+      "cross-border",
+      "diplomat",
+      "frontier",
+      "incident",
+      "india",
+      "infiltration",
+      "intruder",
+      "mea",
+      "pak",
+      "pakistan",
+      "protest",
+      "punjab",
+      "refuse",
+      "sector",
+      "senior",
+      "summon",
+      "take"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1648815539871528",
+      "title": "Fashion Icon (feat. Autumn Paige) (Instrumental)",
+      "artist": "ill Think in ink",
+      "mood": "dramatic"
+    },
+    "media_id": "17956809330048997",
+    "permalink": "https://www.instagram.com/reel/DhKy_hSJqKm/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-112831/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-112831/02.jpg"
+    ],
+    "posted_at": 1797766161.0459056
   }
 ]

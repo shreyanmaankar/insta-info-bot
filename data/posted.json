@@ -8221,5 +8221,53 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-153842/05.jpg"
     ],
     "posted_at": 1797781195.4397974
+  },
+  {
+    "post_id": "20261220-183232",
+    "kind": "reel",
+    "title": "Understanding Voting Rights, Candidate Transparency, and Voter Protection Laws",
+    "keywords": [
+      "act",
+      "asks",
+      "azad",
+      "conduct",
+      "deciding",
+      "defend",
+      "delimitation-linked",
+      "democracy",
+      "future",
+      "kirti",
+      "law",
+      "mahua",
+      "minister",
+      "moitra",
+      "people",
+      "powerful",
+      "question",
+      "tool",
+      "vote",
+      "voter",
+      "voting",
+      "women"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-21 00:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1579921342191993",
+      "title": "Motive (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "18162446806535017",
+    "permalink": "https://www.instagram.com/reel/DhLjkxmO1A9/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-183232/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-183232/02.jpg"
+    ],
+    "posted_at": 1797791628.8035653
   }
 ]

@@ -7927,5 +7927,39 @@
     "slot_key": "2026-12-20 12:00",
     "kind": "empty",
     "posted_at": 1797748372.800343
+  },
+  {
+    "post_id": "20261220-085048",
+    "kind": "reel",
+    "title": "Iran Bans GTA VI Over Violence and Explicit Nudity Content",
+    "keywords": [
+      "6",
+      "bans",
+      "content",
+      "gta",
+      "iran",
+      "nudity",
+      "sexual",
+      "violence"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "25873624668895779",
+      "title": "Coming Back (Instrumental)",
+      "artist": "Flow Loris",
+      "mood": "tech"
+    },
+    "media_id": "17936332446163107",
+    "permalink": "https://www.instagram.com/reel/DhKg8LmoraJ/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-085048/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-085048/02.jpg"
+    ],
+    "posted_at": 1797756696.9331129
   }
 ]

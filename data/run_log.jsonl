@@ -723,3 +723,4 @@
 {"at": "2026-12-21T20:01:49+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-21T20:18:37+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Ben Stokes named KKR captain for IPL 2027", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhNulx9hPS-/"}
 {"at": "2026-12-21T21:06:20+05:30", "action": "slot", "type": "roundup", "slot": "2026-12-21 21:00", "title": "24-hour roundup", "images": 6, "dry_run": false, "result": "https://www.instagram.com/p/DhN0B88D29a/"}
+{"at": "2026-12-21T21:16:38+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}

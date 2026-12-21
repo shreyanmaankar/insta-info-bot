@@ -8489,5 +8489,49 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-031719/02.jpg"
     ],
     "posted_at": 1797823093.0607743
+  },
+  {
+    "post_id": "20261221-033200",
+    "kind": "reel",
+    "title": "OpenAI shuts down AI experiment after agents get married and create daughter",
+    "keywords": [
+      "agent",
+      "begin",
+      "called",
+      "daughter",
+      "experiment",
+      "get",
+      "goal",
+      "group",
+      "halt",
+      "married",
+      "model",
+      "openai",
+      "own",
+      "plan",
+      "pursuing",
+      "shut",
+      "train",
+      "wedding"
+    ],
+    "is_breaking": true,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-21 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1379743266787702",
+      "title": "Imagination",
+      "artist": "Giulio Cercato",
+      "mood": "tech"
+    },
+    "media_id": "18135123688843228",
+    "permalink": "https://www.instagram.com/reel/DhMhQmJBx5J/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-033200/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-033200/02.jpg"
+    ],
+    "posted_at": 1797823961.8871825
   }
 ]

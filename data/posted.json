@@ -8699,5 +8699,39 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-104653/02.jpg"
     ],
     "posted_at": 1797850065.5744905
+  },
+  {
+    "post_id": "20261221-123258",
+    "kind": "reel",
+    "title": "Google Introduces Gemini Helium to Lower AI App Building Costs",
+    "keywords": [
+      "api",
+      "cost",
+      "gemini",
+      "helium",
+      "pricing",
+      "rate",
+      "real",
+      "task"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-21 18:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "627735556288874",
+      "title": "Pulse Of Innovation",
+      "artist": "Giulio Cercato",
+      "mood": "tech"
+    },
+    "media_id": "18119039843137416",
+    "permalink": "https://www.instagram.com/reel/DhNfLBBPE42/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-123258/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-123258/02.jpg"
+    ],
+    "posted_at": 1797856431.0768125
   }
 ]

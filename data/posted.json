@@ -8360,5 +8360,45 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261220-213203/02.jpg"
     ],
     "posted_at": 1797802411.9337873
+  },
+  {
+    "post_id": "20261221-003203",
+    "kind": "reel",
+    "title": "China Unveils New Single-Engine Fifth-Generation Fighter Jet in Flight Testing",
+    "keywords": [
+      "another",
+      "china",
+      "engine",
+      "fifth",
+      "fighter",
+      "flight",
+      "generation",
+      "guizhou",
+      "jet",
+      "seen",
+      "single",
+      "stealth",
+      "testing",
+      "unveil"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-21 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "723032787546972",
+      "title": "Don't Let Me Go (Instrumental)",
+      "artist": "half.cool",
+      "mood": "tech"
+    },
+    "media_id": "17959115370343818",
+    "permalink": "https://www.instagram.com/reel/DhMMviGhdE0/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-003203/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-003203/02.jpg"
+    ],
+    "posted_at": 1797813211.386251
   }
 ]

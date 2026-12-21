@@ -8622,5 +8622,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-064308/02.jpg"
     ],
     "posted_at": 1797835427.6181622
+  },
+  {
+    "post_id": "20261221-093534",
+    "kind": "reel",
+    "title": "CLAT UG 2027 Counselling Put On Hold Amid Answer Key Dispute",
+    "keywords": [
+      "2027",
+      "answer",
+      "clat",
+      "consortium",
+      "counselling",
+      "court",
+      "delhi",
+      "high",
+      "hold",
+      "key",
+      "nlu",
+      "row",
+      "tell"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-21 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2467501950253308",
+      "title": "Make This Right (Instrumental)",
+      "artist": "Julia Gartha",
+      "mood": "calm"
+    },
+    "media_id": "18489339562112629",
+    "permalink": "https://www.instagram.com/reel/DhNK3NJIqK5/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-093534/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-093534/02.jpg"
+    ],
+    "posted_at": 1797845788.940895
   }
 ]

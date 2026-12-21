@@ -8533,5 +8533,55 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-033200/02.jpg"
     ],
     "posted_at": 1797823961.8871825
+  },
+  {
+    "post_id": "20261221-044354",
+    "kind": "reel",
+    "title": "Anthropic Restricts Claude's Ability to Help Build New AI Models",
+    "keywords": [
+      "amodei",
+      "anthropic",
+      "backlash",
+      "breakthrough",
+      "claude",
+      "company",
+      "critic",
+      "dario",
+      "demote",
+      "doomerism",
+      "expanding",
+      "itself",
+      "keep",
+      "limit",
+      "many",
+      "message",
+      "next",
+      "research",
+      "researcher",
+      "safeguard",
+      "stop",
+      "told",
+      "trying",
+      "upset"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "297719304615733",
+      "title": "Deep Space",
+      "artist": "Middle Mountain",
+      "mood": "tech"
+    },
+    "media_id": "18189607108373500",
+    "permalink": "https://www.instagram.com/reel/DhMpe-Yhvvw/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-044354/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-044354/02.jpg"
+    ],
+    "posted_at": 1797828282.7110832
   }
 ]

@@ -8661,5 +8661,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-093534/02.jpg"
     ],
     "posted_at": 1797845788.940895
+  },
+  {
+    "post_id": "20261221-104653",
+    "kind": "reel",
+    "title": "Finance Minister introduces three GST amendment bills in Lok Sabha",
+    "keywords": [
+      "3",
+      "amendment",
+      "bill",
+      "gst",
+      "introduce",
+      "lok",
+      "nirmala",
+      "parliament",
+      "sabha",
+      "session",
+      "sitharaman",
+      "winter"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "735839672867594",
+      "title": "Astral Plane (Instrumental)",
+      "artist": "bbox",
+      "mood": "news"
+    },
+    "media_id": "18124055318001044",
+    "permalink": "https://www.instagram.com/reel/DhNTB00huKW/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-104653/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-104653/02.jpg"
+    ],
+    "posted_at": 1797850065.5744905
   }
 ]

@@ -9059,5 +9059,42 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-183215/02.jpg"
     ],
     "posted_at": 1797878038.8007917
+  },
+  {
+    "post_id": "20261221-202155",
+    "kind": "reel",
+    "title": "Police in Iceland Shoot Dead Two Polar Bears After Rare Sighting",
+    "keywords": [
+      "bear",
+      "country",
+      "cub",
+      "dead",
+      "iceland",
+      "killed",
+      "polar",
+      "police",
+      "rare",
+      "shoot",
+      "sighting"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "9121939431256694",
+      "title": "Heart & Soul (Instrumental)",
+      "artist": "Company Money",
+      "mood": "emotional"
+    },
+    "media_id": "18279566428305460",
+    "permalink": "https://www.instagram.com/reel/DhOU57GN6kL/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-202155/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-202155/02.jpg"
+    ],
+    "posted_at": 1797884601.9475522
   }
 ]

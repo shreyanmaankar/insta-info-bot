@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 22 Dec 01:53 | **WORLD** | Police in Iceland Shoot Dead Two Polar Bears After Rare Sighting |
 | 22 Dec 00:04 | **INDIA** | India bans foreigners from joining protests |
 | 21 Dec 08:48 | **TECH** | Microsoft CEO Satya Nadella Warns AI Poses Permanent Cybersecurity Costs |
 | 21 Dec 07:34 | **WORLD** | Joe Root Nears Sachin’s Test Century Record |

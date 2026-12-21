@@ -8976,5 +8976,53 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-153438/06.jpg"
     ],
     "posted_at": 1797867380.945024
+  },
+  {
+    "post_id": "20261221-161654",
+    "kind": "reel",
+    "title": "DTC Bus Crash in South Delhi Leaves Dozens Injured",
+    "keywords": [
+      "30",
+      "35",
+      "8",
+      "bus",
+      "crashe",
+      "dead",
+      "delhi",
+      "dtc",
+      "eight",
+      "injured",
+      "killed",
+      "least",
+      "pedestrian",
+      "people",
+      "plough",
+      "runs",
+      "sangam",
+      "six",
+      "south",
+      "speeding",
+      "vehicle",
+      "vihar"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1540755600953104",
+      "title": "Stardust (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "dramatic"
+    },
+    "media_id": "17899391187654265",
+    "permalink": "https://www.instagram.com/reel/DhN432rTAO2/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-161654/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-161654/02.jpg"
+    ],
+    "posted_at": 1797869922.3170447
   }
 ]

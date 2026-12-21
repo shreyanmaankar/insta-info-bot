@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 21 Dec 07:34 | **WORLD** | Joe Root Nears Sachin’s Test Century Record |
 | 21 Dec 01:35 | **MONEY** | Avengers: Doomsday Earns $975 Million in Second-Biggest Global Box Office Debut |
 | 20 Dec 15:09 | **EXPLAINED** | California Bans Engineered Quartz Countertops to Protect Workers From Deadly Silicosis |
 | 20 Dec 14:21 | **WORLD** | Iran Bans GTA VI Over Violence and Explicit Nudity Content |

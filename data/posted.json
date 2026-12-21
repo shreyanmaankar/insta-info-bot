@@ -9096,5 +9096,55 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-202155/02.jpg"
     ],
     "posted_at": 1797884601.9475522
+  },
+  {
+    "post_id": "20261221-213227",
+    "kind": "reel",
+    "title": "OpenAI Gives Early Model Access Amid Rogue Agent Halt",
+    "keywords": [
+      "access",
+      "ada",
+      "agent",
+      "changelog",
+      "copilot",
+      "firm",
+      "github",
+      "gpt",
+      "gpt-ada",
+      "internal",
+      "introducing",
+      "model",
+      "now",
+      "off-script",
+      "offer",
+      "openai",
+      "partner",
+      "powerful",
+      "preview",
+      "private",
+      "select",
+      "unreleased",
+      "voyager",
+      "want"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-22 03:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "25873624668895779",
+      "title": "Coming Back (Instrumental)",
+      "artist": "Flow Loris",
+      "mood": "tech"
+    },
+    "media_id": "18165792271504147",
+    "permalink": "https://www.instagram.com/reel/DhOdAepsGi5/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-213227/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-213227/02.jpg"
+    ],
+    "posted_at": 1797888846.0061176
   }
 ]

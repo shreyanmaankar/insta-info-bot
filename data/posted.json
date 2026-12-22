@@ -9146,5 +9146,46 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261221-213227/02.jpg"
     ],
     "posted_at": 1797888846.0061176
+  },
+  {
+    "post_id": "20261222-003346",
+    "kind": "reel",
+    "title": "Gaza Demilitarisation Has Chance After Eisenkot Meets Board of Peace",
+    "keywords": [
+      "board",
+      "chance",
+      "demilitarisation",
+      "eisenkot",
+      "gaza",
+      "health",
+      "israeli",
+      "kill",
+      "meet",
+      "meeting",
+      "official",
+      "peace",
+      "seven",
+      "strike",
+      "succeed"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-22 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1504661446894951",
+      "title": "Secrets (Instrumental)",
+      "artist": "GEEZ",
+      "mood": "calm"
+    },
+    "media_id": "18121411151112910",
+    "permalink": "https://www.instagram.com/reel/DhOxpiTB12u/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-003346/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-003346/02.jpg"
+    ],
+    "posted_at": 1797899663.4261658
   }
 ]

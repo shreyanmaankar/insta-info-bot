@@ -9488,5 +9488,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-131828/02.jpg"
     ],
     "posted_at": 1797945557.7930272
+  },
+  {
+    "post_id": "20261222-142637",
+    "kind": "reel",
+    "title": "Xbox Live Reports Major Outage Blocking Logins and Digital Games",
+    "keywords": [
+      "game",
+      "gamer",
+      "logging",
+      "major",
+      "outage",
+      "playing",
+      "preventing",
+      "signing",
+      "stop",
+      "stopping",
+      "user",
+      "xbox"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1140588937751449",
+      "title": "New Horizons",
+      "artist": "Giulio Cercato",
+      "mood": "tech"
+    },
+    "media_id": "17936491020162197",
+    "permalink": "https://www.instagram.com/reel/DhQQ9zgzrTM/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-142637/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-142637/02.jpg"
+    ],
+    "posted_at": 1797949645.8143353
   }
 ]

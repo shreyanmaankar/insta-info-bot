@@ -9369,5 +9369,46 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-070254/02.jpg"
     ],
     "posted_at": 1797923012.098473
+  },
+  {
+    "post_id": "20261222-093502",
+    "kind": "reel",
+    "title": "India Bars Foreigners and OCI Holders from Joining Anti-Government Protests",
+    "keywords": [
+      "anti-government",
+      "bans",
+      "bars",
+      "foreigner",
+      "holder",
+      "home",
+      "india",
+      "joining",
+      "ministry",
+      "oci",
+      "ocis",
+      "part",
+      "participating",
+      "protest",
+      "taking"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-22 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1510426590204744",
+      "title": "Affection (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "18198155338405536",
+    "permalink": "https://www.instagram.com/reel/DhPvmdMvQUE/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-093502/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-093502/02.jpg"
+    ],
+    "posted_at": 1797932147.6281953
   }
 ]

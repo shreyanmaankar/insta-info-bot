@@ -9453,5 +9453,40 @@
     "kind": "skip",
     "posted_at": 1797942703.610938,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261222-131828",
+    "kind": "reel",
+    "title": "Israel's New Prime Minister Meets US President Trump",
+    "keywords": [
+      "agenda",
+      "eisenkot",
+      "gaza",
+      "high",
+      "iran",
+      "israel",
+      "israeli",
+      "meet",
+      "trump"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "24929069333355463",
+      "title": "Jungle Hangout (Instrumental)",
+      "artist": "Daria Novo",
+      "mood": "news"
+    },
+    "media_id": "18122790995621093",
+    "permalink": "https://www.instagram.com/reel/DhQJKiShb7u/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-131828/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-131828/02.jpg"
+    ],
+    "posted_at": 1797945557.7930272
   }
 ]

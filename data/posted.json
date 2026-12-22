@@ -9318,5 +9318,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-063249/02.jpg"
     ],
     "posted_at": 1797921219.7755778
+  },
+  {
+    "post_id": "20261222-070254",
+    "kind": "reel",
+    "title": "Injury-Hit Australia Adjusts Squad for Boxing Day Test Against New Zealand",
+    "keywords": [
+      "aus",
+      "australia",
+      "australian",
+      "back",
+      "cricket",
+      "cummin",
+      "frame",
+      "good",
+      "include",
+      "india",
+      "injurie",
+      "injury",
+      "injury-hit",
+      "join",
+      "konsta",
+      "mar",
+      "mcg",
+      "mitchell",
+      "murphy",
+      "plan",
+      "reinforcement",
+      "scramble",
+      "starc",
+      "team",
+      "test"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1510322433562000",
+      "title": "New Day (Instrumental)",
+      "artist": "Tony Dark Eyes",
+      "mood": "suspense"
+    },
+    "media_id": "18156509206472376",
+    "permalink": "https://www.instagram.com/reel/DhPeLqdNt9A/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-070254/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-070254/02.jpg"
+    ],
+    "posted_at": 1797923012.098473
   }
 ]

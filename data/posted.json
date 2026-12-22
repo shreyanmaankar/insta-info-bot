@@ -9636,5 +9636,39 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-153746/06.jpg"
     ],
     "posted_at": 1797953950.3813462
+  },
+  {
+    "post_id": "20261222-182329",
+    "kind": "reel",
+    "title": "Apple Releases Emergency Security Update to Fix iPhone Zero-Day Flaw",
+    "keywords": [
+      "apple",
+      "attack",
+      "emergency",
+      "exploited",
+      "iphone",
+      "release",
+      "security",
+      "zero-day"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1452787821915786",
+      "title": "Touch The Sky",
+      "artist": "Giulio Cercato",
+      "mood": "tech"
+    },
+    "media_id": "18157390753545694",
+    "permalink": "https://www.instagram.com/reel/DhQsK1SoEL3/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-182329/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-182329/02.jpg"
+    ],
+    "posted_at": 1797963901.7825105
   }
 ]

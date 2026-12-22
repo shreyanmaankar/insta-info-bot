@@ -9278,5 +9278,45 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-033215/02.jpg"
     ],
     "posted_at": 1797910420.1400805
+  },
+  {
+    "post_id": "20261222-063249",
+    "kind": "reel",
+    "title": "Former Bangladesh Prime Minister Sheikh Hasina Announces Return Window",
+    "keywords": [
+      "announce",
+      "bangladesh",
+      "dhaka",
+      "exact",
+      "fresh",
+      "hasina",
+      "narrow",
+      "protest",
+      "replie",
+      "return",
+      "sheikh",
+      "step",
+      "supporter",
+      "window"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-22 12:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "263212660001549",
+      "title": "It's All Good (Instrumental)",
+      "artist": "Global Genius",
+      "mood": "suspense"
+    },
+    "media_id": "18106875152532188",
+    "permalink": "https://www.instagram.com/reel/DhPavqPziOi/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-063249/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-063249/02.jpg"
+    ],
+    "posted_at": 1797921219.7755778
   }
 ]

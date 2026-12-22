@@ -9228,5 +9228,55 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-020307/02.jpg"
     ],
     "posted_at": 1797905073.1799045
+  },
+  {
+    "post_id": "20261222-033215",
+    "kind": "reel",
+    "title": "US Lawmakers Override Veto to Release Jeffrey Epstein Files",
+    "keywords": [
+      "bill",
+      "compel",
+      "decision",
+      "defend",
+      "department",
+      "epstein",
+      "file",
+      "johnson",
+      "justice",
+      "mike",
+      "only",
+      "override",
+      "president",
+      "record",
+      "release",
+      "scott",
+      "speculate",
+      "sues",
+      "survivor",
+      "tim",
+      "trump",
+      "veto",
+      "vetoed",
+      "withheld"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-22 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1579921342191993",
+      "title": "Motive (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "18121912133589044",
+    "permalink": "https://www.instagram.com/reel/DhPGKDhhbR4/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-033215/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-033215/02.jpg"
+    ],
+    "posted_at": 1797910420.1400805
   }
 ]

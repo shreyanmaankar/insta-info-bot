@@ -9927,5 +9927,48 @@
     "kind": "skip",
     "posted_at": 1798007512.0516002,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261223-070251",
+    "kind": "reel",
+    "title": "Catch the Rare Christmas Eve Cold Moon Supermoon of 2026",
+    "keywords": [
+      "2026",
+      "23",
+      "23-12-2026",
+      "3",
+      "best",
+      "christma",
+      "cold",
+      "december",
+      "eve",
+      "ist",
+      "like",
+      "look",
+      "moon",
+      "phase",
+      "see",
+      "supermoon",
+      "time"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2009242373807814",
+      "title": "Guided Meditation (Instrumental)",
+      "artist": "Ella Joy Meir",
+      "mood": "calm"
+    },
+    "media_id": "18111690836253364",
+    "permalink": "https://www.instagram.com/reel/DhSC-8bCeGk/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-070251/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-070251/02.jpg"
+    ],
+    "posted_at": 1798009427.0582364
   }
 ]

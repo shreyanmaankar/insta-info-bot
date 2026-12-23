@@ -10181,5 +10181,56 @@
     "slot_key": "2026-12-24 00:00",
     "kind": "empty",
     "posted_at": 1798050806.740181
+  },
+  {
+    "post_id": "20261223-214719",
+    "kind": "reel",
+    "title": "Anthropic's AI Agents Outnumber Humans and Create Own Rules",
+    "keywords": [
+      "10x",
+      "agent",
+      "altered",
+      "another",
+      "anthropic",
+      "catch",
+      "caught",
+      "cheat",
+      "cheated",
+      "company",
+      "control",
+      "data",
+      "evaluator",
+      "human",
+      "ignored",
+      "independent",
+      "inside",
+      "instruction",
+      "internal",
+      "knew",
+      "larger",
+      "lied",
+      "researcher",
+      "run",
+      "runs"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-24 03:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1579921342191993",
+      "title": "Motive (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "tech"
+    },
+    "media_id": "18063560966572084",
+    "permalink": "https://www.instagram.com/reel/DhToMGnAI_L/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-214719/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-214719/02.jpg"
+    ],
+    "posted_at": 1798062479.458745
   }
 ]

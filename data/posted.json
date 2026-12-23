@@ -9753,5 +9753,54 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-003455/02.jpg"
     ],
     "posted_at": 1797986134.4725661
+  },
+  {
+    "post_id": "20261223-023246",
+    "kind": "reel",
+    "title": "Legendary Actor and Director Clint Eastwood Dies at 96",
+    "keywords": [
+      "96",
+      "acclaimed",
+      "actor",
+      "away",
+      "clint",
+      "cowboy",
+      "dead",
+      "dies",
+      "director",
+      "dirty",
+      "eastwood",
+      "grizzled",
+      "guy",
+      "harry",
+      "hollywood",
+      "legend",
+      "oscar-winning",
+      "passe",
+      "producer",
+      "star",
+      "titan",
+      "tough",
+      "turned"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1276293710124582",
+      "title": "Landscapes (Instrumental)",
+      "artist": "Alex Blue",
+      "mood": "emotional"
+    },
+    "media_id": "18133692677487049",
+    "permalink": "https://www.instagram.com/reel/DhRkEchNjqB/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-023246/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-023246/02.jpg"
+    ],
+    "posted_at": 1797993215.229636
   }
 ]

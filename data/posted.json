@@ -9970,5 +9970,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-070251/02.jpg"
     ],
     "posted_at": 1798009427.0582364
+  },
+  {
+    "post_id": "20261223-080422",
+    "kind": "reel",
+    "title": "Nine Workers Die From Generator Fumes in Odisha House",
+    "keywords": [
+      "4",
+      "9",
+      "aid",
+      "announce",
+      "dead",
+      "death",
+      "die",
+      "fill",
+      "found",
+      "fume",
+      "generator",
+      "house",
+      "india",
+      "kandhamal",
+      "kin",
+      "labourer",
+      "lakh",
+      "least",
+      "nine",
+      "odisha",
+      "smoke",
+      "suffocate",
+      "suffocation",
+      "suspected",
+      "worker"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "316641247474898",
+      "title": "You Want (Instrumental)",
+      "artist": "Sleeping Lion",
+      "mood": "emotional"
+    },
+    "media_id": "17907455835374235",
+    "permalink": "https://www.instagram.com/reel/DhSKA2vsFPI/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-080422/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-080422/02.jpg"
+    ],
+    "posted_at": 1798013105.1460965
   }
 ]

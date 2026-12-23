@@ -10090,5 +10090,91 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-123209/02.jpg"
     ],
     "posted_at": 1798029183.9076357
+  },
+  {
+    "post_id": "20261223-153847",
+    "kind": "carousel",
+    "title": "24-hour roundup",
+    "keywords": [],
+    "is_breaking": false,
+    "post_type": "roundup",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-23 21:00",
+    "story_keywords": [
+      [
+        "3",
+        "bill",
+        "lok",
+        "nct",
+        "parliament",
+        "passed",
+        "sabha",
+        "session",
+        "winter"
+      ],
+      [
+        "000",
+        "2026",
+        "3",
+        "5",
+        "7",
+        "across",
+        "cheaper",
+        "city",
+        "company",
+        "crude",
+        "cut",
+        "cuts",
+        "diesel",
+        "ease",
+        "energy",
+        "fuel",
+        "gets",
+        "litre",
+        "nayara",
+        "oil",
+        "outlet",
+        "petrol",
+        "price",
+        "rate",
+        "wise"
+      ],
+      [
+        "astronaut",
+        "chief",
+        "guard",
+        "military",
+        "nasa",
+        "need",
+        "protect",
+        "safe",
+        "space",
+        "there",
+        "threat",
+        "want"
+      ],
+      [
+        "0.2",
+        "consumer",
+        "core",
+        "inflation",
+        "pce",
+        "pick",
+        "rise",
+        "spending"
+      ]
+    ],
+    "audio": null,
+    "media_id": "18217947739365760",
+    "permalink": "https://www.instagram.com/p/DhS-ErJIEsw/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-153847/01.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-153847/02.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-153847/03.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-153847/04.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-153847/05.jpg"
+    ],
+    "posted_at": 1798040415.7337384
   }
 ]

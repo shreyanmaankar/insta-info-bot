@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 23 Dec 09:03 | **EXPLAINED** | Russia and Ukraine Step Up Attacks Ahead of Christmas Ceasefire |
 | 23 Dec 08:03 | **WORLD** | Legendary Actor and Director Clint Eastwood Dies at 96 |
 | 23 Dec 03:03 | **TECH** | SpaceX Successfully Catches Both Parts of Starship Rocket |
 | 22 Dec 07:34 | **WORLD** | Iran Claims Drone And Missile Attack On Air Base In Kuwait |

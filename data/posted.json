@@ -9802,5 +9802,42 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-023246/02.jpg"
     ],
     "posted_at": 1797993215.229636
+  },
+  {
+    "post_id": "20261223-033200",
+    "kind": "reel",
+    "title": "Russia and Ukraine Step Up Attacks Ahead of Christmas Ceasefire",
+    "keywords": [
+      "ahead",
+      "attack",
+      "bridge",
+      "ceasefire",
+      "christma",
+      "kyiv",
+      "pound",
+      "russia",
+      "step",
+      "ukraine",
+      "zaporizhzhia"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-23 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2923567651413572",
+      "title": "Feelings Matter (Instrumental)",
+      "artist": "Kiri T",
+      "mood": "dramatic"
+    },
+    "media_id": "18122330729092313",
+    "permalink": "https://www.instagram.com/reel/DhRq5mGhciE/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-033200/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-033200/02.jpg"
+    ],
+    "posted_at": 1797996795.024762
   }
 ]

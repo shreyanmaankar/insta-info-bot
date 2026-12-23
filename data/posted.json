@@ -9839,5 +9839,40 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-033200/02.jpg"
     ],
     "posted_at": 1797996795.024762
+  },
+  {
+    "post_id": "20261223-050344",
+    "kind": "reel",
+    "title": "Pakistani Airstrikes Kill 12 Civilians in Afghanistan Amid Escalating Border Tensions",
+    "keywords": [
+      "12",
+      "20",
+      "afghanistan",
+      "civilian",
+      "home",
+      "injured",
+      "killed",
+      "pakistan",
+      "strike"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1410773440090812",
+      "title": "Unleashed (Instrumental)",
+      "artist": "Indigoe",
+      "mood": "dramatic"
+    },
+    "media_id": "18069727382550735",
+    "permalink": "https://www.instagram.com/reel/DhR1XHOKiH6/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-050344/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-050344/02.jpg"
+    ],
+    "posted_at": 1798002280.530702
   }
 ]

@@ -10021,5 +10021,38 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-080422/02.jpg"
     ],
     "posted_at": 1798013105.1460965
+  },
+  {
+    "post_id": "20261223-093622",
+    "kind": "reel",
+    "title": "Global Chip Stocks Fall After US Moves to Curb AI Chip Exports",
+    "keywords": [
+      "chip",
+      "curb",
+      "doubt",
+      "revive",
+      "stock",
+      "stumble",
+      "sweeping"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-23 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "25873624668895779",
+      "title": "Coming Back (Instrumental)",
+      "artist": "Flow Loris",
+      "mood": "tech"
+    },
+    "media_id": "18041207201889243",
+    "permalink": "https://www.instagram.com/reel/DhSUiyppAf8/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-093622/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-093622/02.jpg"
+    ],
+    "posted_at": 1798018627.7835898
   }
 ]

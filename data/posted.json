@@ -9719,5 +9719,39 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261222-213230/02.jpg"
     ],
     "posted_at": 1797975207.2028153
+  },
+  {
+    "post_id": "20261223-003455",
+    "kind": "reel",
+    "title": "US Approves $12 Billion Missile Warning System Sale to Saudi Arabia",
+    "keywords": [
+      "12bn",
+      "approve",
+      "arabia",
+      "ballistic",
+      "sale",
+      "saudi",
+      "system",
+      "warning"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-23 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1852688158814799",
+      "title": "Hypnotized (Instrumental)",
+      "artist": "Company Money",
+      "mood": "news"
+    },
+    "media_id": "17918920776595655",
+    "permalink": "https://www.instagram.com/reel/DhRWk9dKTiA/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-003455/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261223-003455/02.jpg"
+    ],
+    "posted_at": 1797986134.4725661
   }
 ]

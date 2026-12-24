@@ -10363,5 +10363,38 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-033444/02.jpg"
     ],
     "posted_at": 1798083362.3982692
+  },
+  {
+    "post_id": "20261224-063302",
+    "kind": "reel",
+    "title": "11,000 Indians on Canada deportation list amid stricter immigration rules",
+    "keywords": [
+      "000",
+      "11",
+      "canada",
+      "crackdown",
+      "deportation",
+      "immigration",
+      "indian"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-24 12:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "3761033160856509",
+      "title": "Bass Drop (Instrumental)",
+      "artist": "half.cool",
+      "mood": "news"
+    },
+    "media_id": "18356794213282163",
+    "permalink": "https://www.instagram.com/reel/DhUkW9Ih2Tw/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-063302/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-063302/02.jpg"
+    ],
+    "posted_at": 1798094019.1956372
   }
 ]

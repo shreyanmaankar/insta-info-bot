@@ -10841,5 +10841,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-153628/06.jpg"
     ],
     "posted_at": 1798126679.0004292
+  },
+  {
+    "post_id": "20261224-181941",
+    "kind": "reel",
+    "title": "Ukraine and Russia Exchange Accusations Amid Holiday Ceasefire",
+    "keywords": [
+      "allie",
+      "call",
+      "extension",
+      "holding",
+      "largely",
+      "putin",
+      "russia",
+      "truce",
+      "ukraine",
+      "violation",
+      "zelensky",
+      "zelenskyy"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1578100402861586",
+      "title": "Chill And Relax Too",
+      "artist": "bbox",
+      "mood": "dramatic"
+    },
+    "media_id": "18150143083611173",
+    "permalink": "https://www.instagram.com/reel/DhV1OWPhGey/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-181941/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-181941/02.jpg"
+    ],
+    "posted_at": 1798136428.628017
   }
 ]

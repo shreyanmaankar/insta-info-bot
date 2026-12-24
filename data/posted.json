@@ -10485,5 +10485,39 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-080414/02.jpg"
     ],
     "posted_at": 1798099500.4625187
+  },
+  {
+    "post_id": "20261224-093404",
+    "kind": "reel",
+    "title": "Nvidia AI Chips Found inside Iranian Drones Used Against US Forces",
+    "keywords": [
+      "attack",
+      "chip",
+      "drone",
+      "force",
+      "found",
+      "iranian",
+      "nvidia",
+      "used"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-24 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1480430860008166",
+      "title": "Dancing In The Sun (feat. Danelle Sandoval)",
+      "artist": "Giulio Cercato",
+      "mood": "tech"
+    },
+    "media_id": "18022744178747703",
+    "permalink": "https://www.instagram.com/reel/DhU5EdCu_Xb/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-093404/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-093404/02.jpg"
+    ],
+    "posted_at": 1798104891.0042202
   }
 ]

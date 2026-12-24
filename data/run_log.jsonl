@@ -831,3 +831,4 @@
 {"at": "2026-12-24T13:16:16+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-24T13:35:00+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Russia and Ukraine Begin Temporary Christmas Ceasefire After Heavy Strikes", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhUuy7Su7QN/"}
 {"at": "2026-12-24T14:52:35+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
+{"at": "2026-12-24T15:04:51+05:30", "action": "slot", "type": "deep_dive", "slot": "2026-12-24 15:00", "title": "Nvidia AI Chips Found inside Iranian Drones Used Against US Forces", "images": 5, "dry_run": false, "result": "https://www.instagram.com/reel/DhU5EdCu_Xb/"}

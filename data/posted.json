@@ -10519,5 +10519,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-093404/02.jpg"
     ],
     "posted_at": 1798104891.0042202
+  },
+  {
+    "post_id": "20261224-102159",
+    "kind": "reel",
+    "title": "Oracle Faces Reports of 40,000 Job Cuts Amid AI Shift",
+    "keywords": [
+      "000",
+      "000-plu",
+      "100",
+      "100-hour",
+      "40",
+      "41",
+      "95",
+      "ago",
+      "below",
+      "bet",
+      "billion",
+      "cloud",
+      "co-ceo",
+      "complaint",
+      "cuts",
+      "cutting",
+      "departure",
+      "division",
+      "face",
+      "job",
+      "jobs",
+      "layoff",
+      "oracle",
+      "pay",
+      "senior"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "540038253374475",
+      "title": "Laconia",
+      "artist": "Adam Griffith",
+      "mood": "tech"
+    },
+    "media_id": "18182404918447198",
+    "permalink": "https://www.instagram.com/reel/DhU-jfqpFcO/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-102159/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-102159/02.jpg"
+    ],
+    "posted_at": 1798107764.302799
   }
 ]

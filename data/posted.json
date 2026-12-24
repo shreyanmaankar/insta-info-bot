@@ -10885,5 +10885,45 @@
     "kind": "skip",
     "posted_at": 1798137108.3076496,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261224-213221",
+    "kind": "reel",
+    "title": "Take-Two Shuts Down Unofficial GTA 6 PC Port Called VODKA",
+    "keywords": [
+      "0.9.2",
+      "6",
+      "gets",
+      "gta",
+      "launcher",
+      "layer",
+      "mod",
+      "port",
+      "profile",
+      "shut",
+      "take-two",
+      "takedown",
+      "unofficial",
+      "vodka"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-25 03:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1018682932882496",
+      "title": "Made It Out (Instrumental)",
+      "artist": "Robin-Huws",
+      "mood": "tech"
+    },
+    "media_id": "18183581680448885",
+    "permalink": "https://www.instagram.com/reel/DhWLRdCuk1Q/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-213221/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-213221/02.jpg"
+    ],
+    "posted_at": 1798147989.302017
   }
 ]

@@ -10396,5 +10396,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-063302/02.jpg"
     ],
     "posted_at": 1798094019.1956372
+  },
+  {
+    "post_id": "20261224-073225",
+    "kind": "reel",
+    "title": "US and China Extend Trade Truce for Six Months",
+    "keywords": [
+      "331-0",
+      "6",
+      "best",
+      "bill",
+      "buy",
+      "can't",
+      "china",
+      "chip",
+      "christma",
+      "extension",
+      "hynix",
+      "korean",
+      "kospi",
+      "lend",
+      "lift",
+      "rally",
+      "rise",
+      "see",
+      "sentiment",
+      "share",
+      "sink",
+      "south",
+      "stock",
+      "strength",
+      "tech"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1214608611732450",
+      "title": "Little Things",
+      "artist": "Giulio Cercato",
+      "mood": "tech"
+    },
+    "media_id": "18002600871110447",
+    "permalink": "https://www.instagram.com/reel/DhUrJoHhblb/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-073225/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-073225/02.jpg"
+    ],
+    "posted_at": 1798097589.6355972
   }
 ]

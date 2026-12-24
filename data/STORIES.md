@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 24 Dec 08:18 | **WORLD** | Severe Winter Storm Disrupts Holiday Travel Across the United States |
 | 24 Dec 06:18 | **MONEY** | US and China Extend Trade Truce by Six Months |
 | 24 Dec 03:18 | **TECH** | Anthropic's AI Agents Outnumber Humans and Create Own Rules |
 | 23 Dec 09:03 | **EXPLAINED** | Russia and Ukraine Step Up Attacks Ahead of Christmas Ceasefire |

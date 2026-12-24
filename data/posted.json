@@ -10277,5 +10277,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-004724/02.jpg"
     ],
     "posted_at": 1798073295.4821813
+  },
+  {
+    "post_id": "20261224-024644",
+    "kind": "reel",
+    "title": "Severe Winter Storm Disrupts Holiday Travel Across the United States",
+    "keywords": [
+      "across",
+      "busiest",
+      "christma",
+      "delaying",
+      "disrupt",
+      "flight",
+      "holiday",
+      "season",
+      "severe",
+      "sweep",
+      "thousand",
+      "travel",
+      "weather"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "9513789255356881",
+      "title": "Power On (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "dramatic"
+    },
+    "media_id": "17876878917645183",
+    "permalink": "https://www.instagram.com/reel/DhUKix0OypI/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-024644/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-024644/02.jpg"
+    ],
+    "posted_at": 1798080488.1396394
   }
 ]

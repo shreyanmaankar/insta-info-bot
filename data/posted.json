@@ -10570,5 +10570,51 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-102159/02.jpg"
     ],
     "posted_at": 1798107764.302799
+  },
+  {
+    "post_id": "20261224-103223",
+    "kind": "reel",
+    "title": "Nothing Phone 4c to Launch in India on Dec 28",
+    "keywords": [
+      "25k",
+      "28",
+      "ahead",
+      "buyer",
+      "cheapest",
+      "confirmed",
+      "date",
+      "dec",
+      "december",
+      "gsmarena.com",
+      "imminent",
+      "india",
+      "launch",
+      "leak",
+      "nothing",
+      "phone",
+      "point",
+      "spec",
+      "unveiling",
+      "yet"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1401100135204336",
+      "title": "The Way",
+      "artist": "LAVLO",
+      "mood": "tech"
+    },
+    "media_id": "18103899377440666",
+    "permalink": "https://www.instagram.com/reel/DhU_0shg6yq/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-103223/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-103223/02.jpg"
+    ],
+    "posted_at": 1798108418.0640826
   }
 ]

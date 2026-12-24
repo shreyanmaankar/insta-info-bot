@@ -10447,5 +10447,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-073225/02.jpg"
     ],
     "posted_at": 1798097589.6355972
+  },
+  {
+    "post_id": "20261224-080414",
+    "kind": "reel",
+    "title": "Russia and Ukraine Begin Temporary Christmas Ceasefire After Heavy Strikes",
+    "keywords": [
+      "begin",
+      "between",
+      "bombardment",
+      "ceasefire",
+      "christma",
+      "deadly",
+      "force",
+      "heavy",
+      "russia",
+      "strike",
+      "two-day",
+      "ukraine"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1648815539871528",
+      "title": "Fashion Icon (feat. Autumn Paige) (Instrumental)",
+      "artist": "ill Think in ink",
+      "mood": "dramatic"
+    },
+    "media_id": "18134220895851189",
+    "permalink": "https://www.instagram.com/reel/DhUuy7Su7QN/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-080414/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-080414/02.jpg"
+    ],
+    "posted_at": 1798099500.4625187
   }
 ]

@@ -10962,5 +10962,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-003224/02.jpg"
     ],
     "posted_at": 1798158812.2155957
+  },
+  {
+    "post_id": "20261225-033157",
+    "kind": "reel",
+    "title": "SpaceX Sued Over Employee's Long Hours and Denied Medical Leave",
+    "keywords": [
+      "80",
+      "denied",
+      "dies",
+      "employee",
+      "hour",
+      "kill",
+      "leave",
+      "made",
+      "medical",
+      "self",
+      "spacex",
+      "techie",
+      "work"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-25 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1007985500675299",
+      "title": "Mira",
+      "artist": "Flow Loris",
+      "mood": "tech"
+    },
+    "media_id": "18398781826227894",
+    "permalink": "https://www.instagram.com/reel/DhW0blRg7l7/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-033157/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-033157/02.jpg"
+    ],
+    "posted_at": 1798169564.8678505
   }
 ]

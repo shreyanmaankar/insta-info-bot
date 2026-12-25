@@ -11073,5 +11073,51 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-040250/02.jpg"
     ],
     "posted_at": 1798171417.8046215
+  },
+  {
+    "post_id": "20261225-063200",
+    "kind": "reel",
+    "title": "Federal judge blocks New York law protecting delivery app workers",
+    "keywords": [
+      "amazon",
+      "block",
+      "blocked",
+      "courier",
+      "delivery",
+      "federal",
+      "judge",
+      "law",
+      "made",
+      "mamdani",
+      "mamdani-backed",
+      "mayor",
+      "nyc",
+      "overhaul",
+      "passe",
+      "plan",
+      "temporarily",
+      "uber",
+      "york",
+      "zohran"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-25 12:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1688814251982399",
+      "title": "Jamu Jamu (Instrumental)",
+      "artist": "VOLO",
+      "mood": "news"
+    },
+    "media_id": "17923498803551272",
+    "permalink": "https://www.instagram.com/reel/DhXJB_ryQoD/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-063200/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-063200/02.jpg"
+    ],
+    "posted_at": 1798180360.6706288
   }
 ]

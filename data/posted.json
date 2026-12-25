@@ -11119,5 +11119,38 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-063200/02.jpg"
     ],
     "posted_at": 1798180360.6706288
+  },
+  {
+    "post_id": "20261225-071658",
+    "kind": "reel",
+    "title": "Heavy Snowfall Disrupts Flights and Transport in Kashmir",
+    "keywords": [
+      "airport",
+      "cancelled",
+      "due",
+      "flight",
+      "heavy",
+      "snowfall",
+      "srinagar"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2009242373807814",
+      "title": "Guided Meditation (Instrumental)",
+      "artist": "Ella Joy Meir",
+      "mood": "calm"
+    },
+    "media_id": "17885699079543670",
+    "permalink": "https://www.instagram.com/reel/DhXOLWRuIY4/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-071658/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-071658/02.jpg"
+    ],
+    "posted_at": 1798183065.3085835
   }
 ]

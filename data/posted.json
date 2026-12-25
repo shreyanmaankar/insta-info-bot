@@ -10925,5 +10925,42 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261224-213221/02.jpg"
     ],
     "posted_at": 1798147989.302017
+  },
+  {
+    "post_id": "20261225-003224",
+    "kind": "reel",
+    "title": "Trump Will Sign New AI Chip Export Controls Bill Despite Trade Concerns",
+    "keywords": [
+      "bill",
+      "china",
+      "chip",
+      "despite",
+      "fallout",
+      "lots",
+      "problem",
+      "sign",
+      "trade",
+      "trump",
+      "warning"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-25 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "25873624668895779",
+      "title": "Coming Back (Instrumental)",
+      "artist": "Flow Loris",
+      "mood": "tech"
+    },
+    "media_id": "18349447330272323",
+    "permalink": "https://www.instagram.com/reel/DhWf7VABRFj/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-003224/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-003224/02.jpg"
+    ],
+    "posted_at": 1798158812.2155957
   }
 ]

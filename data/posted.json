@@ -11039,5 +11039,39 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-034711/02.jpg"
     ],
     "posted_at": 1798170474.2018452
+  },
+  {
+    "post_id": "20261225-040250",
+    "kind": "reel",
+    "title": "US President Orders Review of Job Offshoring and GCCs",
+    "keywords": [
+      "american",
+      "gccs",
+      "jobs",
+      "offshoring",
+      "order",
+      "review",
+      "through",
+      "trump"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "475843121796073",
+      "title": "Sirius",
+      "artist": "Flow Loris",
+      "mood": "tech"
+    },
+    "media_id": "18377562106243519",
+    "permalink": "https://www.instagram.com/reel/DhW39dNBxUd/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-040250/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-040250/02.jpg"
+    ],
+    "posted_at": 1798171417.8046215
   }
 ]

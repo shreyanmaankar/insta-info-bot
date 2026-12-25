@@ -11424,5 +11424,11 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-175019/02.jpg"
     ],
     "posted_at": 1798221068.4710748
+  },
+  {
+    "slot_key": "2026-12-26 00:00",
+    "kind": "skip",
+    "posted_at": 1798223506.9643526,
+    "reason": "breaking post went out in the last 60 min"
   }
 ]

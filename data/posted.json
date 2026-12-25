@@ -11284,5 +11284,105 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-134858/02.jpg"
     ],
     "posted_at": 1798206582.886664
+  },
+  {
+    "post_id": "20261225-153659",
+    "kind": "carousel",
+    "title": "24-hour roundup",
+    "keywords": [],
+    "is_breaking": false,
+    "post_type": "roundup",
+    "images": 6,
+    "dry_run": false,
+    "slot_key": "2026-12-25 21:00",
+    "story_keywords": [
+      [
+        "banned",
+        "bans",
+        "glasse",
+        "meta",
+        "netherland",
+        "sale",
+        "smart"
+      ],
+      [
+        "accusation",
+        "alert",
+        "begin",
+        "blitz",
+        "call",
+        "ceasefire",
+        "christma",
+        "combat",
+        "constant",
+        "extend",
+        "front",
+        "hold",
+        "insist",
+        "kremlin",
+        "launche",
+        "line",
+        "near",
+        "resist",
+        "russia",
+        "swap",
+        "truce",
+        "ukraine",
+        "uneasy",
+        "we're",
+        "winning"
+      ],
+      [
+        "around",
+        "call",
+        "christma",
+        "global",
+        "issue",
+        "leo",
+        "mass",
+        "peace",
+        "pope",
+        "wake-up",
+        "wars",
+        "world",
+        "xiv"
+      ],
+      [
+        "28",
+        "bangladeshi",
+        "december",
+        "hasina",
+        "ousted",
+        "party",
+        "return"
+      ],
+      [
+        "armed",
+        "cruise",
+        "downed",
+        "finland",
+        "likely",
+        "missile",
+        "object",
+        "president",
+        "russian",
+        "shot",
+        "spillover",
+        "ukraine",
+        "war"
+      ]
+    ],
+    "audio": null,
+    "media_id": "18136015069698879",
+    "permalink": "https://www.instagram.com/p/DhYHdSnHgJZ/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-153659/01.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-153659/02.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-153659/03.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-153659/04.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-153659/05.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-153659/06.jpg"
+    ],
+    "posted_at": 1798213103.7600138
   }
 ]

@@ -11430,5 +11430,53 @@
     "kind": "skip",
     "posted_at": 1798223506.9643526,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261225-195413",
+    "kind": "reel",
+    "title": "Pakistan Revokes Al Jazeera Office Permits Amid Security Tensions",
+    "keywords": [
+      "attack",
+      "balochistan",
+      "bureau",
+      "close",
+      "condemn",
+      "coverage",
+      "govt",
+      "islamabad",
+      "jazeera",
+      "mine",
+      "move",
+      "non-compliance",
+      "office",
+      "operating",
+      "pakistan",
+      "permission",
+      "permit",
+      "regulatory",
+      "revoke",
+      "shut",
+      "strongly",
+      "withdraw"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "275476500527361",
+      "title": "Evidence",
+      "artist": "Dhruv Goel",
+      "mood": "suspense"
+    },
+    "media_id": "18185075806469065",
+    "permalink": "https://www.instagram.com/reel/DhYk9f9B48k/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-195413/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-195413/02.jpg"
+    ],
+    "posted_at": 1798228556.0787587
   }
 ]

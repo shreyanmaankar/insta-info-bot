@@ -11201,5 +11201,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-093533/02.jpg"
     ],
     "posted_at": 1798191379.3804805
+  },
+  {
+    "post_id": "20261225-120754",
+    "kind": "reel",
+    "title": "Finland Shoots Down Suspected Russian Cruise Missile In Its Airspace",
+    "keywords": [
+      "cruise",
+      "downed",
+      "finland",
+      "highly",
+      "likely",
+      "missile",
+      "object",
+      "president",
+      "russian",
+      "shot",
+      "spillover",
+      "ukraine",
+      "war"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "263212660001549",
+      "title": "It's All Good (Instrumental)",
+      "artist": "Global Genius",
+      "mood": "suspense"
+    },
+    "media_id": "17923351035498821",
+    "permalink": "https://www.instagram.com/reel/DhXveE1haj-/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-120754/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-120754/02.jpg"
+    ],
+    "posted_at": 1798200521.0208836
   }
 ]

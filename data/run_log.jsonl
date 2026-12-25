@@ -882,3 +882,4 @@
 {"at": "2026-12-25T17:38:41+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Finland Shoots Down Suspected Russian Cruise Missile In Its Airspace", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhXveE1haj-/"}
 {"at": "2026-12-25T18:01:38+05:30", "action": "skip_slot", "slot": "2026-12-25 18:00", "reason": "breaking post went out in the last 60 min"}
 {"at": "2026-12-25T18:59:02+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
+{"at": "2026-12-25T19:19:42+05:30", "action": "breaking", "type": "single", "slot": "", "title": "NASA Restores Science Data from Voyager 1 Using 1981 Records", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhX7DDxzM0i/"}

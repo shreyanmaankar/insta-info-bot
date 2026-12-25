@@ -11478,5 +11478,39 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-195413/02.jpg"
     ],
     "posted_at": 1798228556.0787587
+  },
+  {
+    "post_id": "20261225-213208",
+    "kind": "reel",
+    "title": "Heavy Snowfall Cripples Transport and Daily Life in Kashmir",
+    "keywords": [
+      "flight",
+      "heavy",
+      "highway",
+      "hit",
+      "kashmir",
+      "shut",
+      "snowfall",
+      "suspended"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-26 03:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "6649404295148094",
+      "title": "Lofi Sunset",
+      "artist": "Neko Fuzz",
+      "mood": "calm"
+    },
+    "media_id": "18119003621169167",
+    "permalink": "https://www.instagram.com/reel/DhYwHujhP0T/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-213208/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261225-213208/02.jpg"
+    ],
+    "posted_at": 1798234409.5819488
   }
 ]

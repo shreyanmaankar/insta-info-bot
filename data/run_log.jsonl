@@ -868,3 +868,4 @@
 {"at": "2026-12-25T08:46:33+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-25T08:53:27+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-25T09:02:53+05:30", "action": "slot", "type": "deep_dive", "slot": "2026-12-25 09:00", "title": "SpaceX Sued Over Employee's Long Hours and Denied Medical Leave", "images": 5, "dry_run": false, "result": "https://www.instagram.com/reel/DhW0blRg7l7/"}
+{"at": "2026-12-25T09:18:08+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Australian Cricketer Mitchell Marsh Explains Move From IPL to PSL", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhW2K-4BS-A/"}

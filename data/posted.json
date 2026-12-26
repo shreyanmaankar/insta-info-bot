@@ -11884,5 +11884,99 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-130218/02.jpg"
     ],
     "posted_at": 1798290200.9223623
+  },
+  {
+    "post_id": "20261226-153511",
+    "kind": "carousel",
+    "title": "24-hour roundup",
+    "keywords": [],
+    "is_breaking": false,
+    "post_type": "roundup",
+    "images": 6,
+    "dry_run": false,
+    "slot_key": "2026-12-26 21:00",
+    "story_keywords": [
+      [
+        "90",
+        "approval",
+        "curb",
+        "dip",
+        "fy26",
+        "h-1b",
+        "infosy",
+        "jump",
+        "plunge",
+        "registration",
+        "tcs",
+        "visa"
+      ],
+      [
+        "action",
+        "against",
+        "coast",
+        "cuba",
+        "fear",
+        "island",
+        "military",
+        "mount",
+        "northern",
+        "spotted",
+        "strike",
+        "trump",
+        "warship",
+        "weigh"
+      ],
+      [
+        "banned",
+        "bans",
+        "country",
+        "freedom",
+        "jazeera",
+        "move",
+        "network",
+        "operating",
+        "pakistan",
+        "press",
+        "undermine"
+      ],
+      [
+        "5",
+        "500",
+        "allegation",
+        "crore",
+        "financial",
+        "plan",
+        "revival",
+        "spicejet"
+      ],
+      [
+        "bangladesh",
+        "cars",
+        "deadly",
+        "expected",
+        "hasina",
+        "monday",
+        "ousted",
+        "plan",
+        "protest",
+        "return",
+        "sheikh",
+        "thousand",
+        "torched",
+        "vows"
+      ]
+    ],
+    "audio": null,
+    "media_id": "18097889264695409",
+    "permalink": "https://www.instagram.com/p/DhasCxKjY74/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-153511/01.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-153511/02.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-153511/03.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-153511/04.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-153511/05.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-153511/06.jpg"
+    ],
+    "posted_at": 1798299387.6073573
   }
 ]

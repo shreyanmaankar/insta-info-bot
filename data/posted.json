@@ -11593,5 +11593,46 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-024651/02.jpg"
     ],
     "posted_at": 1798253254.9802036
+  },
+  {
+    "post_id": "20261226-032527",
+    "kind": "reel",
+    "title": "Christmas 2026 Public Holiday Guide: What Stays Open and Closed",
+    "keywords": [
+      "2026",
+      "23",
+      "24",
+      "25",
+      "3",
+      "bank",
+      "christma",
+      "december",
+      "hdfc",
+      "holiday",
+      "icici",
+      "open",
+      "public",
+      "sbi",
+      "school"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1540755600953104",
+      "title": "Stardust (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "calm"
+    },
+    "media_id": "18368480011221324",
+    "permalink": "https://www.instagram.com/reel/DhZYehIOaG-/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-032527/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-032527/02.jpg"
+    ],
+    "posted_at": 1798255576.375872
   }
 ]

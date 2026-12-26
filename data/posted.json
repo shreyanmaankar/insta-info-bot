@@ -11634,5 +11634,46 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-032527/02.jpg"
     ],
     "posted_at": 1798255576.375872
+  },
+  {
+    "post_id": "20261226-033230",
+    "kind": "reel",
+    "title": "Russian Missile Attack Hits Kyiv After Christmas Truce Expires",
+    "keywords": [
+      "attack",
+      "ceasefire",
+      "christma",
+      "ends",
+      "expire",
+      "fresh",
+      "hits",
+      "kyiv",
+      "launche",
+      "mayor",
+      "missile",
+      "russia",
+      "russian",
+      "target",
+      "truce"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-26 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1648815539871528",
+      "title": "Fashion Icon (feat. Autumn Paige) (Instrumental)",
+      "artist": "ill Think in ink",
+      "mood": "dramatic"
+    },
+    "media_id": "18070276421547233",
+    "permalink": "https://www.instagram.com/reel/DhZZTdxixAv/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-033230/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-033230/02.jpg"
+    ],
+    "posted_at": 1798256009.6941268
   }
 ]

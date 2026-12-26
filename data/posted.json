@@ -11675,5 +11675,39 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-033230/02.jpg"
     ],
     "posted_at": 1798256009.6941268
+  },
+  {
+    "post_id": "20261226-063440",
+    "kind": "reel",
+    "title": "Kataeb Hezbollah Claims Drone Attack on US Base in Kuwait",
+    "keywords": [
+      "attack",
+      "claim",
+      "group",
+      "hezbollah",
+      "iran-backed",
+      "iraq",
+      "kataeb",
+      "kuwait"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-26 12:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "28698629429734011",
+      "title": "Wrong",
+      "artist": "Tony Dark Eyes",
+      "mood": "dramatic"
+    },
+    "media_id": "17919323262573370",
+    "permalink": "https://www.instagram.com/reel/DhZuInOs4bX/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-063440/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-063440/02.jpg"
+    ],
+    "posted_at": 1798266931.7359219
   }
 ]

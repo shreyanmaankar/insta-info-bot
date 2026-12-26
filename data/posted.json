@@ -11557,5 +11557,41 @@
     "kind": "skip",
     "posted_at": 1798245100.883638,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261226-024651",
+    "kind": "reel",
+    "title": "Confusion over Christmas celebrations in the Maldives leads to U.S. warning",
+    "keywords": [
+      "american",
+      "ban",
+      "blast",
+      "christma",
+      "deserve",
+      "maldive",
+      "restriction",
+      "slam",
+      "tourist",
+      "warn"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "24929069333355463",
+      "title": "Jungle Hangout (Instrumental)",
+      "artist": "Daria Novo",
+      "mood": "news"
+    },
+    "media_id": "18105017336423710",
+    "permalink": "https://www.instagram.com/reel/DhZUDsHtm1Y/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-024651/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-024651/02.jpg"
+    ],
+    "posted_at": 1798253254.9802036
   }
 ]

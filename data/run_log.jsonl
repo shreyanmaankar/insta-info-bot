@@ -922,3 +922,4 @@
 {"at": "2026-12-26T15:03:32+05:30", "action": "slot", "type": "deep_dive", "slot": "2026-12-26 15:00", "title": "Astronauts Conduct Spacewalks to Fix ISS Cooling Pump", "images": 5, "dry_run": false, "result": "https://www.instagram.com/reel/DhaCiRoB3Ou/"}
 {"at": "2026-12-26T15:16:39+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-26T15:34:54+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Boko Haram Attack Kills 56 Chadian Soldiers Near Niger Border", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhaGGomSxlI/"}
+{"at": "2026-12-26T18:07:46+05:30", "action": "slot", "type": "single", "slot": "2026-12-26 18:00", "title": "Delhi Records Very Poor Air Quality and Fog on Christmas Morning", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhaXmrTsnS6/"}

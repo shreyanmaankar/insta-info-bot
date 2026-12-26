@@ -11783,5 +11783,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-100409/02.jpg"
     ],
     "posted_at": 1798279494.2121985
+  },
+  {
+    "post_id": "20261226-123704",
+    "kind": "reel",
+    "title": "Delhi Records Very Poor Air Quality and Fog on Christmas Morning",
+    "keywords": [
+      "6.7",
+      "70",
+      "above",
+      "air",
+      "airport",
+      "cancelled",
+      "christma",
+      "climb",
+      "degree",
+      "delayed",
+      "delhi",
+      "dense",
+      "disrupt",
+      "domestic",
+      "flight",
+      "fog",
+      "foggy",
+      "likely",
+      "minimum",
+      "morning",
+      "normal",
+      "poor",
+      "quality",
+      "rain",
+      "score"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-26 18:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "617195401283615",
+      "title": "Catch The Spirit (Instrumental)",
+      "artist": "Global Genius",
+      "mood": "news"
+    },
+    "media_id": "18027716648724107",
+    "permalink": "https://www.instagram.com/reel/DhaXmrTsnS6/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-123704/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-123704/02.jpg"
+    ],
+    "posted_at": 1798288666.6607184
   }
 ]

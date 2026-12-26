@@ -11743,5 +11743,45 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-093257/02.jpg"
     ],
     "posted_at": 1798277612.2400374
+  },
+  {
+    "post_id": "20261226-100409",
+    "kind": "reel",
+    "title": "Boko Haram Attack Kills 56 Chadian Soldiers Near Niger Border",
+    "keywords": [
+      "56",
+      "army",
+      "attack",
+      "boko",
+      "border",
+      "chad",
+      "chadian",
+      "haram",
+      "kill",
+      "killed",
+      "near",
+      "niger",
+      "soldier",
+      "statement"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2544453249151865",
+      "title": "Always Stay With You",
+      "artist": "Michael James Greco",
+      "mood": "dramatic"
+    },
+    "media_id": "18120560396139966",
+    "permalink": "https://www.instagram.com/reel/DhaGGomSxlI/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-100409/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-100409/02.jpg"
+    ],
+    "posted_at": 1798279494.2121985
   }
 ]

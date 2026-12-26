@@ -11978,5 +11978,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-153511/06.jpg"
     ],
     "posted_at": 1798299387.6073573
+  },
+  {
+    "post_id": "20261226-174643",
+    "kind": "reel",
+    "title": "Indian Banks Hit by Cyberattacks: How Safe Is Your Money?",
+    "keywords": [
+      "6",
+      "account",
+      "attack",
+      "bank",
+      "banking",
+      "boi",
+      "breache",
+      "csb",
+      "cyber",
+      "cyberattack",
+      "fresh",
+      "hacker",
+      "happened",
+      "hit",
+      "india",
+      "indian",
+      "keep",
+      "money",
+      "mount",
+      "other",
+      "protect",
+      "safe",
+      "sbi",
+      "security",
+      "targeting"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1018682932882496",
+      "title": "Made It Out (Instrumental)",
+      "artist": "Robin-Huws",
+      "mood": "tech"
+    },
+    "media_id": "18147095512625435",
+    "permalink": "https://www.instagram.com/reel/Dha7CzQhcmW/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-174643/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-174643/02.jpg"
+    ],
+    "posted_at": 1798307248.4535122
   }
 ]

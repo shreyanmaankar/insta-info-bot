@@ -12079,5 +12079,42 @@
     "kind": "skip",
     "posted_at": 1798309908.605434,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261226-213201",
+    "kind": "reel",
+    "title": "US Approves Strict New Chip Export Controls as China Warns of Countermeasures",
+    "keywords": [
+      "access",
+      "bill",
+      "block",
+      "china",
+      "chip",
+      "countermeasure",
+      "export",
+      "he'll",
+      "sign",
+      "trump",
+      "warn"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-27 03:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "968911718634388",
+      "title": "We Are Free (Instrumental)",
+      "artist": "Tony Dark Eyes",
+      "mood": "tech"
+    },
+    "media_id": "18008008491032715",
+    "permalink": "https://www.instagram.com/reel/DhbU5gkOSX-/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-213201/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-213201/02.jpg"
+    ],
+    "posted_at": 1798320807.3153713
   }
 ]

@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 27 Dec 09:03 | **EXPLAINED** | Coinbase Hit by Hack Involving Corporate Cash and Platform Bug |
 | 26 Dec 08:17 | **WORLD** | Confusion over Christmas celebrations in the Maldives leads to U.S. warning |
 | 26 Dec 05:48 | **WORLD** | NZ aims historic Test win at MCG vs Australia |
 | 26 Dec 01:26 | **WORLD** | Pakistan Revokes Al Jazeera Office Permits Amid Security Tensions |

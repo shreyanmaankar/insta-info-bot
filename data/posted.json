@@ -12151,5 +12151,41 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261227-003224/02.jpg"
     ],
     "posted_at": 1798331577.670663
+  },
+  {
+    "post_id": "20261227-033240",
+    "kind": "reel",
+    "title": "Coinbase Hit by Hack Involving Corporate Cash and Platform Bug",
+    "keywords": [
+      "86",
+      "attacker",
+      "coinbase",
+      "corporate",
+      "flag",
+      "fund",
+      "hacked",
+      "million",
+      "steal",
+      "withdrawal"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-27 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1579921342191993",
+      "title": "Motive (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "tech"
+    },
+    "media_id": "18116189744287446",
+    "permalink": "https://www.instagram.com/reel/Dhb-GIxh9x8/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261227-033240/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261227-033240/02.jpg"
+    ],
+    "posted_at": 1798342405.9976144
   }
 ]

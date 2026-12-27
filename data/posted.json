@@ -12236,5 +12236,48 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261227-063202/02.jpg"
     ],
     "posted_at": 1798353166.7913835
+  },
+  {
+    "post_id": "20261227-095019",
+    "kind": "reel",
+    "title": "Violent anti-government protests erupt in Israel following coalition change",
+    "keywords": [
+      "against",
+      "anti-government",
+      "clashe",
+      "eisenkot",
+      "erupt",
+      "fight",
+      "govt",
+      "incitement",
+      "israel",
+      "leader",
+      "netanyahu",
+      "protest",
+      "street",
+      "take",
+      "turn",
+      "violent",
+      "warn"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-27 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "819171369772250",
+      "title": "Chaos",
+      "artist": "Sam Marshall",
+      "mood": "dramatic"
+    },
+    "media_id": "17886775599631673",
+    "permalink": "https://www.instagram.com/reel/DhcpUqCCnAq/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261227-095019/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261227-095019/02.jpg"
+    ],
+    "posted_at": 1798365068.7936456
   }
 ]

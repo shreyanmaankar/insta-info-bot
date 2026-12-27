@@ -12116,5 +12116,40 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261226-213201/02.jpg"
     ],
     "posted_at": 1798320807.3153713
+  },
+  {
+    "post_id": "20261227-003224",
+    "kind": "reel",
+    "title": "Israeli Attacks in Gaza Kill 11 Palestinians Including a Child",
+    "keywords": [
+      "11",
+      "attack",
+      "child",
+      "gaza",
+      "including",
+      "israeli",
+      "kill",
+      "least",
+      "palestinian"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-27 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2569981020089689",
+      "title": "Momentum Rising",
+      "artist": "Auralux",
+      "mood": "dramatic"
+    },
+    "media_id": "18115014436915209",
+    "permalink": "https://www.instagram.com/reel/Dhbpd5ihMkF/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261227-003224/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261227-003224/02.jpg"
+    ],
+    "posted_at": 1798331577.670663
   }
 ]

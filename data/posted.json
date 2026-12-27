@@ -12187,5 +12187,54 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261227-033240/02.jpg"
     ],
     "posted_at": 1798342405.9976144
+  },
+  {
+    "post_id": "20261227-063202",
+    "kind": "reel",
+    "title": "Hezbollah's chief of staff killed in Israeli strike near Beirut",
+    "keywords": [
+      "air",
+      "beirut",
+      "chief",
+      "commander",
+      "fragile",
+      "group",
+      "hezbollah",
+      "iran",
+      "israel",
+      "israeli",
+      "kill",
+      "killed",
+      "lebanon",
+      "militant",
+      "military",
+      "near",
+      "staff",
+      "strike",
+      "targeted",
+      "targeting",
+      "threaten",
+      "truce",
+      "war"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-27 12:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1578100402861586",
+      "title": "Chill And Relax Too",
+      "artist": "bbox",
+      "mood": "dramatic"
+    },
+    "media_id": "18084591257472417",
+    "permalink": "https://www.instagram.com/reel/DhcSn84zRod/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261227-063202/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261227-063202/02.jpg"
+    ],
+    "posted_at": 1798353166.7913835
   }
 ]

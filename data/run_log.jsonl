@@ -984,3 +984,4 @@
 {"at": "2026-12-27T20:16:48+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-27T20:48:52+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Indian Teenagers Make History on Global Sports Stage in 2026", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhdO0J0pBqZ/"}
 {"at": "2026-12-27T21:00:05+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
+{"at": "2026-12-27T21:12:33+05:30", "action": "slot", "type": "roundup", "slot": "2026-12-27 21:00", "title": "24-hour roundup", "images": 6, "dry_run": false, "result": "https://www.instagram.com/p/DhdRhzUpTpD/"}

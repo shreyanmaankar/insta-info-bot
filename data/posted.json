@@ -12868,5 +12868,42 @@
     "kind": "skip",
     "posted_at": 1798461104.7497663,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261228-151957",
+    "kind": "reel",
+    "title": "U.S. Strikes Cuba and Diplomatic Ties are Severed",
+    "keywords": [
+      "celebrate",
+      "cuba",
+      "cuban",
+      "diplomatic",
+      "foreign",
+      "miami",
+      "minister",
+      "relation",
+      "severed",
+      "strike",
+      "u.s"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "983561466214319",
+      "title": "Bloom Again (Instrumental)",
+      "artist": "Alex G",
+      "mood": "dramatic"
+    },
+    "media_id": "18007242030102204",
+    "permalink": "https://www.instagram.com/reel/Dhfz1-xSxpb/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-151957/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-151957/02.jpg"
+    ],
+    "posted_at": 1798471243.7454467
   }
 ]

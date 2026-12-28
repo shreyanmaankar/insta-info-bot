@@ -12781,5 +12781,45 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-093443/02.jpg"
     ],
     "posted_at": 1798450529.815588
+  },
+  {
+    "post_id": "20261228-102508",
+    "kind": "reel",
+    "title": "Taiwan Rejects Remarks by Donald Trump Describing It as Part of China",
+    "keywords": [
+      "attack",
+      "call",
+      "china",
+      "curb",
+      "erroneou",
+      "part",
+      "policy",
+      "question",
+      "reject",
+      "remark",
+      "semiconductor",
+      "spark",
+      "taiwan",
+      "trump"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2243880519448914",
+      "title": "Monaco (Instrumental)",
+      "artist": "Tony Dark Eyes",
+      "mood": "tech"
+    },
+    "media_id": "18119862317135338",
+    "permalink": "https://www.instagram.com/reel/DhfSGM8RuV_/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-102508/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-102508/02.jpg"
+    ],
+    "posted_at": 1798453550.661085
   }
 ]

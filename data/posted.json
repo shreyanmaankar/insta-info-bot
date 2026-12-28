@@ -12730,5 +12730,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-074714/02.jpg"
     ],
     "posted_at": 1798444083.8267589
+  },
+  {
+    "post_id": "20261228-093443",
+    "kind": "reel",
+    "title": "US launches precision air strikes against military facilities in Cuba",
+    "keywords": [
+      "action",
+      "against",
+      "announce",
+      "attack",
+      "chance",
+      "completely",
+      "cuba",
+      "democrat",
+      "donald",
+      "facilitie",
+      "firepower",
+      "free",
+      "havana",
+      "hit",
+      "match",
+      "military",
+      "nation",
+      "ordered",
+      "republican",
+      "secretly",
+      "sovereign",
+      "stockpiling",
+      "strike",
+      "successful",
+      "target"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-28 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "4319336215018695",
+      "title": "This What We Doin (Instrumental)",
+      "artist": "Sbvce",
+      "mood": "dramatic"
+    },
+    "media_id": "18208868641381726",
+    "permalink": "https://www.instagram.com/reel/DhfMVD0BHR4/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-093443/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-093443/02.jpg"
+    ],
+    "posted_at": 1798450529.815588
   }
 ]

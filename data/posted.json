@@ -12558,5 +12558,39 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261227-213220/02.jpg"
     ],
     "posted_at": 1798407184.7800114
+  },
+  {
+    "post_id": "20261228-003213",
+    "kind": "reel",
+    "title": "Trump Says He Will Not Sign Export Controls Modernization Act",
+    "keywords": [
+      "2026",
+      "act",
+      "control",
+      "export",
+      "going",
+      "modernization",
+      "sign",
+      "trump"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-28 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1379743266787702",
+      "title": "Imagination",
+      "artist": "Giulio Cercato",
+      "mood": "tech"
+    },
+    "media_id": "18115477288932475",
+    "permalink": "https://www.instagram.com/reel/DheOPjsOGZB/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-003213/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-003213/02.jpg"
+    ],
+    "posted_at": 1798417977.6034548
   }
 ]

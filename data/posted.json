@@ -12642,5 +12642,41 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-033218/02.jpg"
     ],
     "posted_at": 1798428788.529986
+  },
+  {
+    "post_id": "20261228-055832",
+    "kind": "reel",
+    "title": "Singapore Charges Megaspeed Over Illegal Nvidia Chip Transfers",
+    "keywords": [
+      "become",
+      "charge",
+      "chip",
+      "country",
+      "illegally",
+      "megaspeed",
+      "nvidia",
+      "scandal",
+      "singapore",
+      "transferring"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1470189830486351",
+      "title": "In The Train (Instrumental)",
+      "artist": "Sugartapes",
+      "mood": "tech"
+    },
+    "media_id": "18157876561541266",
+    "permalink": "https://www.instagram.com/reel/DhezlZQBGRM/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-055832/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-055832/02.jpg"
+    ],
+    "posted_at": 1798437550.5986295
   }
 ]

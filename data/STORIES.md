@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 28 Dec 11:29 | **TECH** | Singapore Charges Megaspeed Over Illegal Nvidia Chip Transfers |
 | 28 Dec 09:03 | **EXPLAINED** | Gold or Silver in 2027: What Investors and Wall Street Expect |
 | 27 Dec 23:15 | **TECH** | UK's Biggest Telecom Firm Vodafone Hit by Cyberattack |
 | 27 Dec 20:48 | **WORLD** | Indian Teenagers Make History on Global Sports Stage in 2026 |

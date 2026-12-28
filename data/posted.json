@@ -12684,5 +12684,51 @@
     "kind": "skip",
     "posted_at": 1798439511.29381,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261228-074714",
+    "kind": "reel",
+    "title": "US Launches Military Strike Against Cuba Targeting Drone and Missile Program",
+    "keywords": [
+      "against",
+      "aggression",
+      "announce",
+      "cuba",
+      "cuban",
+      "destroyed",
+      "face",
+      "facility",
+      "hit",
+      "launche",
+      "launched",
+      "loaded",
+      "locked",
+      "military",
+      "president",
+      "strike",
+      "surrender",
+      "target",
+      "trump",
+      "u.s"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1852688158814799",
+      "title": "Hypnotized (Instrumental)",
+      "artist": "Company Money",
+      "mood": "dramatic"
+    },
+    "media_id": "17925050724245648",
+    "permalink": "https://www.instagram.com/reel/DhfAB3Uq0_k/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-074714/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-074714/02.jpg"
+    ],
+    "posted_at": 1798444083.8267589
   }
 ]

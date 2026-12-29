@@ -13161,5 +13161,54 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-003142/02.jpg"
     ],
     "posted_at": 1798504393.2911115
+  },
+  {
+    "post_id": "20261229-033219",
+    "kind": "reel",
+    "title": "US airstrikes on Cuba spark protests and diplomatic break",
+    "keywords": [
+      "airstrike",
+      "attack",
+      "cowardly",
+      "cuba",
+      "cuban",
+      "diplomatic",
+      "genocide",
+      "havana",
+      "launched",
+      "leader",
+      "president",
+      "protest",
+      "react",
+      "sever",
+      "slam",
+      "strike",
+      "surrender",
+      "thousand",
+      "ties",
+      "treacherou",
+      "u.s",
+      "vow",
+      "world"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-29 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "774667642107625",
+      "title": "Battle",
+      "artist": "Sam Marshall",
+      "mood": "dramatic"
+    },
+    "media_id": "18139662421782325",
+    "permalink": "https://www.instagram.com/reel/DhhHpdwxw9c/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-033219/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-033219/02.jpg"
+    ],
+    "posted_at": 1798515228.5629284
   }
 ]

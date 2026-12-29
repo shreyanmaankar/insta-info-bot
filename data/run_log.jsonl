@@ -1043,3 +1043,4 @@
 {"at": "2026-12-29T03:04:00+05:30", "action": "slot", "type": "single", "slot": "2026-12-29 03:00", "title": "Russian President Putin Admits Missile Entered Finnish Airspace", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/Dhgei5lOrr5/"}
 {"at": "2026-12-29T06:03:13+05:30", "action": "slot", "type": "single", "slot": "2026-12-29 06:00", "title": "Hidden code in Claude Desktop app sparks data collection debate", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/Dhgy-jyPBxy/"}
 {"at": "2026-12-29T07:17:54+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
+{"at": "2026-12-29T09:04:03+05:30", "action": "slot", "type": "deep_dive", "slot": "2026-12-29 09:00", "title": "US airstrikes on Cuba spark protests and diplomatic break", "images": 5, "dry_run": false, "result": "https://www.instagram.com/reel/DhhHpdwxw9c/"}

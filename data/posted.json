@@ -13254,5 +13254,42 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-044730/02.jpg"
     ],
     "posted_at": 1798519713.934642
+  },
+  {
+    "post_id": "20261229-054641",
+    "kind": "reel",
+    "title": "Indian Sailor Killed in Drone Attack on Commercial Vessel",
+    "keywords": [
+      "17",
+      "attack",
+      "carrying",
+      "drone",
+      "indian",
+      "killed",
+      "near",
+      "sailor",
+      "seafarer",
+      "uae",
+      "vessel"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2688889041442023",
+      "title": "Silo (Instrumental)",
+      "artist": "Ross Lara",
+      "mood": "emotional"
+    },
+    "media_id": "18656993113053115",
+    "permalink": "https://www.instagram.com/reel/DhhXIJQROi2/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-054641/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-054641/02.jpg"
+    ],
+    "posted_at": 1798523316.6251304
   }
 ]

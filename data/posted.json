@@ -13126,5 +13126,40 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261228-213308/02.jpg"
     ],
     "posted_at": 1798493624.6345637
+  },
+  {
+    "post_id": "20261229-003142",
+    "kind": "reel",
+    "title": "Hidden code in Claude Desktop app sparks data collection debate",
+    "keywords": [
+      "anthropic",
+      "claude",
+      "confirm",
+      "desktop",
+      "device",
+      "engineer",
+      "putting",
+      "ran",
+      "trojan"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-29 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1579921342191993",
+      "title": "Motive (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "tech"
+    },
+    "media_id": "17925589386550968",
+    "permalink": "https://www.instagram.com/reel/Dhgy-jyPBxy/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-003142/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-003142/02.jpg"
+    ],
+    "posted_at": 1798504393.2911115
   }
 ]

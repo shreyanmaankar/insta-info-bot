@@ -13691,5 +13691,46 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-153804/06.jpg"
     ],
     "posted_at": 1798558758.97417
+  },
+  {
+    "post_id": "20261229-164652",
+    "kind": "reel",
+    "title": "Samsung Launches ISOCELL HPU: A Massive 200MP Sensor With 4x Zoom",
+    "keywords": [
+      "16-bit",
+      "200",
+      "200mp",
+      "27",
+      "bring",
+      "camera",
+      "feature",
+      "hpu",
+      "huge",
+      "in-sensor",
+      "isocell",
+      "raw",
+      "samsung",
+      "sensor",
+      "zoom"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2243880519448914",
+      "title": "Monaco (Instrumental)",
+      "artist": "Tony Dark Eyes",
+      "mood": "tech"
+    },
+    "media_id": "18128764388027486",
+    "permalink": "https://www.instagram.com/reel/DhiilSAC0Nb/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-164652/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-164652/02.jpg"
+    ],
+    "posted_at": 1798562864.2532613
   }
 ]

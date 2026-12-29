@@ -13297,5 +13297,56 @@
     "kind": "skip",
     "posted_at": 1798525900.0011082,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261229-064654",
+    "kind": "reel",
+    "title": "Bandhan Bank Reports Cybersecurity Incident But Says Services Are Safe",
+    "keywords": [
+      "2",
+      "bandhan",
+      "bank",
+      "banking",
+      "customer",
+      "cybersecurity",
+      "digital",
+      "disruption",
+      "glitch",
+      "hour",
+      "hours-long",
+      "incident",
+      "including",
+      "india",
+      "internet",
+      "kept",
+      "largest",
+      "meltdown",
+      "midnight",
+      "operation",
+      "outage",
+      "past",
+      "remain",
+      "restore",
+      "restored"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "2908734829374193",
+      "title": "Pesto (Instrumental)",
+      "artist": "Doje",
+      "mood": "tech"
+    },
+    "media_id": "18127047442972982",
+    "permalink": "https://www.instagram.com/reel/Dhhd7j8i472/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-064654/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-064654/02.jpg"
+    ],
+    "posted_at": 1798526887.1218286
   }
 ]

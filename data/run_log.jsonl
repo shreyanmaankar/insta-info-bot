@@ -1052,3 +1052,4 @@
 {"at": "2026-12-29T12:01:40+05:30", "action": "skip_slot", "slot": "2026-12-29 12:00", "reason": "breaking post went out in the last 60 min"}
 {"at": "2026-12-29T12:18:07+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Bandhan Bank Reports Cybersecurity Incident But Says Services Are Safe", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/Dhhd7j8i472/"}
 {"at": "2026-12-29T13:03:38+05:30", "action": "breaking", "type": "single", "slot": "", "title": "Tamil Nadu Declares Entire State Drought-Affected Due to Monsoon Deficit", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhhjJ3oKoSz/"}
+{"at": "2026-12-29T13:20:38+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}

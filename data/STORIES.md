@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 29 Dec 10:18 | **INDIA** | Dense Winter Fog Disrupts Transport and Train Services Across North India |
 | 29 Dec 09:04 | **EXPLAINED** | US airstrikes on Cuba spark protests and diplomatic break |
 | 29 Dec 03:04 | **WORLD** | Russian President Putin Admits Missile Entered Finnish Airspace |
 | 28 Dec 13:18 | **WORLD** | US Launches Military Strike Against Cuba Targeting Drone and Missile Program |
@@ -44,4 +45,3 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 | 17 Dec 06:03 | **TECH** | Google Introduces Gemini Live 1 and Gemini Live Duplex 1 |
 | 17 Dec 03:03 | **MONEY** | EU-India Free Trade Deal Aims to Cut Prices, Boost Manufacturing |
 | 16 Dec 15:09 | **EXPLAINED** | Turkey May Ditch Russian S-400s to Buy US F-35 Jets |
-| 16 Dec 13:53 | **INDIA** | India Coal Mine Explosion Kills 18 Workers in West Bengal |

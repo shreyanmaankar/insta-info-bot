@@ -13589,5 +13589,107 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-150056/02.jpg"
     ],
     "posted_at": 1798556519.3242328
+  },
+  {
+    "post_id": "20261229-153804",
+    "kind": "carousel",
+    "title": "24-hour roundup",
+    "keywords": [],
+    "is_breaking": false,
+    "post_type": "roundup",
+    "images": 6,
+    "dry_run": false,
+    "slot_key": "2026-12-29 21:00",
+    "story_keywords": [
+      [
+        "6",
+        "amended",
+        "amendment",
+        "anti-doping",
+        "athlete",
+        "banned",
+        "bill",
+        "criminalise",
+        "drug",
+        "law",
+        "mandaviya",
+        "mansukh",
+        "national",
+        "parliament",
+        "passed",
+        "performance-enhancing",
+        "session",
+        "supply",
+        "trafficking",
+        "winter"
+      ],
+      [
+        "attack",
+        "cuba",
+        "inform",
+        "kremlin",
+        "plan",
+        "putin",
+        "trump",
+        "u.s"
+      ],
+      [
+        "achieve",
+        "allowed",
+        "attempt",
+        "bangladesh",
+        "centre",
+        "demand",
+        "extradition",
+        "failed",
+        "hasina",
+        "herself",
+        "mea",
+        "renew",
+        "return",
+        "sheikh",
+        "slam",
+        "want",
+        "wanted",
+        "wasn't"
+      ],
+      [
+        "code",
+        "credential",
+        "employee",
+        "gemini",
+        "google",
+        "hacker",
+        "model",
+        "stolen",
+        "used"
+      ],
+      [
+        "alive",
+        "capture",
+        "cuban",
+        "family",
+        "former",
+        "him",
+        "kill",
+        "let",
+        "prez",
+        "take",
+        "tell",
+        "try"
+      ]
+    ],
+    "audio": null,
+    "media_id": "18001837665060989",
+    "permalink": "https://www.instagram.com/p/DhiawMPlDEE/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-153804/01.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-153804/02.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-153804/03.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-153804/04.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-153804/05.jpg",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-153804/06.jpg"
+    ],
+    "posted_at": 1798558758.97417
   }
 ]

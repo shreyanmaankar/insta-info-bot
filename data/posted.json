@@ -13428,5 +13428,36 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-085533/02.jpg"
     ],
     "posted_at": 1798534625.827957
+  },
+  {
+    "post_id": "20261229-094829",
+    "kind": "reel",
+    "title": "Anthropic removes fraud-prevention test from Claude desktop and mobile apps",
+    "keywords": [
+      "claude",
+      "fraud",
+      "prevention",
+      "removing",
+      "test"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-29 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1214608611732450",
+      "title": "Little Things",
+      "artist": "Giulio Cercato",
+      "mood": "tech"
+    },
+    "media_id": "18119242820162337",
+    "permalink": "https://www.instagram.com/reel/DhhysreBBkO/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-094829/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-094829/02.jpg"
+    ],
+    "posted_at": 1798537759.737528
   }
 ]

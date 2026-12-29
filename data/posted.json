@@ -13789,5 +13789,49 @@
     "kind": "skip",
     "posted_at": 1798569106.37546,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20261229-213216",
+    "kind": "reel",
+    "title": "Tata Safari EV Spied Without Camouflage Ahead Of Expected Launch",
+    "keywords": [
+      "ahead",
+      "avinya",
+      "camouflage",
+      "design",
+      "during",
+      "electric",
+      "feature",
+      "launch",
+      "safari",
+      "shoot",
+      "spec",
+      "spied",
+      "suv",
+      "tata",
+      "tvc",
+      "undisguised",
+      "upcoming",
+      "without"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-30 03:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1470189830486351",
+      "title": "In The Train (Instrumental)",
+      "artist": "Sugartapes",
+      "mood": "tech"
+    },
+    "media_id": "18084471674418978",
+    "permalink": "https://www.instagram.com/reel/DhjDPOhhmcJ/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-213216/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-213216/02.jpg"
+    ],
+    "posted_at": 1798579996.1710525
   }
 ]

@@ -13732,5 +13732,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-164652/02.jpg"
     ],
     "posted_at": 1798562864.2532613
+  },
+  {
+    "post_id": "20261229-180058",
+    "kind": "reel",
+    "title": "Indian Chess Prodigy Pranav Venkatesh Wins World Rapid Championship",
+    "keywords": [
+      "2026",
+      "29",
+      "bagan",
+      "begin",
+      "blitz",
+      "car",
+      "champion",
+      "championship",
+      "chess",
+      "coach",
+      "continue",
+      "december",
+      "dilmperi",
+      "family",
+      "father",
+      "fund",
+      "grandmaster",
+      "head",
+      "india",
+      "indian",
+      "istanbul",
+      "iwl",
+      "kratky",
+      "mohun",
+      "open"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1274149560124013",
+      "title": "Heros Journey (Instrumental)",
+      "artist": "Abby Posner",
+      "mood": "inspiring"
+    },
+    "media_id": "17922411432492162",
+    "permalink": "https://www.instagram.com/reel/DhirD79z6bp/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-180058/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-180058/02.jpg"
+    ],
+    "posted_at": 1798567311.0847144
   }
 ]

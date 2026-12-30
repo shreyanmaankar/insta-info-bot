@@ -1109,3 +1109,4 @@
 {"at": "2026-12-30T19:18:11+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-30T19:34:25+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2026-12-30T20:34:43+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
+{"at": "2026-12-30T21:09:57+05:30", "action": "slot", "type": "roundup", "slot": "2026-12-30 21:00", "title": "24-hour roundup", "images": 6, "dry_run": false, "result": "https://www.instagram.com/p/Dhk_ng5jXUP/"}

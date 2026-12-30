@@ -13833,5 +13833,38 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261229-213216/02.jpg"
     ],
     "posted_at": 1798579996.1710525
+  },
+  {
+    "post_id": "20261230-003202",
+    "kind": "reel",
+    "title": "Telegram Releases TinyASR: A Small, Offline Speech Recognition AI Model",
+    "keywords": [
+      "34",
+      "model",
+      "recognition",
+      "release",
+      "speech",
+      "telegram",
+      "tinyasr"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-30 06:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1401100135204336",
+      "title": "The Way",
+      "artist": "LAVLO",
+      "mood": "tech"
+    },
+    "media_id": "18125989163084219",
+    "permalink": "https://www.instagram.com/reel/DhjX4pOH-2m/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261230-003202/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261230-003202/02.jpg"
+    ],
+    "posted_at": 1798590824.7471402
   }
 ]

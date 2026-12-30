@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 30 Dec 09:58 | **WORLD** | Two F-16 Jets Collide on Tarmac at US Airport |
 | 30 Dec 09:03 | **EXPLAINED** | Third ISS spacewalk restores cooling system |
 | 29 Dec 10:18 | **INDIA** | Dense Winter Fog Disrupts Transport and Train Services Across North India |
 | 29 Dec 09:04 | **EXPLAINED** | US airstrikes on Cuba spark protests and diplomatic break |
@@ -44,4 +45,3 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 | 18 Dec 09:03 | **EXPLAINED** | US Population Growth Slows as More People Leave Than Enter |
 | 17 Dec 09:04 | **EXPLAINED** | How Unofficial Intermediaries Shape Backchannel Diplomacy Between Nations |
 | 17 Dec 06:03 | **TECH** | Google Introduces Gemini Live 1 and Gemini Live Duplex 1 |
-| 17 Dec 03:03 | **MONEY** | EU-India Free Trade Deal Aims to Cut Prices, Boost Manufacturing |

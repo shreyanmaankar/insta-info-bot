@@ -14150,5 +14150,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261230-161651/02.jpg"
     ],
     "posted_at": 1798647531.414373
+  },
+  {
+    "post_id": "20261230-183257",
+    "kind": "reel",
+    "title": "Gucci Parent Company Faces Backlash After Executive Remarks Leak",
+    "keywords": [
+      "bosse",
+      "cows",
+      "customer",
+      "face",
+      "gucci",
+      "heat",
+      "kering",
+      "like",
+      "milk",
+      "parent",
+      "remark",
+      "viral"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2026-12-31 00:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "617195401283615",
+      "title": "Catch The Spirit (Instrumental)",
+      "artist": "Global Genius",
+      "mood": "news"
+    },
+    "media_id": "18260913613309907",
+    "permalink": "https://www.instagram.com/reel/DhlTgrBhDmT/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261230-183257/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261230-183257/02.jpg"
+    ],
+    "posted_at": 1798655613.3514318
   }
 ]

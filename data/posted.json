@@ -13866,5 +13866,42 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261230-003202/02.jpg"
     ],
     "posted_at": 1798590824.7471402
+  },
+  {
+    "post_id": "20261230-033220",
+    "kind": "reel",
+    "title": "Third ISS spacewalk restores cooling system",
+    "keywords": [
+      "3rd",
+      "astronaut",
+      "complete",
+      "cooling",
+      "iss",
+      "repair",
+      "restore",
+      "space",
+      "spacewalk",
+      "station",
+      "system"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2026-12-30 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1018682932882496",
+      "title": "Made It Out (Instrumental)",
+      "artist": "Robin-Huws",
+      "mood": "tech"
+    },
+    "media_id": "18215634670368474",
+    "permalink": "https://www.instagram.com/reel/DhjsdmBT04p/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261230-033220/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261230-033220/02.jpg"
+    ],
+    "posted_at": 1798601595.4530826
   }
 ]

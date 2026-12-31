@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 31 Dec 09:03 | **EXPLAINED** | Russia and Ukraine Start New Year Ceasefire After Prisoner Swaps and Strikes |
 | 30 Dec 13:04 | **WORLD** | How Rain in Australia Affects India's WTC Final Chances |
 | 30 Dec 09:58 | **WORLD** | Two F-16 Jets Collide on Tarmac at US Airport |
 | 30 Dec 09:03 | **EXPLAINED** | Third ISS spacewalk restores cooling system |
@@ -44,4 +45,3 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 | 18 Dec 10:47 | **MONEY** | Bank of Japan Raises Interest Rates to 1.50% |
 | 18 Dec 10:03 | **WORLD** | Kieron Pollard Ends Playing Career With Mumbai Indians-Owned Franchises |
 | 18 Dec 09:03 | **EXPLAINED** | US Population Growth Slows as More People Leave Than Enter |
-| 17 Dec 09:04 | **EXPLAINED** | How Unofficial Intermediaries Shape Backchannel Diplomacy Between Nations |

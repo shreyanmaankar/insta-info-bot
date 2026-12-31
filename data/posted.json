@@ -14084,5 +14084,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261231-043338/02.jpg"
     ],
     "posted_at": 1798691704.3276365
+  },
+  {
+    "post_id": "20261231-050230",
+    "kind": "reel",
+    "title": "Oil Prices Rise Over 2% Following Fresh Houthi Strikes in Saudi Arabia",
+    "keywords": [
+      "2",
+      "2.4",
+      "attack",
+      "claim",
+      "fresh",
+      "houthi",
+      "oil",
+      "price",
+      "rise",
+      "riyadh",
+      "saudi",
+      "strike",
+      "target"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1700926814543903",
+      "title": "Breaking News",
+      "artist": "Afterlight",
+      "mood": "news"
+    },
+    "media_id": "18027998318939786",
+    "permalink": "https://www.instagram.com/reel/Dhmbj1WzPrX/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261231-050230/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261231-050230/02.jpg"
+    ],
+    "posted_at": 1798693386.1493702
   }
 ]

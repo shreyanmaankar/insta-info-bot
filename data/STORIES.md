@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 31 Dec 10:33 | **MONEY** | Oil Prices Rise Over 2% Following Fresh Houthi Strikes in Saudi Arabia |
 | 31 Dec 10:05 | **MONEY** | US Imposes Phased Tariffs on Refined Copper Starting 2027 |
 | 31 Dec 09:03 | **EXPLAINED** | Russia and Ukraine Start New Year Ceasefire After Prisoner Swaps and Strikes |
 | 30 Dec 13:04 | **WORLD** | How Rain in Australia Affects India's WTC Final Chances |
@@ -44,4 +45,3 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 | 19 Dec 03:05 | **TECH** | India Proposes New Rules to Protect Children on Social Media |
 | 19 Dec 01:33 | **WORLD** | US Military Planning and Rising Tensions Involving Cuba |
 | 18 Dec 10:47 | **MONEY** | Bank of Japan Raises Interest Rates to 1.50% |
-| 18 Dec 10:03 | **WORLD** | Kieron Pollard Ends Playing Career With Mumbai Indians-Owned Franchises |

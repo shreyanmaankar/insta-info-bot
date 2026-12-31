@@ -14236,5 +14236,41 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261231-123419/02.jpg"
     ],
     "posted_at": 1798720592.2559342
+  },
+  {
+    "post_id": "20261231-134809",
+    "kind": "reel",
+    "title": "Deadly Avalanche Hits Jammu and Kashmir's Gurez, Leaving 31 Dead",
+    "keywords": [
+      "25",
+      "31",
+      "avalanche",
+      "continue",
+      "dead",
+      "effort",
+      "gurez",
+      "missing",
+      "people",
+      "rescue"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1018682932882496",
+      "title": "Made It Out (Instrumental)",
+      "artist": "Robin-Huws",
+      "mood": "dramatic"
+    },
+    "media_id": "18144594037710827",
+    "permalink": "https://www.instagram.com/reel/DhnXthuRI02/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261231-134809/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261231-134809/02.jpg"
+    ],
+    "posted_at": 1798724946.6465628
   }
 ]

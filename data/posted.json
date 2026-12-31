@@ -14175,5 +14175,56 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261231-084817/02.jpg"
     ],
     "posted_at": 1798706945.460962
+  },
+  {
+    "post_id": "20261231-091722",
+    "kind": "reel",
+    "title": "Around 60 Feared Dead After Massive Avalanche Buries Kashmir Village",
+    "keywords": [
+      "28",
+      "60",
+      "abdullah",
+      "avalanche",
+      "bandipora",
+      "burie",
+      "buried",
+      "cross",
+      "dead",
+      "death",
+      "dozen",
+      "feared",
+      "gul",
+      "gund",
+      "gurez",
+      "hit",
+      "hits",
+      "india-administered",
+      "indian",
+      "kashmir",
+      "least",
+      "massive",
+      "official",
+      "sheikh",
+      "toll"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "337959120158694",
+      "title": "Tchaikovsky Piano Trio 50-1",
+      "artist": "Mike Block (Producer)",
+      "mood": "dramatic"
+    },
+    "media_id": "18121185122033825",
+    "permalink": "https://www.instagram.com/reel/Dhm4uhxP5Cv/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261231-091722/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20261231-091722/02.jpg"
+    ],
+    "posted_at": 1798708709.6414325
   }
 ]

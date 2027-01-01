@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 02 Jan 00:17 | **WORLD** | Israeli Attacks Kill Palestinians in Gaza as New Year Begins |
 | 01 Jan 12:03 | **MONEY** | New RBI rules from January 1 change bank fees and loan terms |
 | 01 Jan 09:05 | **EXPLAINED** | Key Financial and Regulatory Rule Changes Take Effect in India in 2027 |
 | 01 Jan 05:07 | **MONEY** | US raises auto tariffs on Canada to 35 percent |
@@ -44,4 +45,3 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 | 20 Dec 15:09 | **EXPLAINED** | California Bans Engineered Quartz Countertops to Protect Workers From Deadly Silicosis |
 | 20 Dec 14:21 | **WORLD** | Iran Bans GTA VI Over Violence and Explicit Nudity Content |
 | 20 Dec 08:04 | **WORLD** | Thousands Protest Against New Israeli Government Led by Gadi Eisenkot |
-| 19 Dec 09:03 | **EXPLAINED** | Trump Threatens South Korea Troop Pullout Over Costs and Trade |

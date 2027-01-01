@@ -14388,5 +14388,53 @@
     "kind": "skip",
     "posted_at": 1798763502.6487038,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20270101-033508",
+    "kind": "reel",
+    "title": "Key Financial and Regulatory Rule Changes Take Effect in India in 2027",
+    "keywords": [
+      "1",
+      "2027",
+      "affect",
+      "bengaluru",
+      "change",
+      "citie",
+      "delhi",
+      "diesel",
+      "gurgaon",
+      "india",
+      "january",
+      "kcc",
+      "kolkata",
+      "life",
+      "mumbai",
+      "nine",
+      "noida",
+      "other",
+      "petrol",
+      "price",
+      "rate",
+      "rule"
+    ],
+    "is_breaking": false,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2027-01-01 09:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1041859307965419",
+      "title": "Steady (Instrumental)",
+      "artist": "Jazmine",
+      "mood": "news"
+    },
+    "media_id": "18158227270547301",
+    "permalink": "https://www.instagram.com/reel/Dho2W2CTrG-/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270101-033508/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270101-033508/02.jpg"
+    ],
+    "posted_at": 1798774545.554519
   }
 ]

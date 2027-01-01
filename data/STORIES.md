@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 01 Jan 09:05 | **EXPLAINED** | Key Financial and Regulatory Rule Changes Take Effect in India in 2027 |
 | 01 Jan 05:07 | **MONEY** | US raises auto tariffs on Canada to 35 percent |
 | 31 Dec 10:33 | **MONEY** | Oil Prices Rise Over 2% Following Fresh Houthi Strikes in Saudi Arabia |
 | 31 Dec 10:05 | **MONEY** | US Imposes Phased Tariffs on Refined Copper Starting 2027 |
@@ -44,4 +45,3 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 | 20 Dec 08:04 | **WORLD** | Thousands Protest Against New Israeli Government Led by Gadi Eisenkot |
 | 19 Dec 09:03 | **EXPLAINED** | Trump Threatens South Korea Troop Pullout Over Costs and Trade |
 | 19 Dec 03:05 | **TECH** | India Proposes New Rules to Protect Children on Social Media |
-| 19 Dec 01:33 | **WORLD** | US Military Planning and Rising Tensions Involving Cuba |

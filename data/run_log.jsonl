@@ -1161,3 +1161,4 @@
 {"at": "2027-01-01T04:03:35+05:30", "action": "slot", "type": "single", "slot": "2027-01-01 03:00", "title": "Expected Differences Between iPhone 18 and iPhone 18e Leaked", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhoTqF9ppRY/"}
 {"at": "2027-01-01T05:07:22+05:30", "action": "breaking", "type": "single", "slot": "", "title": "US raises auto tariffs on Canada to 35 percent", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhobAHxNBQc/"}
 {"at": "2027-01-01T06:01:42+05:30", "action": "skip_slot", "slot": "2027-01-01 06:00", "reason": "breaking post went out in the last 60 min"}
+{"at": "2027-01-01T09:05:56+05:30", "action": "slot", "type": "deep_dive", "slot": "2027-01-01 09:00", "title": "Key Financial and Regulatory Rule Changes Take Effect in India in 2027", "images": 5, "dry_run": false, "result": "https://www.instagram.com/reel/Dho2W2CTrG-/"}

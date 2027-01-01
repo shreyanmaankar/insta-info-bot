@@ -14513,5 +14513,46 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270101-082135/02.jpg"
     ],
     "posted_at": 1798791731.8143532
+  },
+  {
+    "post_id": "20270101-093557",
+    "kind": "reel",
+    "title": "RBI to Upgrade ₹10, ₹20, and ₹100 Notes for Security and Durability",
+    "keywords": [
+      "10",
+      "100",
+      "20",
+      "3",
+      "announce",
+      "change",
+      "coating",
+      "enhanced",
+      "feature",
+      "get",
+      "issue",
+      "note",
+      "protective",
+      "rbi",
+      "security"
+    ],
+    "is_breaking": true,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2027-01-01 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1540755600953104",
+      "title": "Stardust (Instrumental)",
+      "artist": "Giulio Cercato",
+      "mood": "news"
+    },
+    "media_id": "18157989145541364",
+    "permalink": "https://www.instagram.com/reel/DhpftN_BEH1/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270101-093557/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270101-093557/02.jpg"
+    ],
+    "posted_at": 1798796228.7105913
   }
 ]

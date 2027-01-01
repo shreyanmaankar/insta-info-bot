@@ -14474,5 +14474,44 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270101-063208/02.jpg"
     ],
     "posted_at": 1798785169.7842488
+  },
+  {
+    "post_id": "20270101-082135",
+    "kind": "reel",
+    "title": "India's December GST Collections Surge 24 Percent to Rs 2.16 Lakh Crore",
+    "keywords": [
+      "15.8",
+      "2.16",
+      "24",
+      "april-december",
+      "collection",
+      "crore",
+      "december",
+      "gst",
+      "jump",
+      "lakh",
+      "mop-up",
+      "rise",
+      "surge"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "24929069333355463",
+      "title": "Jungle Hangout (Instrumental)",
+      "artist": "Daria Novo",
+      "mood": "news"
+    },
+    "media_id": "18141634189661897",
+    "permalink": "https://www.instagram.com/reel/DhpXIuVv5UO/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270101-082135/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270101-082135/02.jpg"
+    ],
+    "posted_at": 1798791731.8143532
   }
 ]

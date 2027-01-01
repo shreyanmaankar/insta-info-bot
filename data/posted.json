@@ -14683,5 +14683,45 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270101-144906/02.jpg"
     ],
     "posted_at": 1798815005.2498493
+  },
+  {
+    "post_id": "20270101-150409",
+    "kind": "reel",
+    "title": "Government Cuts Windfall Tax on Diesel Exports to Zero",
+    "keywords": [
+      "1",
+      "atf",
+      "cuts",
+      "diesel",
+      "ease",
+      "export",
+      "govt",
+      "january",
+      "oil",
+      "petrol",
+      "price",
+      "tax",
+      "windfall",
+      "zero"
+    ],
+    "is_breaking": true,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": null,
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "617195401283615",
+      "title": "Catch The Spirit (Instrumental)",
+      "artist": "Global Genius",
+      "mood": "news"
+    },
+    "media_id": "17960778039284977",
+    "permalink": "https://www.instagram.com/reel/DhqFSMHBm5T/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270101-150409/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270101-150409/02.jpg"
+    ],
+    "posted_at": 1798815941.2051744
   }
 ]

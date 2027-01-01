@@ -1168,3 +1168,4 @@
 {"at": "2027-01-01T10:46:19+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2027-01-01T11:16:24+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
 {"at": "2027-01-01T11:32:01+05:30", "action": "breaking", "type": "single", "result": "no story passed all checks — nothing posted"}
+{"at": "2027-01-01T12:03:00+05:30", "action": "slot", "type": "single", "slot": "2027-01-01 12:00", "title": "New RBI rules from January 1 change bank fees and loan terms", "images": 1, "dry_run": false, "result": "https://www.instagram.com/reel/DhpKnLEBL9i/"}

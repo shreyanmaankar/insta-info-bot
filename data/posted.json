@@ -14436,5 +14436,43 @@
       "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270101-033508/02.jpg"
     ],
     "posted_at": 1798774545.554519
+  },
+  {
+    "post_id": "20270101-063208",
+    "kind": "reel",
+    "title": "New RBI rules from January 1 change bank fees and loan terms",
+    "keywords": [
+      "1",
+      "bank",
+      "borrower",
+      "change",
+      "closed",
+      "customer",
+      "holiday",
+      "january",
+      "key",
+      "open",
+      "rbi",
+      "rule"
+    ],
+    "is_breaking": false,
+    "post_type": "single",
+    "images": 1,
+    "dry_run": false,
+    "slot_key": "2027-01-01 12:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "4319336215018695",
+      "title": "This What We Doin (Instrumental)",
+      "artist": "Sbvce",
+      "mood": "tech"
+    },
+    "media_id": "18491361163112743",
+    "permalink": "https://www.instagram.com/reel/DhpKnLEBL9i/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270101-063208/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270101-063208/02.jpg"
+    ],
+    "posted_at": 1798785169.7842488
   }
 ]

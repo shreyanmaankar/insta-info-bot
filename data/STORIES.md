@@ -5,6 +5,7 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 
 | Posted (IST) | Add to Highlight | Story |
 |---|---|---|
+| 02 Jan 07:20 | **WORLD** | U.S. and Israel Launch Strikes on Iran, Triggering Retaliatory Missile Attacks |
 | 02 Jan 05:17 | **WORLD** | US and Israel Launch Renewed Strikes on Iran Amid Rising Tensions |
 | 02 Jan 00:17 | **WORLD** | Israeli Attacks Kill Palestinians in Gaza as New Year Begins |
 | 01 Jan 12:03 | **MONEY** | New RBI rules from January 1 change bank fees and loan terms |
@@ -44,4 +45,3 @@ open your Story (profile picture -> or Archive), tap **Highlight**, choose the o
 | 21 Dec 07:34 | **WORLD** | Joe Root Nears Sachin’s Test Century Record |
 | 21 Dec 01:35 | **MONEY** | Avengers: Doomsday Earns $975 Million in Second-Biggest Global Box Office Debut |
 | 20 Dec 15:09 | **EXPLAINED** | California Bans Engineered Quartz Countertops to Protect Workers From Deadly Silicosis |
-| 20 Dec 14:21 | **WORLD** | Iran Bans GTA VI Over Violence and Explicit Nudity Content |

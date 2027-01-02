@@ -15209,5 +15209,40 @@
     "kind": "skip",
     "posted_at": 1798871500.1272907,
     "reason": "breaking post went out in the last 60 min"
+  },
+  {
+    "post_id": "20270102-093707",
+    "kind": "reel",
+    "title": "Middle East Tensions Push Up Global Oil Prices",
+    "keywords": [
+      "attack",
+      "fresh",
+      "iran",
+      "oil",
+      "pressure",
+      "price",
+      "put",
+      "renewed",
+      "upward"
+    ],
+    "is_breaking": true,
+    "post_type": "deep_dive",
+    "images": 5,
+    "dry_run": false,
+    "slot_key": "2027-01-02 15:00",
+    "story_keywords": [],
+    "audio": {
+      "audio_id": "1707622890176381",
+      "title": "Calore (Instrumental)",
+      "artist": "Riaga",
+      "mood": "suspense"
+    },
+    "media_id": "18151167628581262",
+    "permalink": "https://www.instagram.com/reel/DhsEsHIhHTC/",
+    "image_urls": [
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270102-093707/01.mp4",
+      "https://raw.githubusercontent.com/shreyanmaankar/insta-info-bot/media/posts/20270102-093707/02.jpg"
+    ],
+    "posted_at": 1798882733.7939007
   }
 ]
